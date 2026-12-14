@@ -2,11 +2,11 @@ import { COBERTURA_ESPECIALISTAS } from './modalidadesEspecialistas.js'
 
 export const MANUAL_COORDINACION = {
   cobertura: COBERTURA_ESPECIALISTAS,
-  version: '2026-10-23',
+  version: '2026-12-14',
   titulo: 'Coordinación académica · Perfil y manual operativo del SIS',
   proposito: 'Que cada estudiante del ámbito asignado tenga un plan vigente, acompañamiento definido, evidencias revisadas y un expediente coherente. La coordinadora supervisa el trabajo académico; no es una administradora global por el nombre de su cargo.',
   alcance: [
-    { titulo: 'Centro o hub físico', texto: 'Supervisa estudiantes y equipo del centro asignado. La presencia física no concede acceso a otros hubs ni sustituye los requisitos locales del establecimiento.' },
+    { titulo: 'Centro o hub físico', texto: 'Puede supervisar varios centros si Dirección los asigna por escrito. Cada centro conserva responsables, suplencias, permisos, expedientes y registro de incidencias propios. En la sala, el mentor supervisa al grupo y el asistente autorizado facilita las rotaciones.' },
     { titulo: 'Centro o grupo virtual / Off-Campus', texto: 'Coordina el seguimiento a distancia, los responsables de cada alumno, las entregas y la comunicación con familias. No reemplaza la supervisión cotidiana de los padres.' },
     { titulo: 'Colegio o institución aliada', texto: 'Actúa en los programas, estudiantes y responsabilidades del convenio. Un director partner puede asumir coordinación si se le asigna; no recibe por ello privilegios generales de Administración.' },
     { titulo: 'Dual Diploma', texto: 'Supervisa la parte Chanak del programa y los documentos del centro de origen dentro de su asignación. El SIS y el LMS Dual tienen cuentas, permisos y bases separados.' },
@@ -21,6 +21,7 @@ export const MANUAL_COORDINACION = {
     'Inicia con tu cuenta en SIS → /coordinator. Comprueba nombre, rol, hub y estudiantes antes de tocar un registro.',
     'Si aparece Coordinador sin hub asignado, solicita la asignación a Administración. Si ves alumnos ajenos o un alcance inesperado, no operes esos expedientes y comunica la incidencia.',
     'El código muestra un aviso sin hub, pero algunas consultas solo añaden el filtro cuando existe hub_id. No se ha comprobado el aislamiento efectivo de las cuentas en producción; no se enseña ese aviso como garantía de bloqueo.',
+    'Antes de reenviar un diagnóstico desde una matrícula o un pago reintentado, verifica el diagnóstico que ya esté vinculado y su estado. Si hay una entrega o enlace vencido, sigue el circuito de revisión de Administración antes de iniciar otro.',
     'Confirma aparte tu acceso y estudiantes en Dual Diploma. Tener el mismo correo no significa compartir permisos o sincronizar contraseñas.',
   ],
   procedimientos: [
@@ -125,9 +126,9 @@ export const MANUAL_COORDINACION = {
         'En la pestaña Dual Diploma (Descarga & Créditos) comprueba alumnos del hub y sus datos de programa, centro de origen y créditos registrados.',
         'Utiliza búsquedas, impresión y exportación para revisar lo que existe; un reporte de créditos no aprueba por sí solo una convalidación.',
         'En el LMS, con tu cuenta y asignación propias, revisa pendientes, unidades y evidencias. Distingue actividad completada, unidad aprobada, curso completado y crédito reconocido.',
-        'Para convalidar solicita el documento académico de origen, verifica periodo, materia y equivalencia y conserva la decisión del responsable autorizado. No prometas créditos a partir de un nombre parecido de curso.',
+        'Para reconocer hasta 18 créditos del plan base Standard de 24, solicita el expediente oficial de origen. Verifica periodo, materia, contenido y evidencia. Registra créditos validados y faltantes por área antes de comunicar el plan. No prometas créditos a partir de un nombre parecido de curso.',
         'La exportación LMS → SIS produce un archivo para importación y conciliación por identificador SIS. No es una réplica automática de todas las notas.',
-        'Si no coincide un crédito, comunica la referencia a secretaría/Administración para revisar el cruce y el historial. No crees otra fila manual para hacer cuadrar el total.'
+        'Si no coincide un crédito, comunica la referencia a secretaría/Administración para revisar el cruce y el historial. El catálogo de auditoría de Flex incluye electivas, pero Coordinación verifica la disponibilidad real del curso y la matrícula antes de asignarlo. No crees otra fila manual para hacer cuadrar el total.'
       ], cierre: 'Créditos y pendientes conciliados por el circuito autorizado, sin duplicados ni promesas de convalidación.',
       caso: 'El LMS tiene un curso aprobado y el SIS todavía no muestra su crédito. ¿Lo añades manualmente?', respuesta: 'Primero comprueba si corresponde crédito y solicita revisar exportación/importación e identificador. Una copia manual puede duplicar el resultado después.'
     },
