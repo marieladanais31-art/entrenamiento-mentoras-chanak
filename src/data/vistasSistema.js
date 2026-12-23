@@ -32,7 +32,7 @@ export const VISTAS = [
     activa: 'Mis Estudiantes',
     tipo: 'tarjetas',
     tarjetas: [
-      { titulo: 'ID-DEMO-014 · 7.º grado', lineas: ['Off-Campus · A.C.E.', 'Materias: 6 · Q1 activo'], marca: 1 },
+      { titulo: 'ID-DEMO-014 · 7.º grado', lineas: ['Off-Campus · Chanak Flex', 'Materias: 6 · Q1 activo'], marca: 1 },
       { titulo: 'ID-DEMO-022 · 10.º grado', lineas: ['Dual Diploma', 'Materias: 4 · Q1 activo'], marca: 2 },
     ],
     puntos: [
