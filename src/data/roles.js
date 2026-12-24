@@ -350,7 +350,7 @@ export const ROLES = [
 export const GRUPOS = {
   mentor: { id: 'mentor', icono: '👩‍🏫', nombre: 'Mentor', nombreEn: 'Mentor', descripcion: 'Acompañamiento a estudiantes y familias de Off-Campus, Dual Diploma y Microschools cuando exista asignación. Incluye tutoría pedagógica, clases de inglés y de Life Skills, Extensión Local y evaluación educativa.', funcionPorDefecto: 'mentor', acceso: 'libre' },
   coordinator: { id: 'coordinator', icono: '🎯', nombre: 'Coordinador', nombreEn: 'Coordinator', descripcion: 'Supervisa mentores, especialistas y Microschools (SIS, PEI, evidencias, safeguarding, calidad e incidencias). Incluye director de institución partner.', funcionPorDefecto: 'coordinator', acceso: 'confirmacion', confirma: 'Dirección Académica' },
-  estrategico: { id: 'estrategico', icono: '🤝', nombre: 'Estratégico', nombreEn: 'Strategic', descripcion: 'Microschool Development & Partnerships, captación bilingüe de familias, ESA y fondos estatales, marketing, embajadores, grants y representación territorial. Foundation mantiene su propia acción social.', funcionPorDefecto: 'strategic_general', acceso: 'confirmacion', confirma: 'Dirección de Operaciones y Alianzas (Elías Vidal)' },
+  estrategico: { id: 'estrategico', icono: '🤝', nombre: 'Estratégico', nombreEn: 'Strategic', descripcion: 'Microschool Development & Partnerships, captación bilingüe de familias, ESA y fondos estatales, marketing, embajadores, grants y representación territorial. Foundation mantiene su propia acción social.', funcionPorDefecto: 'strategic_general', acceso: 'confirmacion', confirma: 'Dirección de Operaciones y Alianzas' },
 }
 const GRUPO_DE_FUNCION = {
   mentor: 'mentor', english_teacher: 'mentor', lifeskills_facilitator: 'mentor', local_language: 'mentor', assessment_specialist: 'mentor',
@@ -484,8 +484,8 @@ export const PROYECTOS_PRIORIDAD = [
   },
   {
     id: 'matriz_estudiantes_florida',
-    titulo: 'Matriz con Estudiantes Presenciales en Florida y Programas ESA (Karen Pujols)',
-    area: 'Operaciones EE. UU. (Encargada de todos los ESA)',
+    titulo: 'Matriz con Estudiantes Presenciales en Florida y Programas ESA',
+    area: 'Operaciones EE. UU. · Coordinación ESA',
     descripcion: 'Consolidación de la cartera presencial de estudiantes en Florida bajo registro FLDOE #134620 y gestión integral de becas y programas ESA en EE. UU.',
     requisitos: ['Residencia o contacto operativo en Florida / EE. UU.', 'Dominio de plataformas ESA (EMA, ClassWallet, Odyssey) y atención a familias'],
   },

@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import { BLOQUES, numModulo, getModulo, BIBLIOTECA, urlCarpeta, CARPETA_FINAL_URL } from '../data/curriculum'
-import { GRUPOS, ROL_POR_ID, TRONCO_COMUN, MODULOS_DESARROLLO, grupoDe, modulosObligatorios, tieneContactoDirecto, PROYECTOS_PRIORIDAD } from '../data/roles'
+import { GRUPOS, ROL_POR_ID, TRONCO_COMUN, MODULOS_DESARROLLO, grupoDe, modulosObligatorios, tieneContactoDirecto } from '../data/roles'
 import EligeRama from './EligeRama'
 import { FUNCIONES } from '../data/funciones'
 import { resumenMentora, estadoBloque, horasBloqueCompletadas } from '../lib/calculos'
@@ -216,17 +216,14 @@ export default function Dashboard({
             </ul>
           )}
 
-          {/* Formulario Estratégico ya enviado o acceso directo */}
-          {solicitud?.datosEstrategico && (
+          {/* Formulario Estratégico ya enviado (solo visible para el propio solicitante o Admin) */}
+          {solicitud?.datosEstrategico && (esAdmin || !viendoOtra) && (
             <div className="rounded-xl border border-gold/40 bg-gold/10 p-3 text-xs text-navy/85 space-y-1">
               <div className="font-bold text-navy flex items-center gap-1.5">
-                <span>📋</span> Solicitud Estratégica Registrada:
-              </div>
-              <div className="text-[11px]">
-                <b>Proyecto:</b> {PROYECTOS_PRIORIDAD.find((p) => p.id === solicitud.datosEstrategico.proyectoSel)?.titulo || solicitud.datosEstrategico.proyectoSel}
+                <span>📋</span> {idioma === 'en' ? 'Strategic request recorded:' : 'Solicitud estratégica registrada:'}
               </div>
               {solicitud.datosEstrategico.alcance && (
-                <div className="text-[11px]"><b>Alcance:</b> {solicitud.datosEstrategico.alcance}</div>
+                <div className="text-[11px]"><b>{idioma === 'en' ? 'Scope:' : 'Alcance:'}</b> {solicitud.datosEstrategico.alcance}</div>
               )}
             </div>
           )}
@@ -294,14 +291,14 @@ export default function Dashboard({
       )}
 
       <section className="grid gap-3 sm:grid-cols-2">
-        {esMentorOCoord && <Acceso icono="🖥" titulo="Operativa SIS" sub="Matrícula, expediente y seguimiento" onClick={onVerOperativa} tono="navy" />}
-        {(esCoord || esAdmin) && <Acceso icono="📑" titulo="Coordinación SIS" sub="Revisión y control académico" onClick={onVerCoordinacion} tono="navy" />}
-        {esEstrategico && <Acceso icono="🌎" titulo="Familias y alianzas" sub="Orientación y apertura de sedes" onClick={onVerEstrategia} tono="teal" />}
+        {esMentorOCoord && <Acceso icono="🖥" titulo={idioma === 'en' ? 'SIS Operations' : 'Operativa SIS'} sub={idioma === 'en' ? 'Enrollment, records, and tracking' : 'Matrícula, expediente y seguimiento'} onClick={onVerOperativa} tono="navy" />}
+        {(esCoord || esAdmin) && <Acceso icono="📑" titulo={idioma === 'en' ? 'SIS Coordination' : 'Coordinación SIS'} sub={idioma === 'en' ? 'Academic review and oversight' : 'Revisión y control académico'} onClick={onVerCoordinacion} tono="navy" />}
+        {esEstrategico && <Acceso icono="🌎" titulo={idioma === 'en' ? 'Families & Partnerships' : 'Familias y alianzas'} sub={idioma === 'en' ? 'Guidance and campus onboarding' : 'Orientación y apertura de sedes'} onClick={onVerEstrategia} tono="teal" />}
       </section>
 
       {/* Avance por rol y sistemas */}
       {roles.length > 0 && (
-        <RutaRoles progreso={progreso} roles={roles} contactoMenores={contactoMenores} onAbrirModulo={onAbrirModulo} onVerRol={onVerRol} />
+        <RutaRoles progreso={progreso} roles={roles} contactoMenores={contactoMenores} onAbrirModulo={onAbrirModulo} onVerRol={onVerRol} idioma={idioma} />
       )}
 
       {r.reconocidos > 0 && (
@@ -398,12 +395,10 @@ function ListaModulos({ ids, mods, onAbrirModulo, esTronco = false, contexto = n
               }
               className="flex w-full items-center gap-2.5 rounded-xl bg-white px-3 py-2.5 text-left text-sm shadow-xs transition hover:bg-teal/5 hover:shadow-sm"
             >
-              {esTronco ? (
-                <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-teal/15 text-[11px] font-extrabold text-teal">
-                  {numConsecutivo}
-                </span>
-              ) : null}
-              <span className={`shrink-0 text-xs font-bold ${esTronco ? 'w-10 text-navy/55' : 'w-10 text-teal'}`}>
+              <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-teal/15 text-[11px] font-extrabold text-teal">
+                {numConsecutivo}
+              </span>
+              <span className="w-10 shrink-0 text-[11px] font-semibold text-navy/45">
                 {numModulo(id)}
               </span>
               <span className="min-w-0 flex-1 text-navy font-medium leading-snug">{m?.titulo}</span>

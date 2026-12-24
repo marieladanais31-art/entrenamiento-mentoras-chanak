@@ -115,20 +115,6 @@ export const BIBLIOTECA = [
 ]
 
 export const RECURSOS_GENERALES = [
-  { nombre: 'ONOA MSA-CESS · Acreditación oficial K–12 · 06-11-2026', url: 'https://docs.google.com/document/d/1KE3vsxYrwqLPg5Ge1bRHfGXH_olu79KSdxF2MP47tTs/export?format=pdf', descripcion: 'Acreditación otorgada K–12; expira 1 enero 2034; código MSA FL175; informe intermedio 1 diciembre 2030.' },
-  { nombre: 'Declaración institucional y logos acreditados MSA-CESS', url: 'https://docs.google.com/document/d/13_3MUBOiO0s7TitXv3l7iyZuOs8P9avcizv5fIRIoqo/edit', descripcion: 'Fuente oficial vigente y alcance; prohíbe usar Candidate y acreditar automáticamente sedes partner.' },
-  { nombre: 'Protocolo de certificación y validación de horas · Noviembre 2026', url: 'https://docs.google.com/document/d/15Jf4000qvlbNR2w95-ZhS1ENa1G4Y0q9g83tkMb1PIE/edit', descripcion: 'Solicitud, revisión de Dirección, bitácora de horas, prácticas, safeguarding, certificaciones Mentor 180 h y Coordinator 300 h.' },
-  { nombre: 'Auditoría de ecosistema SIS, Flex, Life Skills, Extensión Local y English · Noviembre 2026', url: 'https://docs.google.com/document/d/1ydOcGEXPiUdmQhnksIHioFUpKLuy_zxvO2hb8-rT-TU/edit', descripcion: 'Qué hace cada app, integración propuesta SIS como acceso único, hallazgos de Chanak Flex y pruebas pendientes. No implica SSO ya implementado.' },
-  { nombre: 'Familias y estudiantes · Manual SIS · borrador noviembre 2026', url: 'https://drive.google.com/file/d/1Y6VE3uyQ4FOAyZzYhFr_92yftl7LctWN/view', descripcion: 'Manual basado en vistas y componentes del repositorio; mapas esquemáticos, pendiente validación con captura de sesión demo.' },
-  { nombre: 'Mentor · Manual SIS · borrador noviembre 2026', url: 'https://drive.google.com/file/d/1L9XpUWufjREQlnTFziJrwDLfa43riBQw/view', descripcion: 'Manual basado en vistas y componentes del repositorio; mapas esquemáticos, pendiente validación con captura de sesión demo.' },
-  { nombre: 'Coordinación · Manual SIS · borrador noviembre 2026', url: 'https://drive.google.com/file/d/1fRJlk7mJvih-ZDU4HlygnK8Oq4aEipLn/view', descripcion: 'Manual basado en vistas y componentes del repositorio; mapas esquemáticos, pendiente validación con captura de sesión demo.' },
-  { nombre: 'Administración · Manual SIS · borrador noviembre 2026', url: 'https://drive.google.com/file/d/14yAMcskRdn0J1wSXTYTKmaBspoy7HOh_/view', descripcion: 'Manual basado en vistas y componentes del repositorio; mapas esquemáticos, pendiente validación con captura de sesión demo.' },
-  { nombre: 'Dual Diploma · SIS y LMS · borrador noviembre 2026', url: 'https://drive.google.com/file/d/19QX2wrWSbGW5vG0j94_m75CxVwNPjlsE/view', descripcion: 'Manual basado en vistas y componentes del repositorio; mapas esquemáticos, pendiente validación con captura de sesión demo.' },
-  { nombre: 'Portal familiar · Mapa y microtutoriales · borrador noviembre 2026', url: 'https://drive.google.com/file/d/1LkgMyw5jqMI69TqP7CdZTPfNt26SqHW0/view', descripcion: 'Manual basado en vistas y componentes del repositorio; mapas esquemáticos, pendiente validación con captura de sesión demo.' },
-  { nombre: 'Matriz QA de pantallas y capturas · borrador noviembre 2026', url: 'https://drive.google.com/file/d/1wpfMBJj0WTJtJRaYwDTbGThZB7nbTQPd/view', descripcion: 'Manual basado en vistas y componentes del repositorio; mapas esquemáticos, pendiente validación con captura de sesión demo.' },
-  { nombre: 'Dual Diploma · Guía operativa de Training y SIS (revisión noviembre 2026)', url: 'https://docs.google.com/document/d/1sPwWrVJPgDzxS_BHRXF8SKqjprCxXbfynMeWc4y62GI/edit', descripcion: 'Guía de las ocho etapas desde consulta, créditos y Plan de Ruta hasta seguimiento, transcript y diploma. Pendiente de validar conexiones reales SIS–Dual LMS.' },
-  { nombre: 'Manual Microschool & Academic Partnerships · revisión noviembre 2026', url: 'https://docs.google.com/document/d/15bLpxLEzw2Oxu9lDKtq0uhqT8ePknh6sLkLDqPwHkZk/edit', descripcion: 'Producto estratégico activo: captación de instituciones, modelos Chanak-Operated y Partner Learning Center, ruta de viabilidad, permisos, formación, ESA y control de calidad.' },
-  { nombre: 'Política operativa 2026-11 · En revisión interna', url: POLITICA_OPERATIVA_NOV_2026_URL, descripcion: 'Nueva referencia del entrenamiento: dos planes Off-Campus, matrícula anual, pagos privados/ESA, atención bilingüe y límites de servicios. Verificar aprobación de Dirección antes de usar como política pública.' },
   {
     nombre: 'SIS Chanak — Registro académico oficial (entorno de práctica)',
     url: 'https://sis.chanakacademy.org/',
@@ -151,12 +137,20 @@ export const RECURSOS_GENERALES = [
     url: 'https://www.chanakacademy.org/',
     descripcion: 'Programas, tarifas por país y registro escolar FLDOE #134620.',
   },
-  {
-    nombre: 'Carpeta de Drive — Documentación oficial 2026–2027 (FINAL)',
-    url: 'https://drive.google.com/drive/folders/1bPAuhY8-YhHBmUPpqUahXACC_bH_BqxT',
-    descripcion:
-      'Dossiers, políticas académicas, Scope & Sequence, compliance y contratos. Es la fuente oficial de esta formación (acceso interno).',
-  },
+]
+
+// Borradores y documentos internos en revisión (reservados exclusivamente a Administración).
+export const RECURSOS_INTERNOS_ADMIN = [
+  { nombre: 'Auditoría de ecosistema SIS, Flex, Life Skills, Extensión Local y English', url: 'https://docs.google.com/document/d/1ydOcGEXPiUdmQhnksIHioFUpKLuy_zxvO2hb8-rT-TU/edit', descripcion: 'Auditoría técnica interna y pruebas pendientes.' },
+  { nombre: 'Familias y estudiantes · Manual SIS (borrador interno)', url: 'https://drive.google.com/file/d/1Y6VE3uyQ4FOAyZzYhFr_92yftl7LctWN/view', descripcion: 'Borrador técnico pendiente de validación final.' },
+  { nombre: 'Mentor · Manual SIS (borrador interno)', url: 'https://drive.google.com/file/d/1L9XpUWufjREQlnTFziJrwDLfa43riBQw/view', descripcion: 'Borrador técnico pendiente de validación final.' },
+  { nombre: 'Coordinación · Manual SIS (borrador interno)', url: 'https://drive.google.com/file/d/1fRJlk7mJvih-ZDU4HlygnK8Oq4aEipLn/view', descripcion: 'Borrador técnico pendiente de validación final.' },
+  { nombre: 'Administración · Manual SIS (borrador interno)', url: 'https://drive.google.com/file/d/14yAMcskRdn0J1wSXTYTKmaBspoy7HOh_/view', descripcion: 'Borrador técnico pendiente de validación final.' },
+  { nombre: 'Dual Diploma · SIS y LMS (borrador interno)', url: 'https://drive.google.com/file/d/19QX2wrWSbGW5vG0j94_m75CxVwNPjlsE/view', descripcion: 'Borrador técnico pendiente de validación final.' },
+  { nombre: 'Portal familiar · Mapa y microtutoriales (borrador interno)', url: 'https://drive.google.com/file/d/1LkgMyw5jqMI69TqP7CdZTPfNt26SqHW0/view', descripcion: 'Borrador técnico pendiente de validación final.' },
+  { nombre: 'Matriz QA de pantallas y capturas (uso interno)', url: 'https://drive.google.com/file/d/1wpfMBJj0WTJtJRaYwDTbGThZB7nbTQPd/view', descripcion: 'Documento interno de control de calidad.' },
+  { nombre: 'Política operativa 2026-11 · En revisión interna', url: POLITICA_OPERATIVA_NOV_2026_URL, descripcion: 'Pendiente de aprobación de Dirección antes de uso público.' },
+  { nombre: 'Carpeta interna de Drive — Documentación 2026–2027', url: 'https://drive.google.com/drive/folders/1bPAuhY8-YhHBmUPpqUahXACC_bH_BqxT', descripcion: 'Repositorio interno de fuentes y versiones.' },
 ]
 
 // ─────────────────────────────────────────────────────────────
@@ -200,7 +194,7 @@ export const BLOQUES = [
     categoria: 'Currículos',
     horas: 9.75,
     modulos: [
-      { id: 'T3.1', titulo: 'A.C.E. · PACEs y evidencias cuando el PEI lo indique', horas: horasModulo('T3.1'), modalidad: 'Vídeo + lectura + práctica', evaluacion: 'Knowledge Check + caso', video: 'V09', fuentes: ['curriculos', 'currPolicy'] },
+      { id: 'T3.1', titulo: 'A.C.E. · Unidades físicas y evidencias cuando el PEI lo indique', horas: horasModulo('T3.1'), modalidad: 'Vídeo + lectura + práctica', evaluacion: 'Knowledge Check + caso', video: 'V09', fuentes: ['curriculos', 'currPolicy'] },
       { id: 'T3.2', titulo: 'Educación Infantil y Lectoescritura Fonética · Kindergarten y ABCs with Ace and Christi', horas: horasModulo('T3.2'), modalidad: 'Vídeo + lectura + práctica fonética', evaluacion: 'Knowledge Check + caso', video: 'V09b', fuentes: ['curriculos', 'currPolicy'] },
       { id: 'T3.2b', titulo: 'LIFEPAC (Alpha Omega Publications) · Reviewed Alternative Pathway', horas: horasModulo('T3.2b'), modalidad: 'Vídeo + lectura de worktexts', evaluacion: 'Knowledge Check + caso', video: 'V10', fuentes: ['curriculos', 'currPolicy'] },
       { id: 'T3.2c', titulo: 'Christian Light Education (CLE) · Reviewed Alternative Pathway', horas: horasModulo('T3.2c'), modalidad: 'Vídeo + lectura incremental', evaluacion: 'Knowledge Check + caso', video: 'V10b', fuentes: ['curriculos', 'currPolicy'] },

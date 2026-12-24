@@ -114,15 +114,15 @@ const DEFINICIONES_VIDEO = [
     ],
   },
   // ── Currículos ──
-  // 1. A.C.E. (PACEs)
+  // 1. A.C.E. (unidades físicas)
   {
     id: 'V09', orden: 9, bloque: 'Currículos', modulo: 'T3.1', duracion: '8 min', videoUrl: '',
-    titulo: 'A.C.E. · PACEs según el PEI',
-    descripcion: 'PACEs, metas, Checkups, Self Tests y PACE Tests: supervisión cuando el PEI incluye A.C.E.. REQUISITO: La elección de A.C.E. exige para coordinadores al menos una formación presencial de una semana.',
+    titulo: 'A.C.E. · Unidades físicas según el PEI',
+    descripcion: 'Unidades físicas, metas, Checkups, Self Tests y evaluaciones de unidad: supervisión cuando el PEI incluye A.C.E.. REQUISITO: La elección de A.C.E. exige para coordinadores al menos una formación presencial de una semana.',
     guion: [
-      'A.C.E. es una alternativa para estudiantes cuyo PEI contempla el uso de PACEs. Cada PACE permite organizar metas, repaso y evaluación de dominio.',
+      'A.C.E. es una alternativa secundaria para estudiantes cuyo PEI contempla el uso de unidades físicas. Cada unidad permite organizar metas, repaso y evaluación de dominio.',
       'REQUISITO OBLIGATORIO: La elección de A.C.E. requiere para coordinadores por lo menos una formación presencial de una semana para certificación oficial.',
-      'Estructura: Diagnostic Test, PACEs, metas diarias, Checkups, Self Test y PACE Test, con progresión individual.',
+      'Estructura: Diagnostic Test, unidades físicas, metas diarias, Checkups, Self Test y evaluación de unidad, con progresión individual.',
       'El mentor supervisa metas, corrección, Self Tests y evidencias, y registra resultados en el SIS.',
     ],
   },
@@ -139,11 +139,11 @@ const DEFINICIONES_VIDEO = [
   {
     id: 'V09c', orden: 9.6, bloque: 'Currículos', modulo: 'T3.2', duracion: '8 min', videoUrl: '',
     titulo: 'A.C.E. · Reading (ABCs with Ace and Christi)',
-    descripcion: 'Programa fonético intensivo de lectoescritura en inglés (12–15 semanas) y transición fluida a los PACEs de primer grado.',
+    descripcion: 'Programa fonético intensivo de lectoescritura en inglés (12–15 semanas) y transición fluida a las unidades físicas de primer grado.',
     guion: [
       'ABCs with Ace and Christi: fonética sistemática multisensorial para aprender a leer y escribir en inglés con solidez.',
       'Reading Readiness Test: diagnóstico para determinar si el estudiante ingresa a Kindergarten o directamente a ABCs.',
-      'Post-Test fonético de dominio y graduación hacia los PACEs 1001 de primer grado.',
+      'Post-Test fonético de dominio y graduación hacia las unidades físicas iniciales de primer grado.',
     ],
   },
 
@@ -303,7 +303,7 @@ const DEFINICIONES_VIDEO = [
       'SIS como única fuente de verdad académica, de expedientes y documental oficial.',
       'Vista de Administrador: altas, asignaciones de roles, configuración institucional y auditoría.',
       'Vista de Coordinador: supervisión de carteras de mentores, aprobación de PEIs, semáforo de alertas y validación de expedientes.',
-      'Vista de Mentor: seguimiento semanal, registro de notas de dominio (PACE Tests, unit tests) e incidencias.',
+      'Vista de Mentor: seguimiento semanal, registro de notas de dominio (evaluaciones de unidad, unit tests) e incidencias.',
       'Vista de Padres: consulta de boletines (Report Cards), progreso en tiempo real y asistencia.',
       'Vista de Estudiante: visualización de metas activas, progreso curricular y avance hacia la graduación.',
       'Reglas de oro: registros con fechas reales, evidencias contrastables y confidencialidad estricta.',

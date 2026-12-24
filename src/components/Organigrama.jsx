@@ -23,8 +23,8 @@ export default function Organigrama({ onVolver, onVerRol }) {
           <Caja tono="navy" titulo="CHANAK TRAINUP EDUCATION, INC." sub="BOARD OF DIRECTORS" />
           <Linea />
           <div className="grid w-full max-w-xl gap-3 sm:grid-cols-2">
-            <Caja tono="teal" titulo="SCHOOL DIRECTOR / HEAD OF SCHOOL" sub="Mariela Andrade" />
-            <Caja tono="gold" titulo="DIRECTOR OF OPERATIONS & STRATEGIC PARTNERSHIPS" sub="Elías Vidal" />
+            <Caja tono="teal" titulo="SCHOOL DIRECTOR / HEAD OF SCHOOL" sub="Dirección Académica" />
+            <Caja tono="gold" titulo="DIRECTOR OF OPERATIONS & STRATEGIC PARTNERSHIPS" sub="Dirección de Operaciones y Alianzas" />
           </div>
           <Linea />
           <div className="grid w-full gap-4 lg:grid-cols-2">
@@ -57,7 +57,7 @@ export default function Organigrama({ onVolver, onVerRol }) {
       {/* PROYECTOS EN PRIORIDAD (ÁREA ESTRATÉGICA · STANDALONE) */}
       <section className="rounded-2xl border-2 border-gold/50 bg-gold/10 p-5 shadow-sm space-y-4">
         <div>
-          <span className="text-[11px] font-bold uppercase tracking-wider text-navy">Dirección de Operaciones y Alianzas (Elías Vidal)</span>
+          <span className="text-[11px] font-bold uppercase tracking-wider text-navy">Dirección de Operaciones y Alianzas</span>
           <h3 className="mt-1 text-lg font-bold text-navy">🚀 Proyectos en Prioridad · Área Estratégica</h3>
           <p className="text-xs text-navy/75 leading-relaxed">
             Cartera de iniciativas prioritarias de Chanak que requieren coordinación, interlocución institucional, gestión de fondos o montaje de sedes.
