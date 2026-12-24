@@ -1,4 +1,5 @@
-process.env.TRAINUP_MANUALS_READY='yes'
+process.env.SUPABASE_SERVICE_ROLE_KEY='mock-only'
+process.env.VITE_SUPABASE_ANON_KEY='mock-only'
 // node --experimental-test-module-mocks --test scripts/test-manuales.mjs
 import {mock,test} from 'node:test'
 import assert from 'node:assert/strict'
