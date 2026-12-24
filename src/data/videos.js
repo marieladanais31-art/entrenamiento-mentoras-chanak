@@ -1,32 +1,4 @@
-import { VIDEOS_RENDERIZADOS } from './videosRenderizados'
-
-// ============================================================
-// BIBLIOTECA DE VÍDEOS · 2026–2027 · IDs legados preservados
-//
-// Configuración central: cada vídeo es independiente y puede sustituirse sin
-// reconstruir el curso. Para publicar o cambiar un vídeo:
-//   1) pega aquí su `videoUrl` (MP4 directo, YouTube, Vimeo, Google Drive,
-//      Google Vids o cualquier URL), o
-//   2) usa el botón de administración dentro del módulo: la URL guardada en
-//      Supabase (tabla `videos`, modulo_id = id del vídeo) tiene prioridad.
-//
-// Campos: id · titulo · bloque · descripcion · videoUrl · duracion · orden
-//         modulo (módulo donde aparece) · guion (puntos clave del guion)
-// Los guiones completos están en GUIONES_VIDEOS_2026-2027.md
-// ============================================================
-
-export const CATEGORIAS_VIDEO = [
-  'Fundamentos',
-  'Programas',
-  'Currículos',
-  'Académico',
-  'Sistemas',
-  'Operación',
-  'Compliance',
-  'Coordinación',
-  'Desarrollo y acompañamiento',
-]
-
+// Solo se muestran tutoriales de YouTube validados en el registro de Dirección.
 const DEFINICIONES_VIDEO = [
   // ── Fundamentos ──
   {
@@ -47,7 +19,7 @@ const DEFINICIONES_VIDEO = [
     guion: [
       'Chanak International Academy es una escuela privada cristiana K–12 registrada en Florida (FLDOE #134620), operada por Chanak TrainUp Education, Inc., organización sin fines de lucro 501(c)(3).',
       'El nombre viene del hebreo chanak: dedicar, consagrar, instruir. La misión es una educación integral cristiana de excelencia internacional.',
-      'Estatus correctos: MSA-CESS Candidate (no acreditada; decisión de la Comisión prevista para noviembre de 2026). Candid Gold es un sello de transparencia, no una acreditación.',
+      'La acreditación institucional K–12 de Chanak no se transfiere automáticamente a una sede. Candid Gold es un sello de transparencia.',
       'Chanak Central fija el marco académico; los centros y entidades colaboradoras lo implementan.',
       'entidad colaboradora independiente y otras entidades son organizaciones colaboradoras independientes, no departamentos de Chanak.',
     ],
@@ -556,13 +528,15 @@ const DEFINICIONES_VIDEO = [
   },
 ]
 
-// IDs históricos conservados: cada definición se vincula a su MP4 y duración real.
-export const VIDEOS = DEFINICIONES_VIDEO.map((v) => {
-  const render = VIDEOS_RENDERIZADOS.find((x) => x.legacy === v.id)
-  return render ? { ...v, videoUrl: render.videoUrl, subtitulos: render.subtitulos, duracion: render.duracion } : v
-})
-export function videosComplementarios(modulo) {
-  return VIDEOS_RENDERIZADOS.filter((x) => x.modulo === modulo && !x.legacy && Boolean(x.videoUrl))
+export const VIDEOS = DEFINICIONES_VIDEO.map(v=>({...v,videoUrl:''}))
+export function videosComplementarios(){return []}
+export function tutorialPermitido(url){
+  if (!url) return false
+  try {
+    const u=new URL(url)
+    return u.protocol==='https:' && ['www.youtube.com','youtube.com','youtu.be','www.youtube-nocookie.com'].includes(u.hostname)
+      && /^[a-zA-Z0-9_-]{11}$/.test(u.hostname==='youtu.be'?u.pathname.slice(1):u.pathname==='/watch'?u.searchParams.get('v')||'':u.pathname.match(/^\/(?:embed|shorts)\/([\w-]{11})$/)?.[1]||'')
+  }catch{return false}
 }
 
 export function getVideo(id) {

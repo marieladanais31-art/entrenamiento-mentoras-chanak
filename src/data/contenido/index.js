@@ -80,8 +80,33 @@ const CASOS_2027 = {
   ]
 }
 
+const viabilidad = {
+  resumen: 'Estima el coste por estudiante y comprueba si la sede puede sostenerse con las familias confirmadas.',
+  objetivos: ['Separar inversión, gastos fijos y gastos por alumno.', 'Comparar dos escenarios de matrícula y comunicar sus límites.'],
+  lecciones: [
+    {titulo:'Qué se paga y cuándo',guion:[
+      'Registra la adecuación inicial por separado. Anota alquiler, seguros y personal mensuales aunque cambie la matrícula. Calcula por estudiante las licencias, materiales y apoyos necesarios. Usa precios documentados en la misma moneda.',
+      'Empieza por Chanak Flex LMS. Valora conectividad, equipos e impresión local. Si el PEI contempla otra editorial, añade cuadernillos, guías, distribución y envío. Un recurso digital puede reducir el transporte, pero la impresión también tiene un coste.'
+    ]},
+    {titulo:'Qué ocurre si llegan menos familias',guion:[
+      'Caso de práctica en dólares. Inversión inicial de 2.400 distribuida en 12 meses, gastos fijos de 1.600 y 40 por estudiante. Con diez estudiantes el coste mensual unitario es (1.600 + 200) / 10 + 40 = 220. Con seis, asciende a 340.',
+      'Documenta la diferencia y las opciones de ajuste. Remite el análisis a Dirección antes de ofrecer cuotas o descuentos. Confirma la elegibilidad de cualquier ayuda por separado.'
+    ]}
+  ],
+  practica:{situacion:'Una iglesia tiene diez familias interesadas y seis confirmadas. Prepara ambos escenarios con el simulador.',preguntas:['¿Qué cifra usarías para comprometer el alquiler?','¿Qué gastos seguirían si una familia se retira?'],criterio:'El cálculo distingue costes fijos y variables y justifica la decisión con plazas confirmadas.'},
+  evidencia:'Entrega ambos cálculos, las fuentes de los costes y una recomendación a Dirección sin datos personales.',
+  quiz:[
+    {p:'¿Qué cantidad debe usarse para planificar con prudencia?',opciones:['Todos los interesados','Las plazas confirmadas','La capacidad máxima'],correcta:1,explica:'Los interesados pueden no matricularse.'},
+    {p:'¿Qué coste suele variar por alumno?',opciones:['Material individual','Alquiler mensual fijo','Adecuación inicial'],correcta:0,explica:'Cada estudiante necesita materiales según su plan.'},
+    {p:'¿Cuánto suman los gastos fijos y el prorrateo en el ejemplo?',opciones:['1.600','2.400','1.800'],correcta:2,explica:'Se suman 200 mensuales a los 1.600 fijos.'},
+    {p:'Con seis estudiantes, ¿qué coste unitario resulta?',opciones:['220','340','300'],correcta:1,explica:'A los 300 de gastos repartidos se añaden 40 individuales.'},
+    {p:'¿Quién revisa una propuesta de descuento antes de ofrecerla?',opciones:['Dirección','El estudiante','El proveedor de materiales'],correcta:0,explica:'El ejercicio no autoriza a cambiar tarifas.'}
+  ]
+}
+
 export const CONTENIDO = Object.fromEntries(
   Object.entries(BASE).map(([id, base]) => {
+    if(id==='T10.6') return [id,viabilidad]
     const l = LECTURAS[id]
     const quiz = [...(base.quiz || []), ...(QUIZ_EXTRA[id] || [])]
     if (!l) return [id, { ...base, quiz }]

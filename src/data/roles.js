@@ -30,7 +30,7 @@ export const CORE = ['T1.0', 'T1.1', 'T1.2', 'T1.3', 'T1.4']
 export const PROGRAMAS_CHANAK = ['T2.1', 'T2.2', 'T2.4', 'T2.3']
 export const TRONCO_COMUN = [...CORE, ...PROGRAMAS_CHANAK, 'T6.1', 'T6.2']
 const B2 = ['T2.1', 'T2.2', 'T2.3', 'T2.4']
-const B3 = ['T3.1', 'T3.2', 'T3.2b', 'T3.2c', 'T3.3', 'T3.4']
+const B3 = ['T3.4', 'T3.3', 'T3.1', 'T3.2', 'T3.2b', 'T3.2c']
 const B4 = ['T4.1', 'T4.2', 'T4.3', 'T4.4']
 const B5 = ['T5.1', 'T5.2', 'T5.3']
 const B7 = ['T7.1', 'T7.2']
@@ -60,7 +60,7 @@ export const ROLES = [
     unidad: 'Estudiante + familia + plan académico (Off-Campus y Dual Diploma)',
     mensaje: 'El Mentor acompaña al estudiante.',
     modalidades: ['Virtual'],
-    modulos: [...TRONCO_COMUN, ...B3, ...B4, ...B5],
+    modulos: [...TRONCO_COMUN, ...B3, ...B4, ...B5, 'T6.3'],
     sistemas: { SIS: 'completo', PORTAL: 'completo', DUAL: 'cuando corresponda', DRIVE: 'lectura' },
     domina: ['Diagnóstico', 'PEI', 'Vía curricular', 'Scope & Sequence', 'Mastery', 'Evidencias', 'Progreso', 'Intervención', 'Comunicación', 'Off-Campus (Homeschool Guiado)', 'Dual Diploma'],
     escala: ['Créditos, cambios de vía, seguridad, conducta grave, quejas o compromisos económicos → Chanak Central'],
@@ -76,7 +76,7 @@ export const ROLES = [
     unidad: 'Equipo de mentores, profesores de inglés y Life Skills · Off-Campus y Dual Diploma',
     mensaje: 'El Mentor acompaña. El Coordinador supervisa que el sistema funcione.',
     modalidades: ['Virtual'],
-    modulos: [...TRONCO_COMUN, ...B3, ...B4, ...B5, ...B8],
+    modulos: [...TRONCO_COMUN, ...B3, ...B4, ...B5, 'T6.3', ...B8],
     sistemas: { SIS: 'completo + supervisión', PORTAL: 'completo', DUAL: 'completo', DRIVE: 'lectura', ESTADO: 'según asignación' },
     domina: ['Supervisión de mentores', 'Revisión de estudiantes y SIS', 'Verificación de PEI', 'Revisión de evidencia', 'Control de intervenciones', 'Revisión de expedientes', 'Reporting', 'Reuniones', 'Clases de inglés y Life Skills', 'Escalamiento', 'Relación con Chanak Central'],
     escala: ['Incidencias y casos que afectan créditos, seguridad o cumplimiento → Chanak Central'],
