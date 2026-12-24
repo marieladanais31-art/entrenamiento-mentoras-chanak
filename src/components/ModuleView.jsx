@@ -743,11 +743,13 @@ function TarjetaDocumento({ doc, tipo, t: _t }) {
 }
 
 function BloqueDocumentos({ documentos = [], t }) {
-  if (!documentos || documentos.length === 0) return null
+  // Mostrar únicamente documentos con enlace directo verificado (sin botones vacíos ni enlaces genéricos a carpetas).
+  const verificados = (documentos || []).filter((d) => Boolean(resolverUrlDocumento(d)))
+  if (verificados.length === 0) return null
 
-  const necesarios = documentos.filter((d) => clasificarDocumento(d) === 'necesario')
-  const complementarios = documentos.filter((d) => clasificarDocumento(d) === 'complementario')
-  const internos = documentos.filter((d) => clasificarDocumento(d) === 'interno')
+  const necesarios = verificados.filter((d) => clasificarDocumento(d) === 'necesario')
+  const complementarios = verificados.filter((d) => clasificarDocumento(d) === 'complementario')
+  const internos = verificados.filter((d) => clasificarDocumento(d) === 'interno')
 
   return (
     <div className="space-y-4 rounded-2xl bg-white p-5 shadow-sm border border-navy/10">
@@ -755,10 +757,10 @@ function BloqueDocumentos({ documentos = [], t }) {
         <div>
           <h3 className="text-base sm:text-lg font-bold text-navy flex items-center gap-2">
             <span>📚</span>
-            <span>Documentos y Lecturas del Módulo</span>
+            <span>Documentos del módulo</span>
           </h3>
           <p className="text-xs sm:text-sm text-navy/60 mt-0.5">
-            Consulta los documentos oficiales de la carpeta FINAL. Los enlaces secundarios abren la carpeta correspondiente.
+            Solo se muestran enlaces oficiales verificados con acceso directo.
           </p>
         </div>
       </div>
