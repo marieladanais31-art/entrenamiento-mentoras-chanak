@@ -116,11 +116,6 @@ export const BIBLIOTECA = [
 
 export const RECURSOS_GENERALES = [
   {
-    nombre: 'Certificado oficial de acreditación MSA-CESS K–12',
-    url: 'https://drive.google.com/file/d/1pBNOjUI8XwpjBPbyCYX2hfhH4csai5TT/view',
-    descripcion: 'Acreditación otorgada K–12 (código MSA FL175); vigente hasta el 1 de enero de 2034.',
-  },
-  {
     nombre: 'SIS Chanak — Registro académico oficial (entorno de práctica)',
     url: 'https://sis.chanakacademy.org/',
     descripcion:

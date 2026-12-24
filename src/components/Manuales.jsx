@@ -41,11 +41,23 @@ function Acceso({manual,alumno}){
     set({busy:true})
     try{set(await pedir(action,manual,alumno))}catch(e){set({error:e.message})}
   }
-  const action=alumno?(estado.grant?'revoke':'grant'):(estado.allowed?'download':'buy')
+  const action=alumno?(estado.grant?'revoke':'grant'):(estado.allowed?'download':'request')
   return <div aria-live="polite" className="space-y-2 text-sm">
     {estado.busy?<p>Comprobando acceso…</p>:estado.error?<><p>{estado.error}</p><button className="underline" onClick={()=>run('status')}>Actualizar</button></>:<>
-    {alumno&&<p>{estado.grant?'Autorización activa':'Sin autorización administrativa'}. Los pagos conservan su validez.</p>}
-    <button className={boton} onClick={()=>run(action)}>{{grant:'Autorizar sin cobro',revoke:'Retirar autorización',download:'Descargar PDF',buy:'Comprar este PDF · 30 €'}[action]}</button>
+    {alumno&&<p>{estado.grant?'Autorización activa':'Sin autorización administrativa'}.</p>}
+    {action==='request' ? (
+      <div className="space-y-2">
+        <p className="text-xs text-white/85">Para descargar el PDF oficial de este manual, solicita autorización a Administración.</p>
+        <a
+          className={boton+' inline-block'}
+          href={`mailto:info@chanakacademy.org?subject=${encodeURIComponent('Solicitud de acceso a PDF · Manual '+nombres[manual])}&body=${encodeURIComponent('Hola, solicito autorización de Administración para descargar el PDF oficial del manual: '+nombres[manual]+'.')}`}
+        >
+          Solicitar autorización a Administración
+        </a>
+      </div>
+    ) : (
+      <button className={boton} onClick={()=>run(action)}>{{grant:'Autorizar descarga',revoke:'Retirar autorización',download:'Descargar PDF'}[action]}</button>
+    )}
     </>}
   </div>
 }
@@ -88,7 +100,7 @@ export default function Manuales({roles=[],onVolver}){
       <p className="text-xs font-bold tracking-widest">CHANAK  /  TRAINUP 2027</p>
       <h1 className="my-3 text-2xl font-bold">Manuales de procedimientos</h1>
       <select className={campo} value={id} aria-label="Manual" onChange={e=>{select(e.target.value);go(0);search('')}}>{opciones}</select>
-      <p className="my-3 text-sm">Lectura incluida. Cada PDF cuesta 30 € o se descarga con autorización de Chanak para ese manual.</p>
+      <p className="my-3 text-sm">Lectura incluida. La descarga en PDF requiere solicitud y autorización de Administración.</p>
       <Acceso key={id} manual={id}/>
     </section>
     <details className="rounded-xl bg-white p-4">
