@@ -651,6 +651,16 @@ function Desglose({ d, horas, t }) {
   )
 }
 
+function formatDuracionDoc(horas) {
+  const h = Number(horas)
+  if (!Number.isFinite(h) || h <= 0) return null
+  const totalMin = Math.round(h * 60)
+  if (totalMin < 60) return `${totalMin} min`
+  const hh = Math.floor(totalMin / 60)
+  const mm = totalMin % 60
+  return mm === 0 ? `${hh} h` : `${hh} h ${mm} min`
+}
+
 function TarjetaDocumento({ doc, tipo, t: _t }) {
   const urlExacta = resolverUrlDocumento(doc)
   const urlFolder = urlCarpeta(doc.carpeta)
@@ -658,6 +668,7 @@ function TarjetaDocumento({ doc, tipo, t: _t }) {
     .replace(/\.[a-zA-Z0-9]+$/, '')
     .replace(/_/g, ' ')
   const extension = (doc.documento || '').split('.').pop().toUpperCase()
+  const duracionTexto = formatDuracionDoc(doc.horas)
 
   return (
     <div
@@ -682,9 +693,9 @@ function TarjetaDocumento({ doc, tipo, t: _t }) {
           <span className="rounded bg-navy/10 px-2 py-0.5 text-[11px] font-bold uppercase tracking-wider text-navy">
             {extension}
           </span>
-          {doc.horas ? (
+          {duracionTexto ? (
             <span className="rounded bg-teal/15 px-2 py-0.5 text-xs font-semibold text-teal">
-              ⏱️ {doc.horas} h
+              ⏱️ {duracionTexto}
             </span>
           ) : null}
         </div>
@@ -692,10 +703,6 @@ function TarjetaDocumento({ doc, tipo, t: _t }) {
 
       <div className="mt-2 text-xs sm:text-sm text-navy/80 leading-relaxed">
         <b className="text-navy">📖 Qué sección leer:</b> {doc.que}
-      </div>
-
-      <div className="mt-1 text-[11px] text-navy/55 font-mono">
-        Archivo oficial: {doc.carpeta} › {doc.documento}
       </div>
 
       {tipo === 'interno' && (
@@ -716,34 +723,20 @@ function TarjetaDocumento({ doc, tipo, t: _t }) {
             <span>↗</span>
           </a>
         ) : (
-          <div className="flex flex-wrap items-center gap-2">
-            <button
-              type="button"
-              onClick={() =>
-                alert(
-                  `El archivo "${doc.documento}" está en Google Drive. El enlace directo a su ID exacto está en proceso de asignación por la administración.\n\nPulsa en "Consultar carpeta en Drive" para abrirlo en la carpeta "${doc.carpeta}".`
-                )
-              }
-              className="inline-flex items-center gap-1.5 rounded-xl bg-navy/15 px-3.5 py-2 text-xs sm:text-sm font-semibold text-navy/80 hover:bg-navy/20 transition"
-            >
-              <span>📄 Abrir documento</span>
-              <span className="text-[11px] font-normal text-amber-800">(ID directo pendiente)</span>
-            </button>
-            <span className="text-xs text-amber-900 bg-amber-100/70 border border-amber-300/60 rounded-lg px-2.5 py-1">
-              ⚠️ Localizar como <b>{doc.documento}</b>
-            </span>
-          </div>
+          <a
+            href={urlFolder}
+            target="_blank"
+            rel="noreferrer"
+            className="inline-flex items-center gap-1.5 rounded-xl bg-teal px-4 py-2 text-xs sm:text-sm font-bold text-white shadow-xs hover:bg-teal/90 transition"
+          >
+            <span>📂 Abrir carpeta oficial</span>
+            <span>↗</span>
+          </a>
         )}
 
-        <a
-          href={urlFolder}
-          target="_blank"
-          rel="noreferrer"
-          className="text-xs sm:text-sm font-semibold text-teal hover:underline flex items-center gap-1 ml-auto"
-        >
-          <span>📂 Consultar carpeta en Drive ({doc.carpeta})</span>
-          <span>→</span>
-        </a>
+        <span className="text-xs text-navy/55 ml-auto">
+          Carpeta: {doc.carpeta}
+        </span>
       </div>
     </div>
   )

@@ -3,7 +3,8 @@ import { progresoPorRol, faltantesContactoMenores } from '../lib/calculos'
 import { getModulo, numModulo } from '../data/curriculum'
 
 // «TU RUTA» (avance por rol) y «TUS SISTEMAS». Cada rol activa sus módulos, sistemas y checklist.
-export default function RutaRoles({ progreso, roles, contactoMenores, onAbrirModulo, onVerRol }) {
+export default function RutaRoles({ progreso, roles, contactoMenores, onAbrirModulo, onVerRol, idioma = 'es' }) {
+  const en = idioma === 'en'
   const lista = roles.filter((id) => ROL_POR_ID[id])
   const directo = tieneContactoDirecto(lista, contactoMenores)
   const ocasional = !directo && tieneContactoOcasional(lista)
@@ -27,24 +28,32 @@ export default function RutaRoles({ progreso, roles, contactoMenores, onAbrirMod
   return (
     <div className="space-y-4">
       <section className="rounded-2xl bg-white p-5 shadow-sm">
-        <div className="text-[12px] font-bold uppercase tracking-[0.18em] text-teal">Tu ruta</div>
-        <p className="mt-1 text-xs text-navy/55">Cada rol asignado activa sus módulos obligatorios. Los permisos de cada rol no se mezclan.</p>
+        <div className="text-[12px] font-bold uppercase tracking-[0.18em] text-teal">{en ? 'Your track' : 'Tu ruta'}</div>
+        <p className="mt-1 text-xs text-navy/55">
+          {en
+            ? 'Each assigned role unlocks its required modules. Role permissions remain separate.'
+            : 'Cada rol asignado activa sus módulos obligatorios. Los permisos de cada rol no se mezclan.'}
+        </p>
         <ul className="mt-3 space-y-2.5">
-          <Fila etiqueta="Tronco común" pct={core} sub="Chanak, programas, safeguarding y datos" />
+          <Fila
+            etiqueta={en ? 'Core Foundation' : 'Tronco común'}
+            pct={core}
+            sub={en ? 'Chanak, programs, safeguarding, and data' : 'Chanak, programas, safeguarding y datos'}
+          />
           {lista.map((id) => {
             const r = progresoPorRol(progreso, id, contactoMenores)
             if (!r) return null
             return (
               <Fila
                 key={id}
-                etiqueta={r.rol.nombre}
+                etiqueta={en ? (r.rol.nombreEn || r.rol.nombre) : r.rol.nombre}
                 pct={r.pct}
-                sub={`${r.hechos}/${r.total} módulos${r.rutasPendientes.length ? ` · en preparación: ${r.rutasPendientes.join(', ')}` : ''}`}
+                sub={`${r.hechos}/${r.total} ${en ? 'modules' : 'módulos'}${r.rutasPendientes.length ? ` · ${en ? 'in preparation' : 'en preparación'}: ${r.rutasPendientes.join(', ')}` : ''}`}
                 onClick={onVerRol ? () => onVerRol(id) : undefined}
               />
             )
           })}
-          {lista.length === 0 && <li className="text-xs text-navy/55">Aún no has elegido rama.</li>}
+          {lista.length === 0 && <li className="text-xs text-navy/55">{en ? 'You have not selected a track yet.' : 'Aún no has elegido rama.'}</li>}
         </ul>
         {faltan.length > 0 && (
           <div className="mt-4 rounded-xl border-l-4 border-coral bg-coral/8 px-4 py-3 text-xs leading-relaxed text-navy/80">
