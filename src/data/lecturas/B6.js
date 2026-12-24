@@ -240,6 +240,14 @@ export const LECTURAS_B6 = {
           'Errores frecuentes: confundir Extensión Local con tiempo libre o entretenimiento; usar objetivos no observables; evaluar solo con un examen memorístico; acumular evidencias para el final del trimestre; olvidar la lengua cooficial cuando el contexto la exige; dejar que el refuerzo de inglés ocupe todo el 20 %; y prometer créditos. Tu práctica consiste en diseñar objetivos por banda y una rúbrica aplicada. El entregable del módulo es un plan de Extensión Local de un trimestre para un nivel, con objetivos, actividades y evidencias, redactado sin datos reales de estudiantes.',
         ],
       },
+      {
+        titulo: 'Actualización v3: Extensión Local internacional (ES / US / PA) y rúbrica 30/40/30',
+        guion: [
+          'La versión vigente de Extensión Local opera de manera internacional con rutas configurables por país e idioma: España (incluidas lenguas cooficiales), Estados Unidos (Florida / Spanish 1, 2 y conversación), Panamá (referencia MEDUCA) y Atlas de referencia para 9 países. Ya no está limitada a España.',
+          'Existen dos vías posibles que nunca deben duplicar créditos: (A) reconocimiento de documentación académica oficial del país de residencia, o (B) evaluación interna mediante proyectos Chanak. Cada entrega mensual incluye la ficha de seguimiento y evidencia verificable.',
+          'Rúbrica oficial de proyectos de Extensión Local: 30 % conocimiento, 40 % ejecución y 30 % conexión local. El mentor evalúa la evidencia, Coordinación valida cuando corresponde a reconocimiento de estudios y el resultado se integra en el boletín y en el expediente oficial del SIS.',
+        ],
+      },
     ],
     desglose: {
       video: 0.25,

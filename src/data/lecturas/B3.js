@@ -270,6 +270,14 @@ export const LECTURAS_B3 = {
           'Fíjate en lo que no hiciste. No dijiste «sí» en la llamada para mantener contenta a la familia. No dejaste que el estudiante empezara con el material nuevo antes de la resolución. No prometiste que el trabajo hecho con A.C.E. en Science se convalidaría. No presentaste Flex como una salida fácil a un problema de rendimiento sin revisar antes las causas. Y no usaste en la nota ningún dato personal del estudiante. Así se protege a la vez la autoridad de la familia, la integridad del expediente y el estándar académico.',
         ],
       },
+      {
+        titulo: 'Actualización operativa 2026–2027: Chanak Flex digital e imprimible A4, Mastery Learning y FlexGradeInbox',
+        guion: [
+          'Chanak Flex LMS es el estándar curricular principal de Chanak International Academy para K–12. Funciona tanto en modalidad digital como en versión imprimible en formato A4: la familia o la sede pueden imprimir una unidad individual o el curso completo para trabajar sin conexión y registrar posteriormente las evidencias.',
+          'Reglas de dominio (Mastery Learning): la secuencia exige completar Checkups de verificación formativa, alcanzar el 90 % mínimo en el Self-Test de preparación (cuando corresponda) y superar el Unit Test supervisado con un mínimo del 80 % para desbloquear la siguiente unidad. El desbloqueo del Unit Test utiliza el PIN temporal del supervisor/mentor y nunca debe compartirse con el estudiante.',
+          'Flujo de calificaciones hacia el expediente oficial: al finalizar una unidad evaluada en Chanak Flex, el resultado llega a FlexGradeInbox en el SIS. El mentor revisa la evidencia, comprueba que no existan duplicados, aprueba o devuelve para corrección y registra la nota aprobada en el expediente académico oficial. Chanak Flex orienta y evalúa el aprendizaje diario; el SIS conserva siempre el registro oficial y los Report Cards.',
+        ],
+      },
     ],
     desglose: {
       video: 0.25,

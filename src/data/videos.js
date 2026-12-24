@@ -538,6 +538,17 @@ const DEFINICIONES_VIDEO = [
       'Sesiones grupales con reglas de seguridad y asistencia por ID.',
     ],
   },
+  {
+    id: 'V38', orden: 38, bloque: 'Crecimiento y sistemas', modulo: 'T10.6', duracion: '6 min', videoUrl: '',
+    titulo: 'Presupuesto de una microschool · Coste por estudiante',
+    descripcion: 'Cómo estimar viabilidad mensual usando una sola moneda, costes fijos, variables e inversión inicial prorrateada.',
+    guion: [
+      'Usa siempre una única moneda y presupuestos vigentes verificables.',
+      'Separa costes fijos (local, personal, operación) de costes variables por estudiante (impresión de Chanak Flex o unidades físicas si el PEI lo indica).',
+      'Prorratea la inversión inicial en meses realistas y prueba escenarios con menos matrícula de la esperada.',
+      'Esta herramienta orienta la planificación local: no fija tarifas de Chanak ni presupone elegibilidad ESA.',
+    ],
+  },
 ]
 
 export const VIDEOS = DEFINICIONES_VIDEO.map(v=>({...v,videoUrl:''}))

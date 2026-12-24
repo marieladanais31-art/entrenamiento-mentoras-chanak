@@ -121,6 +121,11 @@ export const LECTURAS_B2 = {
       { titulo: 'Práctica: orientar sin prometer', guion: [
         'Una familia de Panamá pregunta cuánto pagará y cuántos créditos se reconocerán. Identifica el curso y pide el historial oficial por el canal autorizado. Muestra la referencia pública de Panamá y explica que la ruta y el importe exactos se confirman por escrito. Registra la consulta y remite el expediente a Coordinación.',
       ] },
+      { titulo: 'Actualización web oficial 2026–2027: Standard, Honors e itinerarios acelerados', guion: [
+        'Diploma Standard: 24 créditos en total. Máximo 18 créditos transferibles de la escuela local previa y mínimo 6 créditos directos con Chanak (independientemente de la duración del itinerario). Los 6 créditos comunes incluyen: English I (1), English II (1), U.S. History (1), U.S. Government (0,5), Economics (0,5), Life Skills, Character & Leadership (1) y una electiva de libre elección (1).',
+        'Diploma Honors: 26 créditos de secundaria, o 24 créditos de secundaria más 1 crédito universitario reconocido por separado (Dual Enrollment se matricula directamente en la universidad y Chanak evalúa su reconocimiento). World Geography y HOPE se evalúan por transferencia según la auditoría individual.',
+        'Itinerarios disponibles: 4 años, 3 años, 2 años o intensivo de 1 año según el grado de ingreso y créditos reconocidos. La distribución específica de los cuatro niveles de Life Skills y sus horas de servicio en itinerarios acelerados se confirma siempre en el Plan de Ruta escrito por Dirección Académica.',
+      ] },
     ],
   },
 
@@ -180,6 +185,14 @@ export const LECTURAS_B2 = {
           'Situación. Un estudiante de 16 años, en la etapa Builder y cursando el Dual Diploma, entrega como evidencia de empleabilidad un párrafo copiado de internet sobre «cómo hacer un buen CV». El grupo de videollamada en el que participa reúne estudiantes de 15 a 17 años. Primer paso: identificas su etapa (Builder, por su edad, aunque comparta grupo con estudiantes Explorer y Launch) y el área del reto (empleabilidad). Segundo paso: valoras la evidencia. No es válida, porque no demuestra aprendizaje propio: no hay ninguna decisión, producto ni reflexión del estudiante.',
           'Tercer paso: hablas con él en privado, sin humillar, y le propones una evidencia auténtica. Por ejemplo, redactar su propio CV con su formación, sus actividades y sus experiencias de servicio; preparar una presentación profesional breve; y realizar una entrevista simulada grabada con preguntas que tú le formules. Le pides también una reflexión corta: qué fortalezas descubrió al escribir el CV, qué le costó en la entrevista y cómo conecta esto con lo que quiere hacer después. Acordáis una fecha de entrega realista. Así el reto vuelve a ser un reto y no un trámite.',
           'Cuarto paso: registras el reintento y la nueva fecha en el SIS y en la Plataforma Life Skills, para que quede trazabilidad y no salte una alerta por incumplimiento sin explicación. Si el estudiante no entrega en la nueva fecha, aplicas el plan de recuperación y avisas a coordinación, porque se trata de un crédito del Dual Diploma que afecta a su Plan de Ruta. Cuando entrega, revisas la evidencia, la incorporas a su portafolio y reconoces el esfuerzo con ChanakCoins según el sistema de mérito. Resultado: una evidencia auténtica, un registro coherente y un estudiante que ha aprendido algo útil para su vida.',
+        ],
+      },
+      {
+        titulo: 'Actualización v5.0: etapas oficiales, rúbrica 40/30/30, 60 h de servicio y ChanakCoins',
+        guion: [
+          'Nomenclatura oficial vigente en todas las plataformas: Seeds (Kindergarten a Grade 2), Sprouts (Grades 3 a 5), Pathfinders (Grades 6 a 8), Foundation (Grade 9), Explorer (Grade 10), Builder (Grade 11) y Launch (Grade 12). No deben utilizarse etiquetas antiguas como Seedling, Junior 1 o Junior 2.',
+          'Evaluación y créditos de High School: la rúbrica oficial asigna 40 puntos a la evidencia del proyecto, 30 puntos a la referencia externa y 30 puntos a la reflexión personal, con dominio mínimo de 80 puntos sobre 100. Cada año incluye tres proyectos ancla (Q1, Q2 y Q3) y el cierre anual del portafolio: 0,25 créditos por cada nivel de High School (1,0 crédito completo al completar los cuatro niveles). Horas mínimas de servicio previstas: Foundation 15 h, Explorer 20 h, Builder 25 h y Launch Capstone Project (60 h documentadas en total).',
+          'ChanakCoins (sistema de incentivos, nunca nota académica): las monedas reconocen constancia, unidades completadas, devocionales, cápsulas y servicio con límites diarios y aprobación familiar o del mentor según la actividad. Los niveles de confianza son Sembrador, Mayordomo y Embajador. Las calificaciones académicas oficiales del expediente y del Transcript se basan exclusivamente en evidencias y dominio evaluado, jamás en el saldo de ChanakCoins.',
         ],
       },
     ],
