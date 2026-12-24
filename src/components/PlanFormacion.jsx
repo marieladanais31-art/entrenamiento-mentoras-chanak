@@ -1,22 +1,32 @@
-import { PLAN_FORMACION } from '../data/planFormacion'
+import {useState} from 'react'
+import {PLAN_FORMACION} from '../data/planFormacion'
+import actividades from '../data/practicas2027.json'
 
-export default function PlanFormacion() {
-  const csv = "ID_actividad,Persona_ID,Rol,Area,Fecha,Actividad,Fuente_y_version,Minutos_reales,Evidencia,Supervisor,Estado_revision,Fecha_validacion,Resolucion\n" + [...PLAN_FORMACION.mentor, ...PLAN_FORMACION.coordinador].map((area) => `,,,${area.id},,,,,,,programada,,`).join("\n")
-  return <section className="rounded-2xl border border-gold/40 bg-white p-5 shadow-sm">
-    <h2 className="text-lg font-bold text-navy">Plan completo · Mentor 180 h / Coordinator 300 h</h2>
-    <p className="mt-2 text-sm leading-relaxed text-navy/75">Las horas de cada módulo son una estimación breve de sus actividades. La certificación incluye además autoestudio aplicado, currículo elegido, práctica supervisada y portafolio. Las metas son 180 y 300 h; la distribución siguiente es una programación propuesta, no horas ya realizadas ni aprobadas por MSA.</p>
-    <p className="mt-2 text-xs leading-relaxed text-navy/70">El self-study consultado distingue 180 h para personal experimentado y 300 h para personal nuevo. La nueva distribución por rol requiere una actualización documental por dirección, manteniendo el historial de versiones.</p>
-    {['mentor', 'coordinador'].map((rol) => <details key={rol} className="mt-4 rounded-xl bg-cream p-3">
-      <summary className="cursor-pointer font-bold text-navy">{rol === 'mentor' ? 'Mentor · 180 h (incluye las 50 h de currículo y práctica)' : 'Coordinator · +120 h sobre Mentor = 300 h acumuladas'}</summary>
-      <div className="mt-3 space-y-3">{PLAN_FORMACION[rol].map((area) => <div key={area.id} className="rounded-xl bg-white p-3 text-xs leading-relaxed text-navy/75">
-        <h3 className="text-sm font-bold text-teal">{area.id} · {area.titulo} · {area.horas} h previstas</h3>
-        <p className="mt-1">{area.actividad}</p><p className="mt-1"><b>Evidencia:</b> {area.evidencia}</p>
-      </div>)}</div>
-    </details>)}
-    <p className="mt-4 text-xs leading-relaxed text-navy/75"><b>Cómo se acredita:</b> bitácora con fecha, actividad, fuente/versión, minutos reales, evidencia y supervisor; descontar pausas y duplicados. Dirección revisa el tiempo y la competencia demostrada. Completar módulos o alcanzar una cifra no autoriza por sí solo la certificación. Una práctica más breve no recibe horas ficticias: se programan nuevas actividades útiles.</p>
-    <div className="mt-3 flex flex-wrap gap-4 text-xs font-bold text-teal"><a href="/formacion/PLAN_FORMACION_180_300.md" download className="underline">Descargar plan completo</a><a href="/formacion/FLORIDA_PRESENCIAL_Y_EVALUACIONES.md" download className="underline">Descargar guía Florida y evaluaciones</a></div>
-    <a className="mt-3 inline-block text-xs font-bold text-teal underline" href="https://drive.google.com/file/d/11l7EomB_1f3qbXIfYmTwKefUgVbiGoTv/view" target="_blank" rel="noreferrer">Plan, fuentes y protocolo de validación →</a>
-    <a className="ml-4 mt-3 inline-block text-xs font-bold text-teal underline" href="https://drive.google.com/file/d/1rWXD-Or5SEL1lafPY1UZd--wmx7XL6SZ/view" target="_blank" rel="noreferrer">Florida y evaluaciones →</a>
-    <a className="ml-4 mt-3 inline-block text-xs font-bold text-teal underline" href={"data:text/csv;charset=utf-8," + encodeURIComponent(csv)} download="BITACORA_FORMACION.csv">Descargar bitácora →</a>
+export default function PlanFormacion(){
+  const [nivel,elegir]=useState('mentor')
+  const [filtro,buscar]=useState('')
+  const areas=PLAN_FORMACION[nivel]
+  const tareas=actividades.filter(a=>areas.some(b=>a[0]===b.id))
+  const csv=['Actividad,Area,Tarea,Horas_previstas,Fecha,Minutos_reales,Referencia,Supervisor,Revision,Estado',...tareas.map(([id,h,t,,,,,code])=>[code,id,t,h,'','','','','','Programada'].map(v=>JSON.stringify(String(v))).join(','))].join('\r\n')
+  return <section className="my-4 space-y-4 rounded-2xl bg-white p-4 text-navy shadow-sm">
+    <h2 className="text-xl font-bold">Prácticas y horas</h2>
+    <div className="grid gap-2 sm:grid-cols-2">{['mentor','coordinador'].map(r=><button type="button" key={r} aria-pressed={nivel===r} className={'rounded-xl p-3 font-bold '+(nivel===r?'bg-navy text-white':'bg-cream text-navy')} onClick={()=>{elegir(r);buscar('')}}>{r==='mentor'?'Mentor · 180 h':'Coordinador · 300 h'}</button>)}</div>
+    <p className="text-sm">{nivel==='mentor'?'26 actividades de formación y práctica. El tronco común se verifica con los controles de comprensión.':'180 h de mentoría + 120 h adicionales en 20 actividades. Consulta la base en Mentor y evita duplicar horas.'}</p>
+    <p className="text-sm">Registra solo los minutos trabajados. La previsión orienta el calendario. Dirección valida las horas, la práctica supervisada y la evaluación antes de certificar.</p>
+    <a className="block font-bold text-teal underline" href={'data:text/csv;charset=utf-8,%EF%BB%BF'+encodeURIComponent(csv)} download={'Bitacora_'+nivel+'_2027.csv'}>Descargar bitácora de {nivel==='mentor'?'mentor':'especialización'}</a>
+    <input type="search" aria-label="Buscar actividad" value={filtro} onChange={e=>buscar(e.target.value)} className="w-full rounded-xl border p-3" placeholder="Buscar por tarea, caso o código" />
+    {areas.map((a,i)=>{
+      const rows=tareas.filter(x=>x[0]===a.id&&x.join(' ').toLowerCase().includes(filtro.trim().toLowerCase()))
+      if(!rows.length)return null
+      return <details key={a.id} open={i===0||!!filtro} className="rounded-xl bg-cream p-3">
+        <summary className="cursor-pointer font-bold">{a.id} · {a.titulo} · {a.horas} h</summary>
+        {rows.map(([,h,t,c,p,e,r,id])=><article key={id} className="mt-3 space-y-2 rounded-xl bg-white p-4 text-sm leading-6">
+          <h3 className="text-base font-bold text-teal">{id} · {t}</h3>
+          <p>{h.replace('.',',')} h previstas</p><p>{c}</p><p>{p}</p>
+          <p><b>Evidencia · </b>{e}</p><p><b>Criterio · </b>{r}</p>
+        </article>)}
+      </details>
+    })}
+    {!tareas.some(x=>x.join(' ').toLowerCase().includes(filtro.trim().toLowerCase()))&&<p>No hay resultados en esta ruta.</p>}
   </section>
 }

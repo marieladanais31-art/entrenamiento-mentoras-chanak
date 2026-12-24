@@ -22,6 +22,7 @@ export default function HoursLog({ mentora, progreso, onVolver }) {
         </button>
       </div>
 
+      <PlanFormacion />
       <div className="print-area rounded-2xl bg-white p-5 shadow-sm">
         {/* Encabezado para la versión impresa */}
         <div className="border-b border-navy/10 pb-4">
@@ -100,7 +101,7 @@ export default function HoursLog({ mentora, progreso, onVolver }) {
           </div>
         )}
 
-        <PlanFormacion />
+
         {/* Pie para la versión impresa */}
         <div className="mt-6 border-t border-navy/10 pt-4 text-[12px] leading-relaxed text-navy/45">
           {t('horas.pieEvidencia')}
