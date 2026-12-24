@@ -169,7 +169,7 @@ export const LECTURAS_B7 = {
           'Texas, programa TEFA (Texas Education Freedom Accounts): Chanak cuenta con estatus de proveedor educativo aprobado en Texas a través de Odyssey. Las familias que reciben fondos TEFA pueden cursar programas académicos con Chanak.',
           'Wyoming, programa Wyoming ESA (Education Savings Accounts): Chanak ha obtenido la aprobación oficial como Education Service Provider, permitiendo la matriculación de estudiantes del estado bajo su programa de libertad educativa.',
           'Arizona, programa Arizona ESA (Empowerment Scholarship Account): Chanak está registrada y aprobada ante el Departamento de Educación de Arizona (ADE) y activa para transacciones educativas mediante ClassWallet.',
-          'Otros estados en proceso de gestión: en estados como Arkansas (EFA) y West Virginia (Hope Scholarship), Chanak continúa tramitando su incorporación. Mientras la aprobación formal no esté emitida, se orienta a las familias particulares sin prometer cobro con fondos.',
+          'Otros estados en proceso de gestión: en estados como West Virginia (Hope Scholarship), Chanak continúa tramitando su incorporación. Mientras la aprobación formal no esté emitida, se orienta a las familias particulares sin prometer cobro con fondos.',
           'Consecuencia práctica para la mentora: cuando una familia de Utah, Texas, Wyoming o Arizona consulte, confirmas que Chanak es un proveedor aprobado en sus respectivos programas estatales. Recuerda siempre la regla innegociable: STATE FUNDING ≠ CURRICULUM. Los fondos estatales financian el acceso; el rigor, los estándares y la evaluación de dominio al 80 % los establece y custodia Chanak.',
         ],
       },

@@ -124,7 +124,7 @@ export const LECTURAS_B2 = {
       { titulo: 'Actualización web oficial 2026–2027: Standard, Honors e itinerarios acelerados', guion: [
         'Diploma Standard: 24 créditos en total. Máximo 18 créditos transferibles de la escuela local previa y mínimo 6 créditos directos con Chanak (independientemente de la duración del itinerario). Los 6 créditos comunes incluyen: English I (1), English II (1), U.S. History (1), U.S. Government (0,5), Economics (0,5), Life Skills, Character & Leadership (1) y una electiva de libre elección (1).',
         'Diploma Honors: 26 créditos de secundaria, o 24 créditos de secundaria más 1 crédito universitario reconocido por separado (Dual Enrollment se matricula directamente en la universidad y Chanak evalúa su reconocimiento). World Geography y HOPE se evalúan por transferencia según la auditoría individual.',
-        'Itinerarios disponibles: 4 años, 3 años, 2 años o intensivo de 1 año según el grado de ingreso y créditos reconocidos. La distribución específica de los cuatro niveles de Life Skills y sus horas de servicio en itinerarios acelerados se confirma siempre en el Plan de Ruta escrito por Dirección Académica.',
+        'Itinerarios disponibles: 4 años, 3 años, 2 años o intensivo de 1 año según el grado de ingreso y créditos reconocidos. En el itinerario acelerado de 1 año, los requisitos correspondientes de Life Skills pueden convalidarse mediante una evaluación/test institucional autorizado por Dirección Académica. La distribución exacta en los demás itinerarios acelerados se confirma por escrito en el Plan de Ruta.',
       ] },
     ],
   },

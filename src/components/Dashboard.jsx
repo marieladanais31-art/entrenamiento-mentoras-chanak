@@ -110,9 +110,23 @@ export default function Dashboard({
           </button>
         </div>
         <div className="mt-4 flex flex-wrap gap-4 text-sm font-bold">
-          <a className="underline" href="#ruta">Mis módulos</a>
-          <a className="underline" href="#avance">Mi progreso</a>
-          {esMentorOCoord && <a className="underline" href="#certificacion">Mi certificación</a>}
+          <a className="underline" href="#ruta">{idioma === 'en' ? 'My modules' : 'Mis módulos'}</a>
+          <a className="underline" href="#avance">{idioma === 'en' ? 'My progress' : 'Mi progreso'}</a>
+          {esMentorOCoord && <a className="underline" href="#certificacion">{idioma === 'en' ? 'My certification' : 'Mi certificación'}</a>}
+        </div>
+        <div className="mt-4 grid gap-2 rounded-xl bg-white/10 p-3 text-xs sm:grid-cols-3">
+          <div>
+            <b className="block text-gold">{idioma === 'en' ? '1. Your progress is saved' : '1. Tu progreso se guarda'}</b>
+            <span className="text-white/85">{idioma === 'en' ? 'Continue right where you left off at your own pace.' : 'Continúa donde lo dejaste, a tu ritmo.'}</span>
+          </div>
+          <div>
+            <b className="block text-gold">{idioma === 'en' ? '2. Certified Mentor' : '2. Mentor Certificado'}</b>
+            <span className="text-white/85">{idioma === 'en' ? 'Issued after completing Mentor track + 180 verified hours.' : 'Al terminar la ruta de Mentor + 180 h verificadas.'}</span>
+          </div>
+          <div>
+            <b className="block text-gold">{idioma === 'en' ? '3. Certified Coordinator' : '3. Coordinador Certificado'}</b>
+            <span className="text-white/85">{idioma === 'en' ? 'Issued after completing Coordinator track + 300 cumulative verified hours.' : 'Al terminar Coordinador + 300 h acumuladas verificadas.'}</span>
+          </div>
         </div>
       </section>
 
