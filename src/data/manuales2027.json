@@ -191,6 +191,43 @@
    6
   ],
   [
+   "Cómo se acredita la formación",
+   [
+    "Mentor · 180 horas reales verificadas. M1 formación y protección de menores, 50 h. M2 autoestudio aplicado, 30 h. M3 laboratorio, 30 h. M4 currículo y práctica supervisada, 50 h. M5 portafolio y defensa, 20 h.",
+    "Coordinación · 300 horas acumuladas. A las 180 anteriores se añaden 30 de especialización, 30 de supervisión, 30 de auditoría, 20 de proyecto y 10 de defensa. La base ya verificada se conserva una sola vez.",
+    "Las horas indicadas sirven para programar el trabajo. Anota el tiempo efectivo. El tronco común se comprueba por lectura o vídeo y evaluación de comprensión. Los casos M1 sirven de orientación para las tutorías y actividades previstas. No añaden entregas obligatorias al tronco común.",
+    "Ejemplo. Dos sesiones de 75 minutos y otra de 30 suman 180 minutos, equivalentes a 3 horas. Si utilizas el mismo trabajo en una defensa, registra únicamente la preparación nueva y la defensa.",
+    "Al finalizar, Dirección revisa horas, prácticas, evaluación, protección de menores y evidencias antes de resolver. El porcentaje de pantalla no certifica por sí solo."
+   ]
+  ],
+  [
+   "Rúbrica de observación y defensa",
+   [
+    "El supervisor comprueba cuatro dimensiones por separado. Asigna un nivel a cada una y cita una acción observable.",
+    "Exactitud académica · El objetivo corresponde al PEI y se demuestra con una muestra válida.",
+    "Aplicación operativa · La persona utiliza su perfil, registra el evento y verifica el resultado en el expediente correcto.",
+    "Protección e integridad · Utiliza los datos imprescindibles, conserva el original y comunica una alerta por el canal adecuado. Una deficiencia en protección o integridad requiere corrección independiente de las demás puntuaciones.",
+    "Intervención y comunicación · La devolución indica qué mejorar y acuerda un plazo y una nueva comprobación.",
+    "Niveles · No demostrado si falta evidencia. Con apoyo si precisa instrucciones. Autónomo si resuelve y documenta por sí mismo. Consistente si lo demuestra en más de un caso y corrige desviaciones.",
+    "Ejemplo. El mentor detecta una nota duplicada y pide el original, pero envía la imagen por un canal personal. Debe repetir el procedimiento por el canal seguro y comunicar el incidente antes de cerrar la revisión."
+   ]
+  ],
+  [
+   "Bitácora de práctica y revisión",
+   [
+    "Registra una fila por sesión. Conserva el ID del caso, el área, el objetivo, el tiempo real y el archivo que permite comprobar la actuación. No incluyas información sensible.",
+    "Ejemplo de referencia · M3.4 · Caso DEMO-07 · 09:00 a 10:15 · 75 minutos. Entrevista con familia simulada. Se localizó el intento original y se acordó una corrección. Revisión pendiente del supervisor.",
+    "Código de actividad y caso __________________________",
+    "Fecha e intervalo __________________________________",
+    "Pausas y minutos efectivos _________________________",
+    "Fuente y versión ___________________________________",
+    "Decisión y evidencia ________________________________",
+    "Supervisor y estado ________________________________",
+    "Ajuste solicitado y fecha de revisión _________________",
+    "Resolución y responsable ___________________________"
+   ]
+  ],
+  [
    "Seis compromisos de aprendizaje",
    [
     "Una enseñanza exigente puede adaptarse al ritmo del alumno y conservar la misma expectativa de dominio.",
@@ -1537,6 +1574,201 @@
     "Registro complementario de servicio",
     "Fecha · Actividad y entidad · Horas netas · Confirmación y evidencia"
    ]
+  ],
+  [
+   "M1 · Formación y protección",
+   [
+    "M1.1 · Identidad y retrato del estudiante · 8 h previstas",
+    "Una familia define el éxito como terminar muchas páginas. Relaciona un objetivo de autonomía con uno de servicio y demuestra cómo observarías ambos durante una semana.",
+    "Compara la respuesta inicial del alumno con una explicación sin ayuda. Separa lo que notaste de lo que interpretaste.",
+    "Evidencia · Registro de dos conductas, fecha y ejemplo de una pregunta de mentoría.",
+    "Criterio · Otra persona puede identificar qué cambió en el alumno sin contar páginas.",
+    "M1.2 · Elegir un programa · 8 h previstas",
+    "Compara tres consultas de una familia que dirige el aprendizaje, otra que busca un horario escolar completo y otra que conserva su colegio de origen.",
+    "Contrasta acompañamiento, responsabilidad diaria y expediente. Practica una entrevista donde la preferencia inicial no coincide con la disponibilidad real.",
+    "Evidencia · Cuadro de opciones y recomendación razonada para cada consulta.",
+    "Criterio · Distingues Homeschool Guiado, Full Enrollment y Dual Diploma sin prometer admisión o reconocimientos."
+   ]
+  ],
+  [
+   "M1 · Formación y protección",
+   [
+    "M1.3 · Aprender por dominio · 10 h previstas",
+    "Un estudiante acierta de memoria y falla cuando cambia el enunciado. Selecciona ejemplos de dos asignaturas.",
+    "Modela una estrategia, dirige un intento y pide otro sin ayuda. Examina qué paso deja de realizar cuando cambia el contexto.",
+    "Evidencia · Resultados de los controles del módulo y anotaciones de tutoría.",
+    "Criterio · Reconoces la diferencia entre completar una actividad y aplicar la destreza.",
+    "M1.4 · Evaluación y registros · 10 h previstas",
+    "Contrasta una evaluación digital y una entrega en unidades físicas. Una figura pendiente y la otra aparece duplicada.",
+    "Traza la relación entre objetivo, intento y resultado. Explica en tutoría cuándo corregir la fuente, solicitar revisión o detener el registro.",
+    "Evidencia · Ejercicios revisados con referencia a materia, período e intento.",
+    "Criterio · No otorgas una segunda nota por la copia impresa de una evaluación digital."
+   ]
+  ],
+  [
+   "M1 · Formación y protección",
+   [
+    "M1.5 · Protección del menor · 8 h previstas",
+    "Un menor comunica un posible riesgo al terminar la sesión. Practica cómo recibir la información sin investigar por cuenta propia.",
+    "Escucha, evita prometer secreto, conserva las palabras esenciales y comunica de inmediato por el canal reservado. Ante peligro inmediato sigue el protocolo de emergencia local.",
+    "Evidencia · Simulación con información ficticia y revisión del responsable de protección.",
+    "Criterio · Ningún dato sensible aparece en la bitácora general. El supervisor comprueba que la comunicación no se pospuso.",
+    "M1.6 · Desarrollo y acompañamiento · 6 h previstas",
+    "Compara a un estudiante que evita leer en voz alta con otro que pierde las instrucciones largas.",
+    "Propón apoyos observables, como anticipar vocabulario y dividir la consigna. Revisa si disminuye la ayuda requerida y cuándo derivar una dificultad persistente.",
+    "Evidencia · Resultados de prácticas del bloque 9 y tutoría de cierre.",
+    "Criterio · Describes necesidades sin emitir diagnósticos clínicos."
+   ]
+  ],
+  [
+   "M2 · Autoestudio aplicado",
+   [
+    "M2.1 · Revisión institucional · 4 h previstas",
+    "Un documento antiguo contradice la información institucional vigente. Identifica el apartado y su posible efecto en la orientación a familias.",
+    "Registra título, responsable, fecha, alcance, versión y enlace. Consulta a Dirección si hay dos reglas incompatibles.",
+    "Evidencia · Ficha documental con decisión y fuente de respaldo.",
+    "Criterio · Se distingue la política aprobada de un borrador de trabajo.",
+    "M2.2 · Mapa del currículo · 6 h previstas",
+    "Elige un grado y dos materias. Localiza una competencia, su prerrequisito y el siguiente objetivo en la secuencia académica.",
+    "Relaciona cada objetivo con una unidad Flex, una tarea observable y un criterio de dominio. Comprueba un caso en el que el nivel difiere por asignatura.",
+    "Evidencia · Mapa de seis objetivos y dos muestras de evidencia.",
+    "Criterio · Cada tarea permite observar la competencia que declara medir."
+   ]
+  ],
+  [
+   "M2 · Autoestudio aplicado",
+   [
+    "M2.3 · Calibración de rúbricas · 6 h previstas",
+    "Dos mentores puntúan de forma distinta un mapa de la comunidad. Examina también un proyecto de Life Skills.",
+    "Puntúa por separado. Identifica la evidencia que justifica cada criterio, compara las discrepancias y vuelve a valorar tras acordar un ejemplo común.",
+    "Evidencia · Dos rúbricas justificadas y acuerdo de corrección.",
+    "Criterio · La rúbrica territorial 30/40/30 y la del proyecto de Life Skills permanecen separadas.",
+    "M2.4 · Diseño de una intervención · 6 h previstas",
+    "Un alumno resuelve operaciones pero no identifica qué operación pide un problema.",
+    "Revisa tres muestras, subraya las palabras que confunden y diseña apoyo con dibujos. Planea una segunda observación con números distintos.",
+    "Evidencia · Plan de dos semanas, línea inicial, indicador y criterio de retirada del apoyo.",
+    "Criterio · El indicador mide la elección de la operación sin una pista del adulto."
+   ]
+  ],
+  [
+   "M2 · Autoestudio aplicado",
+   [
+    "M2.5 · Consulta territorial · 4 h previstas",
+    "Una familia pregunta si puede utilizar fondos de su estado para un material concreto.",
+    "Localiza la fuente oficial vigente, el servicio, las condiciones de la familia y la vía de pago. Deriva la decisión económica al responsable.",
+    "Evidencia · Matriz con jurisdicción, fecha de consulta, fuente y preguntas abiertas.",
+    "Criterio · No confundes registro de proveedor con elegibilidad de un gasto.",
+    "M2.6 · Orientación bilingüe · 4 h previstas",
+    "La familia usa el portal en inglés y recibe el plan en español.",
+    "Relaciona los términos del portal con las tareas de la semana. Comprueba que la familia localiza la siguiente clase, la unidad y el canal de ayuda.",
+    "Evidencia · Guía breve ES/EN probada por otra persona.",
+    "Criterio · La familia puede repetir los pasos sin compartir la contraseña."
+   ]
+  ],
+  [
+   "M3 · Laboratorio",
+   [
+    "M3.1 · Matrícula y cuentas · 6 h previstas",
+    "Dos hermanos aparecen asociados al mismo responsable, pero falta una asignación de mentor.",
+    "Valida folios y programa en un caso ficticio. Compara los accesos del adulto, ambos alumnos y el mentor. Remite la corrección al perfil competente y vuelve a comprobar.",
+    "Evidencia · Matriz de acceso antes y después, con ID de prueba.",
+    "Criterio · Cada expediente conserva sus documentos y el mentor solo visualiza estudiantes asignados.",
+    "M3.2 · Plan educativo individualizado · 6 h previstas",
+    "Una alumna comprende textos de su grado y necesita recuperar fracciones de un nivel anterior.",
+    "Resume el diagnóstico por asignatura, elige la unidad inicial y acuerda dos metas con fechas y evidencias. Pide revisión antes de presentar el borrador como definitivo.",
+    "Evidencia · PEI de prueba y explicación para la familia.",
+    "Criterio · El nivel se justifica por evidencia específica y la fecha de revisión está fijada."
+   ]
+  ],
+  [
+   "M3 · Laboratorio",
+   [
+    "M3.3 · Seguimiento en el SIS · 6 h previstas",
+    "El panel lleva cinco días sin actividad y la familia indica que ha trabajado con unidades físicas.",
+    "Distingue acceso, trabajo y evaluación. Solicita una muestra legible y comprueba la correspondencia con el PEI. Registra el acuerdo y la siguiente revisión.",
+    "Evidencia · Cronología de incidencias con acciones, responsables y cierre.",
+    "Criterio · La falta de conexión no se convirtió automáticamente en ausencia o nota cero.",
+    "M3.4 · Reunión con la familia · 4 h previstas",
+    "Una entrega de 86 puntos aparece como 96 en el formulario.",
+    "Practica la devolución sin acusar. La familia debe localizar y corregir el mismo envío. Comprueba que queda una única calificación después de la revisión.",
+    "Evidencia · Mensaje inicial, respuesta simulada y conciliación final.",
+    "Criterio · El acta muestra qué se cambió, por qué y quién lo verificó."
+   ]
+  ],
+  [
+   "M3 · Laboratorio",
+   [
+    "M3.5 · Dos proyectos distintos · 4 h previstas",
+    "Un alumno utiliza la misma entrevista a un artesano para dos actividades.",
+    "Define un producto territorial y otro de liderazgo. Diferencia la evidencia común de los objetivos y criterios propios. Pide aprobación para cualquier reutilización.",
+    "Evidencia · Dos descripciones de producto, rúbricas y observaciones.",
+    "Criterio · No se traslada la misma puntuación de un bloque al otro.",
+    "M3.6 · Autoría y protección digital · 4 h previstas",
+    "Un escrito usa expresiones que el estudiante no puede explicar.",
+    "Solicita borrador, fuentes y una explicación oral breve. Contrasta el proceso con la política vigente y pide una muestra adicional si es necesario.",
+    "Evidencia · Registro objetivo del caso y propuesta de recuperación.",
+    "Criterio · No atribuyes una infracción por intuición ni entregas datos de menores a herramientas externas."
+   ]
+  ],
+  [
+   "M4 · Práctica supervisada",
+   [
+    "M4.1 · Preparar el currículo asignado · 10 h previstas",
+    "Estudia el curso Flex de la materia asignada y una unidad física autorizada cuando corresponda.",
+    "Localiza objetivos, requisitos, secuencia de práctica, condiciones de evaluación y recursos de apoyo. Ensaya una explicación digital y otra con material impreso.",
+    "Evidencia · Ficha de versión, secuencia anotada y materiales de sesión.",
+    "Criterio · El supervisor puede reproducir la sesión y confirmar qué se registra en el SIS.",
+    "M4.2 · Diagnóstico y colocación · 10 h previstas",
+    "Un alumno obtiene resultados irregulares en lectura, vocabulario y comprensión.",
+    "Contrasta dos muestras independientes, selecciona el punto de entrada, explica las lagunas y propone una revisión de colocación. Contrasta tu dictamen con el supervisor.",
+    "Evidencia · Diagnóstico comentado y ajuste documentado.",
+    "Criterio · La decisión se sostiene incluso si el promedio oculta un prerrequisito débil."
+   ]
+  ],
+  [
+   "M4 · Práctica supervisada",
+   [
+    "M4.3 · Diseñar sesiones · 10 h previstas",
+    "Prepara una secuencia que pase de explicación a práctica autónoma.",
+    "Diseña apertura, modelado, práctica guiada, verificación independiente y cierre. Incluye una variante sin conexión y otra para quien domina antes el objetivo.",
+    "Evidencia · Planes de sesión y ejercicios alternativos corregidos.",
+    "Criterio · Cada sesión anticipa un error y explica cómo comprobar la recuperación.",
+    "M4.4 · Práctica supervisada · 20 h previstas",
+    "Dirige varias sesiones bajo supervisión autorizada, distribuidas en el calendario real.",
+    "Antes de cada encuentro acuerda el foco de observación. Después registra tiempo efectivo, respuestas del alumno y una mejora. En la siguiente sesión prueba esa mejora.",
+    "Evidencia · Bitácora de sesiones y observaciones firmadas por el supervisor.",
+    "Criterio · Se documenta tiempo efectivo de facilitación. Preparación y conversación posterior no se suman dos veces."
+   ]
+  ],
+  [
+   "M5 · Portafolio y defensa",
+   [
+    "M5.1 · Auditar el portafolio · 8 h previstas",
+    "Organiza los productos ya elaborados y localiza una evidencia repetida y una versión incompleta.",
+    "Relaciona cada archivo con su competencia, fecha, autor y estado. Comprueba permisos de lectura, anonimización y referencias rotas.",
+    "Evidencia · Índice de evidencias y lista de faltantes.",
+    "Criterio · La organización tiene registro propio y excluye las horas originales de creación.",
+    "M5.2 · Mejora observada · 6 h previstas",
+    "Revisa la retroalimentación de dos sesiones y elige una dificultad recurrente.",
+    "Contrasta la primera y la última muestra. Formula un cambio concreto, ensáyalo y registra su efecto sobre la autonomía.",
+    "Evidencia · Comparativa y plan de seguimiento.",
+    "Criterio · La recomendación se apoya en una conducta observada."
+   ]
+  ],
+  [
+   "M5 · Portafolio y defensa",
+   [
+    "M5.3 · Defensa de mentoría · 4 h previstas",
+    "Presenta un PEI y un caso de intervención ante el evaluador.",
+    "Explica por qué elegiste el objetivo, qué descartaste y qué harías si la evidencia posterior contradice tu decisión. Responde a una pregunta de protección.",
+    "Evidencia · Acta de defensa y rúbrica del evaluador.",
+    "Criterio · El razonamiento, el procedimiento y la protección de datos pueden verificarse por separado.",
+    "M5.4 · Corrección final · 2 h previstas",
+    "El evaluador devuelve el expediente con una evidencia mal identificada.",
+    "Corrige la referencia, conserva la versión previa y solicita una nueva comprobación. Registra solo el tiempo realmente empleado.",
+    "Evidencia · Registro de subsanación y solicitud de revisión.",
+    "Criterio · El cierre queda reservado a Dirección."
+   ]
   ]
  ],
  "coordinador": [
@@ -1729,6 +1961,43 @@
     "Ejemplo. Si el itinerario requiere cuatro créditos de una materia y se han reconocido dos, quedan dos por cubrir. Una asignatura en revisión permanece pendiente. Remite discrepancias a coordinación antes de cambiar el PEI."
    ],
    6
+  ],
+  [
+   "Cómo se acredita la formación",
+   [
+    "Mentor · 180 horas reales verificadas. M1 formación y protección de menores, 50 h. M2 autoestudio aplicado, 30 h. M3 laboratorio, 30 h. M4 currículo y práctica supervisada, 50 h. M5 portafolio y defensa, 20 h.",
+    "Coordinación · 300 horas acumuladas. A las 180 anteriores se añaden 30 de especialización, 30 de supervisión, 30 de auditoría, 20 de proyecto y 10 de defensa. La base ya verificada se conserva una sola vez.",
+    "Las horas indicadas sirven para programar el trabajo. Anota el tiempo efectivo. El tronco común se comprueba por lectura o vídeo y evaluación de comprensión. Los casos M1 sirven de orientación para las tutorías y actividades previstas. No añaden entregas obligatorias al tronco común.",
+    "Ejemplo. Dos sesiones de 75 minutos y otra de 30 suman 180 minutos, equivalentes a 3 horas. Si utilizas el mismo trabajo en una defensa, registra únicamente la preparación nueva y la defensa.",
+    "Al finalizar, Dirección revisa horas, prácticas, evaluación, protección de menores y evidencias antes de resolver. El porcentaje de pantalla no certifica por sí solo."
+   ]
+  ],
+  [
+   "Rúbrica de observación y defensa",
+   [
+    "El supervisor comprueba cuatro dimensiones por separado. Asigna un nivel a cada una y cita una acción observable.",
+    "Exactitud académica · El objetivo corresponde al PEI y se demuestra con una muestra válida.",
+    "Aplicación operativa · La persona utiliza su perfil, registra el evento y verifica el resultado en el expediente correcto.",
+    "Protección e integridad · Utiliza los datos imprescindibles, conserva el original y comunica una alerta por el canal adecuado. Una deficiencia en protección o integridad requiere corrección independiente de las demás puntuaciones.",
+    "Intervención y comunicación · La devolución indica qué mejorar y acuerda un plazo y una nueva comprobación.",
+    "Niveles · No demostrado si falta evidencia. Con apoyo si precisa instrucciones. Autónomo si resuelve y documenta por sí mismo. Consistente si lo demuestra en más de un caso y corrige desviaciones.",
+    "Ejemplo. El mentor detecta una nota duplicada y pide el original, pero envía la imagen por un canal personal. Debe repetir el procedimiento por el canal seguro y comunicar el incidente antes de cerrar la revisión."
+   ]
+  ],
+  [
+   "Bitácora de práctica y revisión",
+   [
+    "Registra una fila por sesión. Conserva el ID del caso, el área, el objetivo, el tiempo real y el archivo que permite comprobar la actuación. No incluyas información sensible.",
+    "Ejemplo de referencia · M3.4 · Caso DEMO-07 · 09:00 a 10:15 · 75 minutos. Entrevista con familia simulada. Se localizó el intento original y se acordó una corrección. Revisión pendiente del supervisor.",
+    "Código de actividad y caso __________________________",
+    "Fecha e intervalo __________________________________",
+    "Pausas y minutos efectivos _________________________",
+    "Fuente y versión ___________________________________",
+    "Decisión y evidencia ________________________________",
+    "Supervisor y estado ________________________________",
+    "Ajuste solicitado y fecha de revisión _________________",
+    "Resolución y responsable ___________________________"
+   ]
   ],
   [
    "Seis compromisos de aprendizaje",
@@ -2381,6 +2650,161 @@
     "____________________",
     "Responsable ___________________ Revisión ____________ Estado _______________"
    ]
+  ],
+  [
+   "C1 · Especialización",
+   [
+    "C1.1 · Autoridad y supervisión · 10,5 h previstas",
+    "Revisa los cuatro módulos de coordinación con un caso de matrícula, una observación docente y un boletín devuelto.",
+    "Distingue quién propone, revisa, autoriza y ejecuta. Localiza un punto que exige intervención de Central y explica su motivo.",
+    "Evidencia · Resultados de los controles del bloque 8 y casos comentados.",
+    "Criterio · El coordinador reconoce el límite de su perfil y evita aprobarse a sí mismo.",
+    "C1.2 · Decisiones de sede · 6,5 h previstas",
+    "Una sede propone iniciar clases en otro local con los permisos del anterior.",
+    "Ordena los documentos por ámbito y ubicación. Revisa con el operador qué exige consulta local y qué requiere confirmación institucional por escrito.",
+    "Evidencia · Matriz de responsabilidades y asuntos pendientes.",
+    "Criterio · Se diferencia el lugar de operación de la acreditación institucional."
+   ]
+  ],
+  [
+   "C1 · Especialización",
+   [
+    "C1.3 · Taller de activación · 7 h previstas",
+    "Una familia recibe acceso al portal antes de que estén asignados programa y mentor.",
+    "Identifica el origen, verifica el folio y ensaya la corrección con responsables de admisiones y academia. Comprueba los accesos posteriores por rol.",
+    "Evidencia · Secuencia de corrección y comprobación de accesos.",
+    "Criterio · El estudiante conserva un solo expediente y el responsable ve únicamente sus datos autorizados.",
+    "C1.4 · Comunicar a Central · 6 h previstas",
+    "Una evaluación aparece en el campus pero falta en el boletín a dos días del cierre.",
+    "Reconstruye la cronología con ID de prueba. Define qué debe revisarse antes de publicar y prepara una comunicación provisional a la familia.",
+    "Evidencia · Parte de incidencia, escalamiento y acuerdo de revisión.",
+    "Criterio · Se identifica el riesgo académico, el responsable, la fecha y la condición de cierre."
+   ]
+  ],
+  [
+   "C2 · Supervisión de mentores",
+   [
+    "C2.1 · Observación 1 · Enseñanza · 10 h previstas",
+    "El mentor explica bien pero contesta sus propias preguntas.",
+    "Prepara una observación centrada en el tiempo de respuesta. Registra tres intercambios sin interpretar intenciones. Acuerda una pausa y observa una segunda sesión.",
+    "Evidencia · Plan, registro inicial, retroalimentación y comprobación posterior.",
+    "Criterio · Aumentan las ocasiones en las que el estudiante explica una idea por sí mismo.",
+    "C2.2 · Observación 2 · Evaluación · 10 h previstas",
+    "El mentor devuelve trabajos con la frase «debes mejorar» sin señalar el criterio.",
+    "Toma una muestra anonimizada. Contrasta cada comentario con la rúbrica y ensaya una devolución que indique evidencia, dificultad y nueva oportunidad. Revisa otra muestra.",
+    "Evidencia · Dos muestras comparables y acta de mejora.",
+    "Criterio · Un tercero puede identificar exactamente qué debe hacer el estudiante."
+   ]
+  ],
+  [
+   "C2 · Supervisión de mentores",
+   [
+    "C2.3 · Observación 3 · Comunicación · 10 h previstas",
+    "Una familia acumula varias solicitudes de aclaración sobre la misma actividad.",
+    "Observa la preparación de una entrevista, comprueba los acuerdos y pide al mentor que confirme qué entendió la familia. Revisa el seguimiento en la fecha acordada.",
+    "Evidencia · Guía de entrevista, acta y resultado posterior.",
+    "Criterio · La familia identifica su siguiente paso y el registro protege la información del estudiante."
+   ]
+  ],
+  [
+   "C3 · Auditoría",
+   [
+    "C3.1 · Auditoría 1 · Matrícula y PEI · 5 h previstas",
+    "La solicitud indica Dual Diploma y el plan aparece como escolarización completa.",
+    "Contrasta folio, decisión de admisión, expediente y acceso. Determina el origen de la diferencia y pide rectificación al responsable antes de habilitar cursos.",
+    "Evidencia · Informe de discrepancia y cotejo final de ambos registros.",
+    "Criterio · Se conservó la decisión institucional y se documentó la corrección.",
+    "C3.2 · Auditoría 2 · Diagnóstico · 5 h previstas",
+    "El grado general coincide con la edad, pero el alumno no domina prerrequisitos de matemáticas.",
+    "Compara resultados de diagnóstico, justificación del mentor, objetivos del PEI y primera actividad. Pide una segunda muestra si faltan datos.",
+    "Evidencia · Dictamen de colocación y próxima revisión.",
+    "Criterio · El nivel de una materia no se extrapola automáticamente al resto."
+   ]
+  ],
+  [
+   "C3 · Auditoría",
+   [
+    "C3.3 · Auditoría 3 · Dominio · 5 h previstas",
+    "Una misma unidad aparece como entrega física y resultado digital con notas diferentes.",
+    "Localiza el instrumento oficial y los intentos. Contrasta el original, el período y el registro. Suspende el cierre de esa nota hasta resolver el conflicto.",
+    "Evidencia · Conciliación de ambas entradas y calificación autorizada.",
+    "Criterio · Queda una sola calificación válida y se preserva el historial.",
+    "C3.4 · Auditoría 4 · Intervención · 5 h previstas",
+    "Tres alertas consecutivas muestran el mismo comentario sin revisión posterior.",
+    "Contrasta fechas, intentos de contacto y acciones del mentor. Establece un cambio de apoyo y observa si el nuevo plan produce una mejora.",
+    "Evidencia · Cronología, plan correctivo y resultado de la comprobación.",
+    "Criterio · Cada alerta tiene una respuesta ligada a una necesidad y una fecha de seguimiento."
+   ]
+  ],
+  [
+   "C3 · Auditoría",
+   [
+    "C3.5 · Auditoría 5 · Créditos · 5 h previstas",
+    "Un informe incluye una materia transferida y otra de Chanak que parecen equivalentes.",
+    "Compara códigos, contenidos, carga y resolución de reconocimiento. Reconstruye el saldo por área sin dar por válida una equivalencia pendiente.",
+    "Evidencia · Tabla de créditos requeridos, reconocidos, en curso y pendientes.",
+    "Criterio · Ningún crédito se utiliza dos veces para cubrir el mismo requisito.",
+    "C3.6 · Auditoría 6 · Requisitos externos · 5 h previstas",
+    "Una familia solicita un informe para un organismo externo con formato y plazo específicos.",
+    "Verifica fuente, jurisdicción, consentimiento y alcance. Simula la preparación y revisión del documento sin enviarlo. Registra qué persona autorizaría la salida.",
+    "Evidencia · Lista de comprobación, muestra anonimizada y registro de aprobación.",
+    "Criterio · Solo figuran los datos imprescindibles y se cita el requisito vigente."
+   ]
+  ],
+  [
+   "C4 · Operación y calidad",
+   [
+    "C4.1 · Calendario operativo · 5 h previstas",
+    "Planifica el trimestre de dos mentores con una ausencia prevista durante el cierre.",
+    "Distribuye inducción, reuniones, evaluaciones, revisiones y sustituciones. Cruza fechas y carga de trabajo. Reserva una ventana para devoluciones.",
+    "Evidencia · Calendario y matriz de sustituciones.",
+    "Criterio · Toda fecha crítica tiene titular y suplente autorizado.",
+    "C4.2 · Procedimientos de continuidad · 5 h previstas",
+    "La plataforma queda sin conexión el día de entrega.",
+    "Ensaya un registro temporal con identificadores. Al recuperar el acceso, compara las doce actividades con las siete ya sincronizadas. Revisa las cinco restantes antes de registrarlas.",
+    "Evidencia · Control de conciliación y acta de restablecimiento.",
+    "Criterio · No aparecen notas duplicadas ni se pierden intentos legítimos."
+   ]
+  ],
+  [
+   "C4 · Operación y calidad",
+   [
+    "C4.3 · Indicadores de calidad · 5 h previstas",
+    "Una sede informa que marcha bien porque aumentó la matrícula.",
+    "Calcula proporción de PEI revisados, devoluciones resueltas y expedientes pendientes. En una muestra de veinte expedientes con tres sin revisión, identifica el 85 % revisado y prioriza los tres restantes.",
+    "Evidencia · Cuadro con indicador, fuente, frecuencia y responsable.",
+    "Criterio · Cada indicador conduce a una acción y se conoce el denominador.",
+    "C4.4 · Simulación del cierre · 5 h previstas",
+    "Dos días antes de publicar faltan una nota, una autorización y una revisión de identidad.",
+    "Ensaya la reunión de cierre. Distingue expedientes listos y retenidos. Asigna cada incidencia, repite el control y registra qué decisión se comunica a Central.",
+    "Evidencia · Acta de simulación y plan actualizado.",
+    "Criterio · Se muestra qué se detuvo, cómo se resolvió y quién revisó la solución."
+   ]
+  ],
+  [
+   "C5 · Defensa de coordinación",
+   [
+    "C5.1 · Revisión independiente · 4 h previstas",
+    "Prepara los tres ciclos de supervisión, seis auditorías y el proyecto operativo para revisión.",
+    "Comprueba trazabilidad y tiempos. Marca muestras que puedan comprobarse sin acceso a datos reales y separa los productos acreditados previamente en mentoría.",
+    "Evidencia · Índice de coordinación con referencias únicas.",
+    "Criterio · Las 120 horas adicionales corresponden a trabajo distinto del nivel anterior.",
+    "C5.2 · Defensa de coordinación · 4 h previstas",
+    "Una autoridad académica solicita justificar por qué se retuvo un boletín.",
+    "Expón la evidencia, la decisión, el riesgo y las alternativas. Responde a una objeción de la familia y a otra del operador. Explica cómo verificarás que el problema no se repita.",
+    "Evidencia · Acta y rúbrica de las cuatro dimensiones.",
+    "Criterio · Se demuestra capacidad para supervisar a otras personas y sostener la decisión con evidencias."
+   ]
+  ],
+  [
+   "C5 · Defensa de coordinación",
+   [
+    "C5.3 · Subsanación y resolución · 2 h previstas",
+    "El revisor devuelve un informe sin fecha de comprobación y solicita justificar un ajuste.",
+    "Completa el registro, identifica la versión revisada y remite la evidencia al evaluador. No cuentes las horas de espera ni las de terceros.",
+    "Evidencia · Correcciones y constancia de la resolución de Dirección.",
+    "Criterio · El estado final se distingue de la solicitud y puede localizarse el respaldo de cada decisión."
+   ]
   ]
  ],
  "familias": [
@@ -2800,6 +3224,15 @@
     "Compruebo las entregas del programa, incluidas Life Skills y Extensión Local cuando aparecen en mi plan. Si una actividad fue devuelta, leo el comentario y pregunto qué debo mejorar.",
     "Enseño a mi familia una evidencia de mi progreso. Elegimos una pregunta para la mentoría y una meta para la próxima semana.",
     "Al cierre del período, revisamos juntos el boletín. Si falta una asignatura o aparece una nota repetida, se lo comunicamos al mentor indicando el período y la actividad."
+   ]
+  ],
+  [
+   "Qué comprobar antes de cerrar el trimestre",
+   [
+    "Revisa el nombre del estudiante, el programa y el período. Abre las asignaturas de su plan y contrasta las entregas pendientes con lo que se trabajó en papel.",
+    "Ejemplo. El alumno completó tres unidades y entregó dos evaluaciones. El tercer resultado puede seguir pendiente de revisión. Pregunta por esa unidad concreta y evita enviar una segunda copia sin comprobar la primera.",
+    "Cuando esté disponible el boletín, guarda el documento del período correcto. Solicita el desglose si la nota trimestral no coincide con la última evaluación.",
+    "Mensaje sugerido. «Al revisar el segundo trimestre veo dos evaluaciones de Matemáticas y falta la unidad 3. La entregamos el día 12. ¿Podrían confirmar si está en revisión o si debemos corregir algo?»"
    ]
   ]
  ]

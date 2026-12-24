@@ -23,5 +23,10 @@
         }
       ]
     }
-  ]
+  ],
+  "functions": {
+    "api/manuales.js": {
+      "includeFiles": "src/data/manuales2027.json"
+    }
+  }
 }
