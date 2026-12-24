@@ -115,11 +115,11 @@ export const BIBLIOTECA = [
 ]
 
 export const RECURSOS_GENERALES = [
-  { nombre: 'ONOA MSA-CESS · Acreditación oficial K–12 · 06-11-2026', url: 'https://docs.google.com/document/d/1KE3vsxYrwqLPg5Ge1bRHfGXH_olu79KSdxF2MP47tTs/export?format=pdf', descripcion: 'Acreditación otorgada K–12; expira 1 enero 2034; código MSA FL175; informe intermedio 1 diciembre 2030.' },
-  { nombre: 'Declaración institucional y logos acreditados MSA-CESS', url: 'https://docs.google.com/document/d/13_3MUBOiO0s7TitXv3l7iyZuOs8P9avcizv5fIRIoqo/edit', descripcion: 'Fuente oficial vigente y alcance; prohíbe usar Candidate y acreditar automáticamente sedes partner.' },
-  { nombre: 'Protocolo de certificación y validación de horas', url: 'https://docs.google.com/document/d/15Jf4000qvlbNR2w95-ZhS1ENa1G4Y0q9g83tkMb1PIE/edit', descripcion: 'Solicitud, revisión de Dirección, bitácora de horas, prácticas, safeguarding y certificaciones Mentor (180 h) y Coordinator (300 h).' },
-  { nombre: 'Dual Diploma · Guía operativa de Training y SIS', url: 'https://docs.google.com/document/d/1sPwWrVJPgDzxS_BHRXF8SKqjprCxXbfynMeWc4y62GI/edit', descripcion: 'Guía de las ocho etapas desde consulta, créditos y Plan de Ruta hasta seguimiento, transcript y diploma.' },
-  { nombre: 'Manual Microschool & Academic Partnerships', url: 'https://docs.google.com/document/d/15bLpxLEzw2Oxu9lDKtq0uhqT8ePknh6sLkLDqPwHkZk/edit', descripcion: 'Captación de instituciones, modelos Chanak-Operated y Partner Learning Center, viabilidad, permisos, formación, ESA y control de calidad.' },
+  {
+    nombre: 'Certificado oficial de acreditación MSA-CESS K–12',
+    url: 'https://drive.google.com/file/d/1pBNOjUI8XwpjBPbyCYX2hfhH4csai5TT/view',
+    descripcion: 'Acreditación otorgada K–12 (código MSA FL175); vigente hasta el 1 de enero de 2034.',
+  },
   {
     nombre: 'SIS Chanak — Registro académico oficial (entorno de práctica)',
     url: 'https://sis.chanakacademy.org/',
