@@ -12,8 +12,8 @@ export const POLITICA_FORMACION = {
     dbu: 'Miembro de Dallas Baptist University Global Community; no implica admisión ni créditos universitarios automáticos',
   },
   planes: [
-    { id:'guided', nombre:'Guided Homeschool', encargado:'Familia', mentoring:'Mentoría mensual con la familia', elaLive:'No incluido en tarifa base', lifeSkills:'Recursos y seguimiento según plan', curriculos:['A.C.E.','LIFEPAC','Christian Light Education','Chanak Flex'] },
-    { id:'full', nombre:'Full Enrollment – Guided Virtual School', encargado:'Escuela con participación familiar', mentoring:'Mentoría directa semanal al estudiante', elaLive:'Tres sesiones sincrónicas semanales de ELA', lifeSkills:'Life Skills sincrónico según calendario', curriculos:['A.C.E.','LIFEPAC','Christian Light Education','Chanak Flex'] },
+    { id:'guided', nombre:'Guided Homeschool', encargado:'Familia', mentoring:'Mentoría mensual con la familia', elaLive:'No incluido en tarifa base', lifeSkills:'Recursos y seguimiento según plan', curriculos:['Chanak Flex','A.C.E.','LIFEPAC','Christian Light Education'] },
+    { id:'full', nombre:'Full Enrollment – Guided Virtual School', encargado:'Escuela con participación familiar', mentoring:'Mentoría directa semanal al estudiante', elaLive:'Tres sesiones sincrónicas semanales de ELA', lifeSkills:'Life Skills sincrónico según calendario', curriculos:['Chanak Flex','A.C.E.','LIFEPAC','Christian Light Education'] },
   ],
   tarifasFull: [
     {grado:'K–5', matricula:295, mensual:275, trimestral:687.5, anualTotal:3045},

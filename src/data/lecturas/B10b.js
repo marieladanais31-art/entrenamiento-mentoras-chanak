@@ -166,7 +166,7 @@ export const LECTURAS_B10B = {
         ],
       },
       {
-        titulo: 'Comparativa de estructuras de costes: A.C.E., LIFEPAC, CLE y Chanak Flex',
+        titulo: 'Comparativa de estructuras de costes: Chanak Flex, A.C.E., LIFEPAC y CLE',
         guion: [
           'Cada una de las cuatro vías curriculares tiene una estructura de inversión diferente:',
           '1. A.C.E. (Accelerated Christian Education): Cuadernos consumibles PACE (12 por materia al año, ~60 al año en Elementary). Coste unitario accesible (~$3.50 a $4.50 por PACE en EE. UU.), pero 100% fungible: no se hereda entre hermanos y requiere reposición total anual.',

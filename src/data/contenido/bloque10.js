@@ -156,7 +156,7 @@ export const BLOQUE_10 = {
 
   'T10.6': {
     resumen:
-      'Evaluador de Costos y Viabilidad Curricular para el rol Estratégico y Dirección: análisis económico comparativo de A.C.E. (PACEs), LIFEPAC (AOP), Christian Light Education (CLE) y Chanak Flex. Variables de importación, fletes, reposición diagnóstica y simulación de escenarios presupuestarios por familia o centro partner.',
+      'Evaluador de Costos y Viabilidad Curricular para el rol Estratégico y Dirección: análisis económico comparativo de Chanak Flex (estándar principal, digital e imprimible A4) frente a las alternativas A.C.E. (unidades físicas), LIFEPAC (AOP) y Christian Light Education (CLE). Variables de impresión, importación, fletes, reposición diagnóstica y simulación de escenarios presupuestarios por familia o centro partner.',
     objetivos: [
       'Dominar la estructura de costes de los cuatro currículos principales aprobados y sus diferencias logísticas.',
       'Utilizar el simulador interactivo de costes para calcular presupuestos anuales y márgenes de viabilidad.',
