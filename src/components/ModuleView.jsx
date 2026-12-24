@@ -1,4 +1,3 @@
-import ActualizacionOperativa from './ActualizacionOperativa'
 import { useState, useEffect } from 'react'
 import { getModulo, RECURSOS_GENERALES, FUENTES, numModulo, urlCarpeta, resolverUrlDocumento, clasificarDocumento } from '../data/curriculum'
 import { getContenido } from '../data/contenido'
@@ -349,7 +348,6 @@ export default function ModuleView({
             </ul>
           </div>
 
-          {moduloId !== 'T2.2' && <ActualizacionOperativa moduloId={moduloId} />}
 
           <div className="space-y-3">
             {contenido.lecciones.map((lec, i) => (

@@ -730,7 +730,7 @@
   [
    "Planificar el 60/20/20",
    [
-    "El plan v5.0 aplica la distribución a centros autorizados, Off-Campus y Dual Diploma. La evidencia varía según la matrícula.",
+    "Comprueba la distribución en el PEI vigente. La evidencia varía según la matrícula.",
     "Bloque · Trabajo previsto · Evidencia y revisión",
     "A · 60 % · Núcleo estadounidense en Chanak Flex. Inglés, Matemáticas, Ciencias, Estudios Sociales y Biblia o Cosmovisión. · CLU, resultado y validación del mentor. Comprueba los objetivos y la secuencia de la materia.",
     "B · 20 % · Lengua, literatura, historia, geografía y cultura del lugar donde vive el estudiante. · Acta local o trabajo evaluado según el procedimiento aprobado. Registra origen, periodo y materia.",
@@ -740,7 +740,7 @@
     "Una actividad, tres objetivos",
     "En un proyecto de agua, calcula el consumo medio en Matemáticas, investiga el abastecimiento municipal en Extensión Local y ejecuta una acción de mayordomía en Life Skills. Registra una evidencia diferenciada para cada objetivo.",
     "Extensión Local en transición",
-    "El plan cita una rúbrica 30/40/30 y funciones del SIS en desarrollo. Si falta el instrumento aprobado, conserva la evidencia y solicita revisión. Evita aplicar la rúbrica de Life Skills al bloque B.",
+    "En Extensión Local, comprueba la guía asignada. Si corresponde la rúbrica 30/40/30, valora conocimiento, ejecución y conexión local. En Dual Diploma consulta el expediente de origen y el PEI.",
     "PARA PRACTICAR",
     "Para un estudiante Dual, identifica qué evidencia aporta el colegio local y qué actividad dirige Chanak. Si el mismo curso aparece dos veces, marca la coincidencia para auditoría."
    ]
@@ -805,7 +805,7 @@
   [
    "High School · G9 a G12",
    [
-    "La secuencia del plan v5.0 sustituye las filas anteriores del Scope & Sequence v1.2 que entren en conflicto.",
+    "Ante una discrepancia entre la secuencia y el PEI, consulta a coordinación antes de cambiar una asignatura.",
     "Área · Foundation — G9 · Explorer — G10 · Builder — G11 · Launch — G12",
     "ELA · English 1 (1001310) · English 2 (1001340) · English 3 (1001370) · English 4 (1001400)",
     "Math · Algebra 1 (1200310) · Geometry (1206310) · Algebra 2 (1200330) · Pre-Calculus / Mat. Avanzada",
@@ -930,7 +930,7 @@
     "Chanak Flex — Plataforma de Aprendizaje · Plataforma de aprendizaje alineada a Florida B.E.S.T. Standards. Incluye FlexGradeInbox: las notas de Flex pasan por revisión y aprobación del Mentor antes de entrar al expediente. Umbral de dominio: ≥ 80%.",
     "Life Skills App — Sprouts & Pathfinders · Aplicación de seguimiento de carácter para estudiantes de Grades 4–8. Registra rasgos, reflexiones, respuestas y actividad semanal. Acceso desde G4; Seeds y G3 trabajan con la familia guiados por el Mentor.",
     "ChanakCoins — Sistema de Incentivo · Sistema de incentivo de hábito y participación (Opening Exercises, devocional, notas). No forma parte del GPA ni del transcript. Los coins de Life Skills Junior entran pendientes de aprobación de la familia.",
-    "Life Skills LMS — Foundation a Launch (G9–12) · Plataforma LMS Dual Diploma: 4 niveles HS, 3 proyectos ancla Q1/Q2/Q3, rúbrica 40/30/30. coin_ledger sincronizado al SIS. Crédito: 0,25 cr. por nivel al aprobar los 3 hitos. G8 NO usa el LMS de HS.",
+    "Life Skills LMS · En secundaria superior verifica el proyecto, la referencia externa y la reflexión. Contrasta la entrega con el registro del SIS antes de cerrar el período.",
     "Diagnóstico y PEI · Evaluación diagnóstica de ingreso que genera el Plan Educativo Individualizado (PEI). Define el nivel de entrada, las metas del año y el plan de materiales por asignatura.",
     "Supervisión Central · Chanak Central revisa expedientes, audita equivalencias de Bloque B y Dual Diploma, verifica el cumplimiento del Mentor y emite resoluciones académicas escritas.",
     "Cómo leer los códigos",
@@ -1107,10 +1107,10 @@
     "Foundation, Explorer, Builder y Launch corresponden a G9, G10, G11 y G12. Cada nivel aporta 0,25 créditos tras aprobar los tres proyectos ancla.",
     "Cuatro entregas",
     "Programa un proyecto ancla en Q1, Q2 y Q3. Reserva el cierre anual para el portafolio o itinerario vocacional. En cada entrega comprueba autoría, proceso y reflexión. El cierre forma parte del seguimiento anual.",
-    "Criterio / Criterion (BD: score_) · Puntos / Points · Qué verifica el Mentor / What the Mentor checks",
-    "1. Evidencia del Proyecto / Project Evidence (score_visual) · 40 pts · Fotos, vídeo o documento del proceso — debe verse al estudiante trabajando. Incluye el registro de horas de servicio del trimestre cuando aplique.",
-    "2. Referencia Externa / External Reference (score_reference) · 30 pts · Carta, correo o comentario firmado de un adulto ajeno a la familia: pastor, vecino, entrenador o líder. Más la observación directa de conducta del Mentor.",
-    "3. Reflexión / Personal Statement (score_reflection) · 30 pts · Conexión con el rasgo semanal D1–D7 y el pasaje bíblico del periodo. Más defensa oral breve: 2 minutos al Mentor o en vídeo.",
+    "Criterio / Criterion · Puntos / Points · Qué verifica el Mentor / What the Mentor checks",
+    "1. Evidencia del Proyecto / Project Evidence · 40 pts · Fotos, vídeo o documento del proceso — debe verse al estudiante trabajando. Incluye el registro de horas de servicio del trimestre cuando aplique.",
+    "2. Referencia Externa / External Reference · 30 pts · Carta, correo o comentario firmado de un adulto ajeno a la familia: pastor, vecino, entrenador o líder. Más la observación directa de conducta del Mentor.",
+    "3. Reflexión / Personal Statement · 30 pts · Conexión con el rasgo semanal D1–D7 y el pasaje bíblico del periodo. Más defensa oral breve: 2 minutos al Mentor o en vídeo.",
     "Cómo calificar",
     "Suma los tres componentes. El dominio se alcanza con 80/100. Incluye horas, pasaje y defensa oral dentro de los criterios correspondientes. Registra el comentario específico en el LMS y verifica después el resultado que llega al SIS.",
     "Ejemplo de devolución",
@@ -1145,14 +1145,8 @@
    "ChanakCoins y hábitos",
    [
     "Las monedas reconocen hábitos y participación. El expediente académico conserva por separado los resultados y créditos.",
-    "Origen / Source · Asignación · Límites",
-    "Life Skills App — G4–G8 (Junior) · Asignados por el Mentor. Entran como \"pendiente de aprobación\" hasta que la familia los valida. Cápsulas y Reto Relámpago acreditan automáticamente. · No aplica tope fijo; depende de la aprobación familiar.",
-    "Life Skills LMS — G9–G12 (HS) · El LMS aplica sus reglas de otorgamiento y pausa; envía los movimientos al SIS. Reto Relámpago y cápsulas: COINS_PER_CAPSULE = 20. · Según reglas del LMS Dual Diploma (coin_ledger).",
-    "Notas Académicas / Grade Coins · Automáticos: 50 coins por unidad con ≥ 80 %; 100 coins por unidad con ≥ 98 %. · Tope 100 coins por registro. Tope 500 coins por día.",
-    "Chanak Flex (CLUE) · Automáticos al completar una CLUE con resultado aprobado. · Tope 100 coins por registro. Tope 500 coins por día.",
-    "Opening Exercises, devocional y hábito · Registrados manualmente por el Mentor. · Según política del Centro de Aprendizaje.",
-    "Niveles de confianza",
-    "Sembrador, de 0 a 79. Mayordomo, de 80 a 199. Embajador, desde 200. Este último nombre identifica un nivel de confianza del alumno y se distingue del programa de embajadores institucionales.",
+    "Antes de reconocer una actividad, comprueba quién la supervisa y si la plataforma ya la ha registrado. Evita premiar dos veces el mismo logro.",
+    "Ejemplo. El alumno cumple durante cinco días su objetivo de lectura. Pídele que muestre su registro y explique qué le ayudó. Reconoce la constancia de forma concreta. Comprueba después el historial del período.",
     "Cómo resolver una diferencia",
     "Identifica origen, actividad, fecha y estado de aprobación. Comprueba los topes y movimientos automáticos antes de registrar un ajuste. Si hay un duplicado, conserva el identificador y remítelo al responsable.",
     "Corrección y restauración",
@@ -1273,19 +1267,15 @@
   [
    "Práctica de habilitación",
    [
-    "Propuesta para conservar las 180 horas originales. Dirección debe aprobar la distribución y los criterios antes de publicarlos.",
-    "Bloque · Horas · Producto de práctica",
-    "Chanak Flex, LMS y SIS · 50 · PEI, recuperación de una CLU, aprobación en bandeja, proyecto puntuado e informe familiar.",
-    "Psicología infantil y adolescente · 50 · Dos intervenciones diferenciadas por etapa y simulación de una derivación segura.",
-    "Gestión de proyectos educativos · 80 · Plan de aula, seguimiento de una familia, servicio, coordinación y cierre de un expediente ficticio.",
-    "Prueba 1 · Dominio",
-    "Simula un Self-Test de 94 % y un Unit Test de 76 %. Identifica el error, enseña la destreza y registra recuperación. El evaluador comprueba que se conserva el intento y queda una fecha de seguimiento.",
-    "Prueba 2 · Mentoría",
-    "Simula una reunión con una familia que pide servicios fuera del plan. El evaluador comprueba escucha, claridad de límites y acuerdo escrito con responsable y plazo.",
-    "Prueba 3 · Expediente",
-    "Audita dos expedientes Standard con 18 y 15 créditos reconocidos. Deben quedar 6 y 9 respectivamente. Explica por qué la duración no cambia ese cálculo.",
-    "Acta del formador",
-    "Marca cada demostración como lograda, por repetir o pendiente de observación. Anota evidencia y fecha. Para las funciones técnicas utiliza cuentas de prueba. Remite el resultado a Dirección para su decisión de habilitación."
+    "Trabaja con un estudiante ficticio. Partiendo de una dificultad observada en lectura, prepara un objetivo para dos semanas, una actividad guiada y una evidencia que permita saber si hubo avance.",
+    "1. Entrevista inicial",
+    "La familia comenta que el estudiante lee con fluidez, pero no explica lo leído. Pídele que resuma un texto breve y registra qué identifica por sí mismo y qué necesita que le preguntes.",
+    "2. Intervención",
+    "Elige un texto de su nivel y modela cómo localizar la idea central y dos detalles. Repite con otro texto, esta vez sin dar la respuesta.",
+    "3. Comprobación",
+    "Compara ambas muestras. Anota si el estudiante identifica la idea y los detalles sin apoyo. Ajusta la meta si repite el mismo error.",
+    "4. Comunicación",
+    "Redacta para la familia un mensaje con un logro, una dificultad y la actividad de la semana siguiente. Revisa con coordinación las evidencias antes de cerrar el caso."
    ]
   ],
   [
