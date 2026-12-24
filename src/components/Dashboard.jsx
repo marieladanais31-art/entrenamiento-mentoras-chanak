@@ -85,7 +85,7 @@ export default function Dashboard({
         <div className="flex items-start justify-between gap-4">
           <div>
             <div className="text-xs font-bold uppercase tracking-widest text-[#88C448]">
-              {idioma === 'es' ? 'FORMACIÓN DEL EQUIPO CHANAK' : 'CHANAK TEAM TRAINING'}
+              {idioma === 'es' ? 'TRAINUP 2027   /   CHANAK' : 'TRAINUP 2027   /   CHANAK'}
             </div>
             <h1 className="mt-1 text-2xl sm:text-3xl font-extrabold tracking-tight text-white">
               {esAdmin && !viendoOtra ? 'Administración · Vista completa' : grupos.length ? `Rama ${nombreRamas}` : 'Tronco común'}
@@ -97,14 +97,26 @@ export default function Dashboard({
             className="hidden h-14 w-14 rounded-xl bg-white p-1.5 shadow-sm sm:block"
           />
         </div>
-        <p className="mt-3 max-w-2xl text-base leading-relaxed text-white/85">
-          Todas las personas empiezan por el tronco común y pueden participar en la rama <b>Mentor</b> (Off-Campus y Dual Diploma, inglés,
-          Life Skills, Extensión Local o evaluación educativa). <b>Coordinador</b> lo confirma Dirección Académica y <b>Estratégico</b>,
-          la Dirección de Operaciones y Alianzas. Tus avances guardados se conservan.
-        </p>
+        <div className="mt-5 grid gap-2 sm:grid-cols-2">
+          <button onClick={onVerGuias} className="rounded-xl bg-white p-4 text-left text-navy">
+            <span className="block text-xs font-bold uppercase tracking-widest text-teal">Biblioteca</span>
+            <b className="block text-xl">Mis manuales →</b>
+            <span className="text-sm">Mentor, coordinación y familias · Guías con pantallas</span>
+          </button>
+          <button onClick={onVerHoras} className="rounded-xl bg-[#E9F3DA] p-4 text-left text-navy">
+            <span className="block text-xs font-bold uppercase tracking-widest text-teal">Mi formación</span>
+            <b className="block text-xl">Prácticas y horas →</b>
+            <span className="text-sm">Mentor · 180 h   /   Coordinación · 300 h acumuladas</span>
+          </button>
+        </div>
+        <div className="mt-4 flex flex-wrap gap-4 text-sm font-bold">
+          <a className="underline" href="#ruta">Mis módulos</a>
+          <a className="underline" href="#avance">Mi progreso</a>
+          {esMentorOCoord && <a className="underline" href="#certificacion">Mi certificación</a>}
+        </div>
       </section>
 
-      {/* Cabecera de progreso de SU ruta */}
+      <div id="avance" className="scroll-mt-24" />
       <section className="rounded-2xl bg-white p-5 shadow-sm">
         <div className="flex flex-col items-center gap-4 sm:flex-row sm:items-center">
           <ProgressRing valor={completados} meta={todos.length || 1} />
@@ -148,9 +160,8 @@ export default function Dashboard({
         </button>
       )}
 
-      <p className="rounded-xl border border-teal/25 bg-white px-4 py-3 text-sm text-navy/75"><b>Tu formación obligatoria está aquí:</b> completa primero el Paso 1, confirma tu rama en el Paso 2 y continúa por el Paso 3. Los recursos complementarios aparecen después y no alteran tu progreso.</p>
 
-      {/* PASO 1 · TRONCO COMÚN */}
+      <div id="ruta" className="scroll-mt-24" />
       <Paso numero={1} titulo="Tronco común · para todas las personas" hechos={troncoHechos} total={troncoIds.length}
         sub="Quién es Chanak, el modelo 60/20/20, Off-Campus, Dual Diploma, Microschools y Life Skills, safeguarding y protección de datos.">
         <ListaModulos ids={troncoIds} mods={mods} esTronco onAbrirModulo={onAbrirModulo} />
@@ -283,8 +294,6 @@ export default function Dashboard({
       )}
 
       <section className="grid gap-3 sm:grid-cols-2">
-        <Acceso icono="📚" titulo="Manuales de procedimientos" sub="Leer, buscar o descargar un tomo" onClick={onVerGuias} tono="teal" />
-        <Acceso icono="📋" titulo={t('panel.registroHoras')} sub={t('panel.registroHorasSub', { horas: r.horas })} onClick={onVerHoras} tono="navy" />
         {esMentorOCoord && <Acceso icono="🖥" titulo="Operativa SIS" sub="Matrícula, expediente y seguimiento" onClick={onVerOperativa} tono="navy" />}
         {(esCoord || esAdmin) && <Acceso icono="📑" titulo="Coordinación SIS" sub="Revisión y control académico" onClick={onVerCoordinacion} tono="navy" />}
         {esEstrategico && <Acceso icono="🌎" titulo="Familias y alianzas" sub="Orientación y apertura de sedes" onClick={onVerEstrategia} tono="teal" />}
@@ -301,7 +310,7 @@ export default function Dashboard({
         </p>
       )}
 
-      {/* Certificación formal: solicitud y estado validados por Dirección */}
+      <div id="certificacion" className="scroll-mt-24" />
       {esMentorOCoord && <SolicitudCertificacion
         perfilId={mentora.id} progreso={progreso} roles={roles}
         contactoMenores={contactoMenores} soloLectura={viendoOtra}

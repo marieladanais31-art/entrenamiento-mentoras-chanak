@@ -33,9 +33,10 @@ export default async function handler(req,res) {
   const token=req.headers.authorization?.match(/^Bearer (.+)$/)?.[1]
   if(!token)return fail(401,'Inicia sesión')
   try{
+    if(action!=='read' && !env.SUPABASE_SERVICE_ROLE_KEY)return fail(409,'Descargas en preparación. Puedes seguir leyendo en pantalla.')
     const reading=action==='read'
     const db=createClient(env.SUPABASE_URL||env.VITE_SUPABASE_URL||'https://wzckqudnjjudndtchglm.supabase.co',
-      reading?env.VITE_SUPABASE_ANON_KEY||env.SUPABASE_SERVICE_ROLE_KEY:env.SUPABASE_SERVICE_ROLE_KEY,
+      reading?env.VITE_SUPABASE_ANON_KEY||req.headers['x-trainup-public-key']:env.SUPABASE_SERVICE_ROLE_KEY,
       {auth:{persistSession:false,autoRefreshToken:false},...(reading?{global:{headers:{Authorization:'Bearer '+token}}}:{})})
     const {data:{user},error}=await db.auth.getUser(token)
     if(error||!user)return fail(401,'Sesión caducada')

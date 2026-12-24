@@ -103,9 +103,9 @@ export default function Login() {
             alt="Chanak International Academy"
             className="mx-auto mb-4 h-24 w-24 rounded-2xl bg-white/95 p-2 shadow-lg"
           />
-          <h1 className="text-2xl font-bold tracking-wide">Chanak Academy</h1>
+          <h1 className="text-2xl font-bold tracking-wide">Chanak TrainUp 2027</h1>
           <p className="mt-1 text-sm text-cream/70">{t('login.subtitulo')}</p>
-          <p className="mt-1 text-xs text-cream/50">{t('login.claim')}</p>
+          <p className="mt-1 text-xs text-cream/50">{t('login.claim')} · 180 h / 300 h</p>
         </div>
 
         {/* Pestañas o botón de volver */}

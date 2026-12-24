@@ -1,5 +1,5 @@
 import {useEffect,useState} from 'react'
-import {supabase} from '../lib/supabase'
+import {supabase, SUPABASE_ANON_KEY} from '../lib/supabase'
 
 const nombres={mentor:'Mentor',coordinador:'Coordinador y operador',familias:'Familias y estudiantes'}
 const opciones=Object.entries(nombres).map(([id,t])=><option key={id} value={id}>{t}</option>)
@@ -8,7 +8,7 @@ const campo='w-full rounded-xl border border-navy/25 bg-white p-3 text-navy'
 async function pedir(action,manual,alumno){
   const {data:{session}}=await supabase.auth.getSession()
   if(!session)throw Error('Inicia sesión de nuevo')
-  const r=await fetch('/api/manuales',{method:'POST',headers:{Authorization:'Bearer '+session.access_token,'Content-Type':'application/json'},body:JSON.stringify({action,manual,alumno})})
+  const r=await fetch('/api/manuales',{method:'POST',headers:{'X-TrainUp-Public-Key':SUPABASE_ANON_KEY,Authorization:'Bearer '+session.access_token,'Content-Type':'application/json'},body:JSON.stringify({action,manual,alumno})})
   if(r.ok&&action==='download'&&r.headers.get('content-type')?.includes('application/pdf')){
     const url=URL.createObjectURL(await r.blob())
     const a=document.createElement('a')
@@ -74,7 +74,7 @@ export default function Manuales({roles=[],onVolver}){
     {book?.error&&<button className={boton} onClick={()=>{setBook(null);again(retry+1)}}>Reintentar</button>}
   </section>
   const list=book.list
-  const [title,body]=list[n]
+  const [title,body,screen]=list[n]
   function abrir(i){go(i);search('');document.getElementById('lectura')?.scrollIntoView()}
   return <div className="space-y-4 text-navy">
     <button className="font-bold text-teal" onClick={onVolver}>← Mi formación</button>
@@ -92,6 +92,7 @@ export default function Manuales({roles=[],onVolver}){
     <article id="lectura" className="scroll-mt-24 space-y-4 rounded-2xl bg-white p-6 leading-7">
       <p className="text-xs font-bold uppercase tracking-widest text-teal">{nombres[id]} · {n+1} / {list.length}</p>
       <h2 className="text-2xl font-bold">{title}</h2>
+      {screen!=null&&<details className="rounded-lg border border-teal/20 p-2" key={screen}><summary className="cursor-zoom-in text-sm font-bold text-teal"><img className="my-3 w-full" src={`/tutoriales/${screen}.jpg`} alt={title}/>Ampliar captura</summary><div className="overflow-auto"><img className="max-w-none" width={1500} alt={title} src={`/tutoriales/${screen}.jpg`}/></div></details>}
       {body.map((p,i)=><p key={i} className={p.length<60?'font-semibold text-teal':'break-words'}>{p}</p>)}
       <div className="flex justify-between"><button disabled={!n} onClick={()=>abrir(n-1)} className={boton}>Anterior</button><button disabled={n===list.length-1} onClick={()=>abrir(n+1)} className={boton}>Siguiente</button></div>
     </article>
