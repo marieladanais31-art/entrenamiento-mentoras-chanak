@@ -1,3 +1,4 @@
+import {PermisosManuales} from './Manuales'
 import { useState, useEffect, useCallback } from 'react'
 import { BLOQUES, VERSION_CURRICULO, FECHA_ACTUALIZACION, numModulo } from '../data/curriculum'
 import { VIDEOS, CATEGORIAS_VIDEO } from '../data/videos'
@@ -103,7 +104,7 @@ export default function AdminView({ miPerfil, onVerUsuaria, onVerCertificado }) 
       ) : (
         <>
           {pestana === 'usuarias' && (
-            <GestionUsuarias perfiles={perfiles} miId={miPerfil.id} onRecargar={cargar} rolesMapa={rolesMapa} compromisosMapa={compromisosMapa} accesosMapa={accesosMapa} errorAccesos={errorAccesos} />
+            <><PermisosManuales perfiles={activas}/><GestionUsuarias perfiles={perfiles} miId={miPerfil.id} onRecargar={cargar} rolesMapa={rolesMapa} compromisosMapa={compromisosMapa} accesosMapa={accesosMapa} errorAccesos={errorAccesos} /></>
           )}
 
           {pestana === 'actividad' && <ActividadAdmin perfiles={perfiles} progresos={progresos} rolesMapa={rolesMapa} compromisosMapa={compromisosMapa} actividad={actividad} errorActividad={errorActividad} onActualizar={cargar} onVerUsuaria={onVerUsuaria} />}

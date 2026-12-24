@@ -200,11 +200,11 @@ export const BLOQUES = [
     categoria: 'Currículos',
     horas: 9.75,
     modulos: [
-      { id: 'T3.1', titulo: 'A.C.E. · Reference / Preferred Curriculum Pathway', horas: horasModulo('T3.1'), modalidad: 'Vídeo + lectura + práctica', evaluacion: 'Knowledge Check + caso', video: 'V09', fuentes: ['curriculos', 'currPolicy'] },
+      { id: 'T3.1', titulo: 'A.C.E. · PACEs y evidencias cuando el PEI lo indique', horas: horasModulo('T3.1'), modalidad: 'Vídeo + lectura + práctica', evaluacion: 'Knowledge Check + caso', video: 'V09', fuentes: ['curriculos', 'currPolicy'] },
       { id: 'T3.2', titulo: 'Educación Infantil y Lectoescritura Fonética · Kindergarten y ABCs with Ace and Christi', horas: horasModulo('T3.2'), modalidad: 'Vídeo + lectura + práctica fonética', evaluacion: 'Knowledge Check + caso', video: 'V09b', fuentes: ['curriculos', 'currPolicy'] },
       { id: 'T3.2b', titulo: 'LIFEPAC (Alpha Omega Publications) · Reviewed Alternative Pathway', horas: horasModulo('T3.2b'), modalidad: 'Vídeo + lectura de worktexts', evaluacion: 'Knowledge Check + caso', video: 'V10', fuentes: ['curriculos', 'currPolicy'] },
       { id: 'T3.2c', titulo: 'Christian Light Education (CLE) · Reviewed Alternative Pathway', horas: horasModulo('T3.2c'), modalidad: 'Vídeo + lectura incremental', evaluacion: 'Knowledge Check + caso', video: 'V10b', fuentes: ['curriculos', 'currPolicy'] },
-      { id: 'T3.3', titulo: 'Chanak Flex y selección de vía curricular', horas: horasModulo('T3.3'), modalidad: 'Vídeo + caso de decisión', evaluacion: 'Knowledge Check + caso', video: 'V11', fuentes: ['curriculos', 'currPolicy'] },
+      { id: 'T3.3', titulo: 'Chanak Flex LMS · Trabajo digital, impresión y selección curricular', horas: horasModulo('T3.3'), modalidad: 'Vídeo + caso de decisión', evaluacion: 'Knowledge Check + caso', video: 'V11', fuentes: ['curriculos', 'currPolicy'] },
       { id: 'T3.4', titulo: 'Diagnóstico y PEI', horas: horasModulo('T3.4'), modalidad: 'Vídeo + SIS demo', evaluacion: 'Knowledge Check + PEI simulado', video: 'V12', fuentes: ['offcampus', 'curriculos'], entregable: true },
     ],
   },
@@ -304,7 +304,7 @@ export const BLOQUES = [
       { id: 'T10.3', titulo: 'Modelos de personas y alianzas: Voluntario, Contratista y Socio', horas: horasModulo('T10.3'), modalidad: 'Vídeo + lectura + plantillas (sujetas a revisión)', evaluacion: 'Knowledge Check + caso', video: 'V35', fuentes: [] },
       { id: 'T10.4', titulo: 'Sistemas: SIS, Portal y Dual Diploma Portal (práctica y validación)', horas: horasModulo('T10.4'), modalidad: 'Vídeo + práctica con datos ficticios + validación', evaluacion: 'Knowledge Check + validación con Chanak Central', video: 'V36', fuentes: [] },
       { id: 'T10.5', titulo: 'Rutas de especialista: English, Life Skills, lengua local y evaluación educativa', horas: horasModulo('T10.5'), modalidad: 'Vídeo + lectura + caso', evaluacion: 'Knowledge Check + caso', video: 'V37', fuentes: [] },
-      { id: 'T10.6', titulo: 'Evaluador de Costos y Viabilidad Curricular · Simulador A.C.E., LIFEPAC, CLE y Flex', horas: horasModulo('T10.6'), modalidad: 'Lectura + herramienta interactiva de simulación de costos + caso de viabilidad', evaluacion: 'Knowledge Check + caso de presupuestos', video: 'V35', fuentes: ['curriculos', 'currPolicy'] },
+      { id: 'T10.6', titulo: 'Presupuesto de una microschool · Coste por estudiante', horas: horasModulo('T10.6'), modalidad: 'Lectura + herramienta interactiva de simulación de costos + caso de viabilidad', evaluacion: 'Knowledge Check + caso de presupuestos', video: 'V35', fuentes: ['curriculos', 'currPolicy'] },
     ],
   },
 ]

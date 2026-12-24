@@ -87,7 +87,7 @@ export const LECTURAS_B10A = {
         titulo: 'Ejemplo trabajado: la reunión con una iglesia interesada',
         guion: [
           'Una iglesia local pide información porque quiere ofrecer un espacio para familias que educan en casa. La Representante revisa su alcance y comprueba que su territorio incluye esa ciudad. Se encuentra en la fase previa: presenta el Dossier con los materiales vigentes, escucha, y deja claro que no hay compromisos ni presión.',
-          'El pastor pregunta si el programa «ya está acreditado». Ella responde con exactitud: Chanak es candidata a la acreditación de MSA-CESS, el proceso está en curso y no puede adelantar su resultado. Ofrece la documentación oficial que Chanak pueda compartir. El pastor pregunta cuánto pagaría la iglesia o cuánto recibiría por el espacio: ella explica que la decisión económica es de la iglesia y que cualquier acuerdo se estudia con Chanak Central y, en España, con la entidad colaboradora independiente, sin que ella pueda firmar ni comprometer nada.',
+          'Una iglesia pregunta si al firmar el acuerdo su sede queda acreditada. Explica el alcance institucional K–12 de Chanak y remite la revisión de la sede a Dirección antes de ofrecer plazas.',
           'Al terminar, anota la reunión (fecha, quién estuvo, interés manifestado, preguntas abiertas y siguiente paso) y la envía a Chanak Central. No crea todavía un grupo de WhatsApp con familias ni da fechas de inicio. Lo aprendido: la credibilidad se construye diciendo con claridad lo que está hecho, lo que está en camino y lo que todavía no se puede prometer.',
         ],
       },
@@ -120,7 +120,7 @@ export const LECTURAS_B10A = {
         guion: [
           'Antes de escribir una línea, reúne los documentos fuente. Para Chanak, en Drive: la carta de determinación final del IRS (501(c)(3), clasificada como organización pública), el dossier institucional, los registros de la entidad y, cuando proceda, el estado de la acreditación MSA-CESS. Para entidad colaboradora independiente: los estatutos, la inscripción en el registro de asociaciones y el dossier operativo legal, que está pendiente de revisión jurídica.',
           'Regla de oro: antes de citar una cifra, una fecha o un resultado, comprueba el documento fuente. Los documentos de Drive pueden contener cifras distintas para la misma cuestión, por ejemplo condiciones económicas de acuerdos con Hubs. Cuando encuentres una contradicción no la resuelvas tú ni elijas la que más conviene: anótala y pregunta a la dirección cuál es la vigente.',
-          'Si algo no está confirmado, se redacta como plan o como proceso en curso. «Chanak es candidata a la acreditación de MSA-CESS» es correcto; «Chanak está acreditada» no lo es. «Chanak ha enviado una solicitud como proveedor en un programa estatal» es correcto; «Chanak es proveedor de ese programa» no lo es mientras no esté aprobado.',
+          'Antes de comunicar una apertura, contrasta el estado del proyecto con la aprobación escrita de Chanak y la documentación local. Una conversación inicial no autoriza a matricular familias.',
         ],
       },
       {

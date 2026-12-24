@@ -1,26 +1,11 @@
 import { useState } from 'react'
-import { VIDEOS_RENDERIZADOS } from '../data/videosRenderizados'
+import { VIDEOS, tutorialPermitido } from '../data/videos'
 import VideoLeccion from './VideoLeccion'
 
 const normalizar = (s) => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '')
 
-const VIDEOS_OFICIALES = [
-  {
-    id: 'V00',
-    titulo: 'Presentación General · Chanak International Academy',
-    modulo: 'Introducción',
-    tipo: 'Inducción institucional',
-    videoUrl: '/videos/presentacion_general.mp4',
-    duracion: '5:41',
-    fuente: 'Vídeo oficial de inducción y bienvenida de Chanak International Academy.',
-  },
-  ...VIDEOS_RENDERIZADOS.filter((v) => Boolean(v.videoUrl)).map((v) => ({
-    ...v,
-    tipo: 'Lección oficial · Mastery Learning',
-  })),
-]
-
-export default function CatalogoVideos({ onVolver }) {
+export default function CatalogoVideos({ onVolver, videos={} }) {
+  const VIDEOS_OFICIALES=VIDEOS.map(v=>({...v,videoUrl:videos[v.id+':0']?.url,tipo:'Tutorial'})).filter(v=>tutorialPermitido(v.videoUrl))
   const [busqueda, setBusqueda] = useState('')
   const [seleccion, setSeleccion] = useState(VIDEOS_OFICIALES[0]?.id)
   const lista = VIDEOS_OFICIALES.filter((v) => normalizar(`${v.titulo} ${v.modulo} ${v.tipo}`).includes(normalizar(busqueda.trim())))

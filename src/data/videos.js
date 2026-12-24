@@ -1,20 +1,3 @@
-import { VIDEOS_RENDERIZADOS } from './videosRenderizados'
-
-// ============================================================
-// BIBLIOTECA DE VÍDEOS · 2026–2027 · IDs legados preservados
-//
-// Configuración central: cada vídeo es independiente y puede sustituirse sin
-// reconstruir el curso. Para publicar o cambiar un vídeo:
-//   1) pega aquí su `videoUrl` (MP4 directo, YouTube, Vimeo, Google Drive,
-//      Google Vids o cualquier URL), o
-//   2) usa el botón de administración dentro del módulo: la URL guardada en
-//      Supabase (tabla `videos`, modulo_id = id del vídeo) tiene prioridad.
-//
-// Campos: id · titulo · bloque · descripcion · videoUrl · duracion · orden
-//         modulo (módulo donde aparece) · guion (puntos clave del guion)
-// Los guiones completos están en GUIONES_VIDEOS_2026-2027.md
-// ============================================================
-
 export const CATEGORIAS_VIDEO = [
   'Fundamentos',
   'Programas',
@@ -27,6 +10,7 @@ export const CATEGORIAS_VIDEO = [
   'Desarrollo y acompañamiento',
 ]
 
+// Solo se muestran tutoriales de YouTube validados en el registro de Dirección.
 const DEFINICIONES_VIDEO = [
   // ── Fundamentos ──
   {
@@ -47,7 +31,7 @@ const DEFINICIONES_VIDEO = [
     guion: [
       'Chanak International Academy es una escuela privada cristiana K–12 registrada en Florida (FLDOE #134620), operada por Chanak TrainUp Education, Inc., organización sin fines de lucro 501(c)(3).',
       'El nombre viene del hebreo chanak: dedicar, consagrar, instruir. La misión es una educación integral cristiana de excelencia internacional.',
-      'Estatus correctos: MSA-CESS Candidate (no acreditada; decisión de la Comisión prevista para noviembre de 2026). Candid Gold es un sello de transparencia, no una acreditación.',
+      'La acreditación institucional K–12 de Chanak no se transfiere automáticamente a una sede. Candid Gold es un sello de transparencia.',
       'Chanak Central fija el marco académico; los centros y entidades colaboradoras lo implementan.',
       'entidad colaboradora independiente y otras entidades son organizaciones colaboradoras independientes, no departamentos de Chanak.',
     ],
@@ -130,13 +114,13 @@ const DEFINICIONES_VIDEO = [
     ],
   },
   // ── Currículos ──
-  // 1. A.C.E. (Reference / Preferred Pathway)
+  // 1. A.C.E. (PACEs)
   {
     id: 'V09', orden: 9, bloque: 'Currículos', modulo: 'T3.1', duracion: '8 min', videoUrl: '',
-    titulo: 'A.C.E. · Curriculum General (Vía de Referencia)',
-    descripcion: 'PACEs, metas, Checkups, Self Tests y PACE Tests: supervisión de la vía preferente. REQUISITO: La elección de A.C.E. exige para coordinadores al menos una formación presencial de una semana.',
+    titulo: 'A.C.E. · PACEs según el PEI',
+    descripcion: 'PACEs, metas, Checkups, Self Tests y PACE Tests: supervisión cuando el PEI incluye A.C.E.. REQUISITO: La elección de A.C.E. exige para coordinadores al menos una formación presencial de una semana.',
     guion: [
-      'A.C.E. es la Reference / Preferred Curriculum Pathway de Chanak.',
+      'A.C.E. es una alternativa para estudiantes cuyo PEI contempla el uso de PACEs. Cada PACE permite organizar metas, repaso y evaluación de dominio.',
       'REQUISITO OBLIGATORIO: La elección de A.C.E. requiere para coordinadores por lo menos una formación presencial de una semana para certificación oficial.',
       'Estructura: Diagnostic Test, PACEs, metas diarias, Checkups, Self Test y PACE Test, con progresión individual.',
       'El mentor supervisa metas, corrección, Self Tests y evidencias, y registra resultados en el SIS.',
@@ -227,9 +211,9 @@ const DEFINICIONES_VIDEO = [
   {
     id: 'V11', orden: 11, bloque: 'Currículos', modulo: 'T3.3', duracion: '7 min', videoUrl: '',
     titulo: 'Chanak Flex y la elección de vía',
-    descripcion: 'La vía individualizada revisada y cómo se decide (o cambia) la vía curricular.',
+    descripcion: 'Flex digital e imprimible y criterios para cambiar de vía curricular.',
     guion: [
-      'Chanak Flex: Individualized Reviewed Curriculum Pathway con materiales aprobados en el PEI y evaluaciones supervisadas por Chanak.',
+      'Chanak Flex LMS es la plataforma curricular principal de Chanak. La familia puede trabajar en línea o imprimir en A4 una unidad o el curso completo. El estudiante realiza la evaluación oficial de la unidad en pantalla bajo supervisión. El PEI indica qué asignaturas y recursos corresponden a cada estudiante.',
       'La vía se elige desde el diagnóstico, el PEI y las necesidades del estudiante; un cambio de vía lo aprueba Chanak, no el mentor ni la familia por su cuenta.',
       'Siempre se documenta la razón del cambio y la equivalencia de lo ya realizado.',
     ],
@@ -556,13 +540,15 @@ const DEFINICIONES_VIDEO = [
   },
 ]
 
-// IDs históricos conservados: cada definición se vincula a su MP4 y duración real.
-export const VIDEOS = DEFINICIONES_VIDEO.map((v) => {
-  const render = VIDEOS_RENDERIZADOS.find((x) => x.legacy === v.id)
-  return render ? { ...v, videoUrl: render.videoUrl, subtitulos: render.subtitulos, duracion: render.duracion } : v
-})
-export function videosComplementarios(modulo) {
-  return VIDEOS_RENDERIZADOS.filter((x) => x.modulo === modulo && !x.legacy && Boolean(x.videoUrl))
+export const VIDEOS = DEFINICIONES_VIDEO.map(v=>({...v,videoUrl:''}))
+export function videosComplementarios(){return []}
+export function tutorialPermitido(url){
+  if (!url) return false
+  try {
+    const u=new URL(url)
+    return u.protocol==='https:' && ['www.youtube.com','youtube.com','youtu.be','www.youtube-nocookie.com'].includes(u.hostname)
+      && /^[a-zA-Z0-9_-]{11}$/.test(u.hostname==='youtu.be'?u.pathname.slice(1):u.pathname==='/watch'?u.searchParams.get('v')||'':u.pathname.match(/^\/(?:embed|shorts)\/([\w-]{11})$/)?.[1]||'')
+  }catch{return false}
 }
 
 export function getVideo(id) {

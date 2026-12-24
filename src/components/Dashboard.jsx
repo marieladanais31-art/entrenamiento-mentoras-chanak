@@ -21,12 +21,9 @@ export default function Dashboard({
   onAbrirBloque,
   onAbrirModulo,
   onVerHoras,
-  onVerCatalogo,
   onVerOperativa,
   onVerGuias,
   onVerCoordinacion,
-  onVerProgramas,
-  onVerCurso,
   onVerCertificado,
   roles = [],
   origenRoles = 'asignados',
@@ -35,13 +32,9 @@ export default function Dashboard({
   solicitud = null,
   onElegirRama,
   contactoMenores = null,
-  onVerOrganigrama,
   onVerRol,
-  onVerMatriz,
   onVerEstrategia,
   onVerFuncion,
-  onVerVistas,
-  onVerComparativaCurriculos,
 }) {
   const { t, idioma } = useIdioma()
   const [cambiandoRama, setCambiandoRama] = useState(false)
@@ -64,10 +57,11 @@ export default function Dashboard({
 
   // ── Paso 3: módulos propios de la rama (sin repetir el tronco) ──
   const obligatorios = roles.length ? modulosObligatorios(roles, contactoMenores).filter(existe) : troncoIds
-  const ramaIds = obligatorios.filter((id) => !troncoIds.includes(id))
+  const orden = (id) => ({'T3.4':300,'T3.3':301}[id] ?? Number(id.slice(1).split('.')[0])*100+10)
+  const ramaIds = obligatorios.filter((id) => !troncoIds.includes(id)).sort((a,b)=>orden(a)-orden(b))
   const ramaHechos = ramaIds.filter(hecho).length
   const ramaPorBloque = bloques
-    .map((b) => ({ ...b, propios: b.modulos.filter((m) => ramaIds.includes(m.id)) }))
+    .map((b) => ({ ...b, propios: b.modulos.filter((m) => ramaIds.includes(m.id)).sort((a,b)=>orden(a.id)-orden(b.id)) }))
     .filter((b) => b.propios.length)
 
   // ── Contadores y horas sobre SU ruta (no sobre el catálogo completo) ──
@@ -76,9 +70,9 @@ export default function Dashboard({
   const enCurso = todos.filter((id) => mods[id]?.estado === 'en_curso').length
 
   const siguienteId =
-    todos.find((id) => mods[id]?.estado === 'en_curso') ||
+    todos.find((id) => (esAdmin || r.nivel1Completo || getModulo(id)?.nivel !== 2) && mods[id]?.estado === 'en_curso') ||
     troncoIds.find((id) => !hecho(id)) ||
-    ramaIds.find((id) => !hecho(id))
+    ramaIds.find((id) => (esAdmin || r.nivel1Completo || getModulo(id)?.nivel !== 2) && !hecho(id))
   const siguiente = siguienteId ? getModulo(siguienteId) : null
 
   const nombreRamas = grupos.map((g) => GRUPOS[g]?.nombre).join(' + ')
@@ -91,7 +85,7 @@ export default function Dashboard({
         <div className="flex items-start justify-between gap-4">
           <div>
             <div className="text-xs font-bold uppercase tracking-widest text-[#88C448]">
-              {idioma === 'es' ? 'FORMACIÓN DEL EQUIPO CHANAK' : 'CHANAK TEAM TRAINING'}
+              {idioma === 'es' ? 'TRAINUP 2027   /   CHANAK' : 'TRAINUP 2027   /   CHANAK'}
             </div>
             <h1 className="mt-1 text-2xl sm:text-3xl font-extrabold tracking-tight text-white">
               {esAdmin && !viendoOtra ? 'Administración · Vista completa' : grupos.length ? `Rama ${nombreRamas}` : 'Tronco común'}
@@ -103,14 +97,26 @@ export default function Dashboard({
             className="hidden h-14 w-14 rounded-xl bg-white p-1.5 shadow-sm sm:block"
           />
         </div>
-        <p className="mt-3 max-w-2xl text-base leading-relaxed text-white/85">
-          Todas las personas empiezan por el tronco común y pueden participar en la rama <b>Mentor</b> (Off-Campus y Dual Diploma, inglés,
-          Life Skills, Extensión Local o evaluación educativa). <b>Coordinador</b> lo confirma Dirección Académica y <b>Estratégico</b>,
-          la Dirección de Operaciones y Alianzas. Tus avances guardados se conservan.
-        </p>
+        <div className="mt-5 grid gap-2 sm:grid-cols-2">
+          <button onClick={onVerGuias} className="rounded-xl bg-white p-4 text-left text-navy">
+            <span className="block text-xs font-bold uppercase tracking-widest text-teal">Biblioteca</span>
+            <b className="block text-xl">Mis manuales →</b>
+            <span className="text-sm">Mentor, coordinación y familias · Guías con pantallas</span>
+          </button>
+          <button onClick={onVerHoras} className="rounded-xl bg-[#E9F3DA] p-4 text-left text-navy">
+            <span className="block text-xs font-bold uppercase tracking-widest text-teal">Mi formación</span>
+            <b className="block text-xl">Prácticas y horas →</b>
+            <span className="text-sm">Mentor · 180 h   /   Coordinación · 300 h acumuladas</span>
+          </button>
+        </div>
+        <div className="mt-4 flex flex-wrap gap-4 text-sm font-bold">
+          <a className="underline" href="#ruta">Mis módulos</a>
+          <a className="underline" href="#avance">Mi progreso</a>
+          {esMentorOCoord && <a className="underline" href="#certificacion">Mi certificación</a>}
+        </div>
       </section>
 
-      {/* Cabecera de progreso de SU ruta */}
+      <div id="avance" className="scroll-mt-24" />
       <section className="rounded-2xl bg-white p-5 shadow-sm">
         <div className="flex flex-col items-center gap-4 sm:flex-row sm:items-center">
           <ProgressRing valor={completados} meta={todos.length || 1} />
@@ -154,9 +160,8 @@ export default function Dashboard({
         </button>
       )}
 
-      <p className="rounded-xl border border-teal/25 bg-white px-4 py-3 text-sm text-navy/75"><b>Tu formación obligatoria está aquí:</b> completa primero el Paso 1, confirma tu rama en el Paso 2 y continúa por el Paso 3. Los recursos complementarios aparecen después y no alteran tu progreso.</p>
 
-      {/* PASO 1 · TRONCO COMÚN */}
+      <div id="ruta" className="scroll-mt-24" />
       <Paso numero={1} titulo="Tronco común · para todas las personas" hechos={troncoHechos} total={troncoIds.length}
         sub="Quién es Chanak, el modelo 60/20/20, Off-Campus, Dual Diploma, Microschools y Life Skills, safeguarding y protección de datos.">
         <ListaModulos ids={troncoIds} mods={mods} esTronco onAbrirModulo={onAbrirModulo} />
@@ -288,48 +293,11 @@ export default function Dashboard({
         </section>
       )}
 
-      {(esAdmin || esCoord) && onVerFuncion && <section className="rounded-2xl border border-teal/25 bg-white p-5 shadow-sm">
-        <h2 className="text-lg font-bold text-navy">Manual operativo de mentoras · revisión 23/10</h2>
-        <p className="mt-2 text-sm">Consultar las cinco unidades y las rutinas de cada especialidad.</p>
-        <div className="mt-3 flex flex-wrap gap-2">{[['mentor', 'Mentora general'], ['english_teacher', 'Inglés'], ['lifeskills_facilitator', 'Life Skills']].map(([id, titulo]) => <button key={id} onClick={() => onVerFuncion(id)} className="rounded-xl bg-teal px-4 py-3 text-sm font-bold text-white">{titulo}</button>)}</div>
-      </section>}
-
-
-      {/* Herramientas de la rama */}
-      <details className="rounded-2xl bg-white p-4 shadow-sm">
-        <summary className="cursor-pointer font-bold text-navy">📚 Recursos complementarios y herramientas de trabajo (consulta opcional)</summary>
-        <p className="mt-2 text-sm text-navy/65">Estos materiales apoyan tu labor y no sustituyen ni cuentan como módulos del tronco común o de tu ruta de certificación.</p>
-        <div className="mt-4 space-y-3">
-        {esMentorOCoord && (
-          <button onClick={onVerProgramas} className="w-full rounded-2xl border-2 border-teal bg-white p-5 text-left shadow-sm hover:bg-teal/5">
-            <span className="block text-sm font-bold uppercase text-teal">Guía operativa · Mentor y Coordinador</span>
-            <span className="mt-1 block text-xl font-bold text-navy">Atender estudiantes y acompañar familias →</span>
-            <span className="mt-2 block text-sm text-navy/70">Off-Campus · Dual Diploma · Microschools · Inglés · Life Skills</span>
-          </button>
-        )}
-        {esEstrategico && (
-          <button onClick={onVerEstrategia} className="w-full rounded-2xl border-2 border-gold bg-white p-5 text-left shadow-sm hover:bg-gold/5">
-            <span className="block text-sm font-bold uppercase text-gold">Guía operativa · Estratégico</span>
-            <span className="mt-1 block text-xl font-bold text-navy">De la oportunidad al resultado documentado →</span>
-            <span className="mt-2 block text-sm text-navy/70">Microschools y alianzas · admisiones y familias · ESA y fondos estatales · marketing · grants</span>
-          </button>
-        )}
-        <div className="grid gap-3 sm:grid-cols-2">
-          {(esMentorOCoord || esEstrategico) && <Acceso icono="👪" titulo="Manuales para familias" sub="Off-Campus y Dual Diploma · PDF y editable" onClick={onVerGuias} tono="navy" />}
-          {esMentorOCoord && <Acceso icono="🖥" titulo="Operativa SIS" sub="Matrícula, expediente y familias paso a paso" onClick={onVerOperativa} tono="navy" />}
-          {(esCoord || esAdmin) && <Acceso icono="🧾" titulo="Coordinación SIS" sub="Perfil, once procedimientos y práctica de revisión" onClick={onVerCoordinacion} tono="navy" />}
-          {(esEstrategico || esCoord || esAdmin) && <Acceso icono="🌎" titulo="ESA y fondos estatales" sub="Matriz de programas por estado (uso interno)" onClick={onVerMatriz} tono="navy" />}
-          {onVerVistas && <Acceso icono="🖥" titulo="Vistas del sistema" sub="SIS, Dual Diploma y Life Skills con datos ficticios" onClick={onVerVistas} tono="teal" />}
-          {(esEstrategico || esAdmin) && (
-            <Acceso icono="⚖️" titulo="Evaluador de Costos y Currículos" sub="Simulador de presupuestos y viabilidad A.C.E., LIFEPAC, CLE y Flex" onClick={onVerComparativaCurriculos} tono="teal" />
-          )}
-          <Acceso icono="🧭" titulo="Organización y perfiles" sub="Organigrama y funciones de las tres ramas" onClick={onVerOrganigrama} tono="navy" />
-          <Acceso icono="▶" titulo="Vídeos oficiales" sub="Presentación y Mastery Learning" onClick={onVerCatalogo} tono="navy" />
-          <Acceso icono="📘" titulo={t('panel.presentacion')} sub={t('panel.presentacionSub')} onClick={onVerCurso} tono="teal" />
-          <Acceso icono="📋" titulo={t('panel.registroHoras')} sub={t('panel.registroHorasSub', { horas: r.horas })} onClick={onVerHoras} tono="teal" />
-        </div>
-        </div>
-      </details>
+      <section className="grid gap-3 sm:grid-cols-2">
+        {esMentorOCoord && <Acceso icono="🖥" titulo="Operativa SIS" sub="Matrícula, expediente y seguimiento" onClick={onVerOperativa} tono="navy" />}
+        {(esCoord || esAdmin) && <Acceso icono="📑" titulo="Coordinación SIS" sub="Revisión y control académico" onClick={onVerCoordinacion} tono="navy" />}
+        {esEstrategico && <Acceso icono="🌎" titulo="Familias y alianzas" sub="Orientación y apertura de sedes" onClick={onVerEstrategia} tono="teal" />}
+      </section>
 
       {/* Avance por rol y sistemas */}
       {roles.length > 0 && (
@@ -342,7 +310,7 @@ export default function Dashboard({
         </p>
       )}
 
-      {/* Certificación formal: solicitud y estado validados por Dirección */}
+      <div id="certificacion" className="scroll-mt-24" />
       {esMentorOCoord && <SolicitudCertificacion
         perfilId={mentora.id} progreso={progreso} roles={roles}
         contactoMenores={contactoMenores} soloLectura={viendoOtra}

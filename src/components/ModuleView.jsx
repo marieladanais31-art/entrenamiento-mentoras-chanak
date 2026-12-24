@@ -1,8 +1,7 @@
-import ActualizacionOperativa from './ActualizacionOperativa'
 import { useState, useEffect } from 'react'
 import { getModulo, RECURSOS_GENERALES, FUENTES, numModulo, urlCarpeta, resolverUrlDocumento, clasificarDocumento } from '../data/curriculum'
 import { getContenido } from '../data/contenido'
-import { getVideo, videosComplementarios } from '../data/videos'
+import { getVideo, tutorialPermitido } from '../data/videos'
 import { formatearFecha } from '../lib/calculos'
 import EstadoBadge from './ui/EstadoBadge'
 import ProcedimientoAtencion from './ProcedimientoAtencion'
@@ -27,7 +26,6 @@ export default function ModuleView({
   acciones,
   onVolver,
   onNavegarModulo,
-  onVerCatalogo,
   onVerOperativa,
   onVerGuias,
   onVerCoordinacion,
@@ -59,7 +57,7 @@ export default function ModuleView({
   const videoDef = getVideo(modulo?.video)
   // La URL guardada por la administración (Supabase) tiene prioridad sobre videos.js
   const videoGuardado = videoDef ? videos?.[`${videoDef.id}:0`] : null
-  const video = videoGuardado?.url
+  const video = tutorialPermitido(videoGuardado?.url)
     ? videoGuardado
     : videoDef?.videoUrl
       ? { url: videoDef.videoUrl, subtitulos: videoDef.subtitulos, nota: '' }
@@ -88,7 +86,7 @@ export default function ModuleView({
   const actual = pasosActivos[paso] || pasosActivos[0]
   useEffect(() => { onPasoActividad?.(moduloId, actual) }, [moduloId, actual, onPasoActividad])
 
-  if (!modulo) return null
+  if (!modulo || !contenido?.lecciones?.length) return <section className="rounded-2xl bg-white p-5"><p>La lección solicitada no está disponible. Conservamos tu progreso.</p><button className="font-bold text-teal" onClick={onVolver}>Volver a mi ruta</button></section>
 
   const quizAprobado = Boolean(p?.quiz?.aprobado)
   const tieneQuiz = contenido?.quiz?.length > 0
@@ -171,15 +169,7 @@ export default function ModuleView({
         </details>
       )}
 
-      {videosComplementarios(moduloId).length > 0 && <details className="rounded-2xl bg-white p-4 shadow-sm">
-        <summary className="cursor-pointer text-sm font-bold text-navy">Videos de apoyo y procedimientos · {videosComplementarios(moduloId).length}</summary>
-        <p className="mt-2 text-xs text-navy/60">Resúmenes narrados y procedimientos sin avatar. Los gráficos explican el circuito; las demostraciones de sistemas se identifican por título. La lectura, práctica y evidencias completan la formación.</p>
-        <div className="mt-3 space-y-4">{videosComplementarios(moduloId).map((v) => <div key={v.id}>
-          <h3 className="mb-2 text-sm font-bold text-teal">{v.titulo} · {v.duracion}</h3>
-          <VideoLeccion video={{ url: v.videoUrl, subtitulos: v.subtitulos }} />
-        </div>)}</div>
-        <button className="mt-3 inline-block text-xs font-bold text-teal underline" onClick={onVerCatalogo}>Videoteca y tutoriales oficiales →</button>
-      </details>}
+
 
       {moduloId === 'T10.6' && onVerComparativaCurriculos && (
         <button
@@ -190,7 +180,7 @@ export default function ModuleView({
             <span className="text-2xl">⚖️</span>
             <div>
               <div className="text-[11px] uppercase tracking-wider text-gold font-bold">Herramienta de la Rama Estratégica y Dirección</div>
-              <div className="text-sm font-bold text-white">Evaluador de Costos y Ventajas Curriculares · Simulador Interactivo</div>
+              <div className="text-sm font-bold text-white">Presupuesto por estudiante</div>
             </div>
           </div>
           <span className="shrink-0 rounded-xl bg-gold px-3 py-1.5 text-xs font-bold text-navy shadow-sm">Abrir simulador →</span>
@@ -200,7 +190,7 @@ export default function ModuleView({
       {moduloId === 'T10.4' && <button onClick={onVerOperativa} className="w-full rounded-2xl bg-teal p-4 text-left text-sm font-bold text-white">Abrir paso a paso SIS · Matrícula, automatizaciones y accesos demo →</button>}
 
       {(moduloId.startsWith('T8.') || moduloId === 'T10.4') && <button onClick={onVerCoordinacion} className="w-full rounded-2xl bg-white p-4 text-left text-sm font-bold text-teal shadow-sm">Coordinación SIS · Ocho pantallas y práctica con datos ficticios →</button>}
-      {(moduloId.startsWith('T5.') || moduloId === 'T10.4') && <button onClick={onVerGuias} className="w-full rounded-2xl bg-white p-4 text-left text-sm font-bold text-teal shadow-sm">Abrir manuales para padres · Off-Campus y Dual Diploma →</button>}
+      {(moduloId.startsWith('T5.') || moduloId === 'T10.4') && <button onClick={onVerGuias} className="w-full rounded-2xl bg-white p-4 text-left text-sm font-bold text-teal shadow-sm">Consultar los manuales de procedimientos →</button>}
 
       <ProcedimientoAtencion moduloId={moduloId} />
 
@@ -358,11 +348,7 @@ export default function ModuleView({
             </ul>
           </div>
 
-          {moduloId !== 'T2.2' && <ActualizacionOperativa moduloId={moduloId} />}
-          <div className="mb-4 rounded-xl border border-teal/25 bg-white p-4 text-sm text-navy/75">
-            <b className="text-navy">Lectura por partes.</b> Lee un tema cada vez; los demás permanecen disponibles para profundizar.
-            No se elimina ningún contenido de la certificación.
-          </div>
+
           <div className="space-y-3">
             {contenido.lecciones.map((lec, i) => (
               <details key={i} open={i === 0} className="group rounded-2xl border border-navy/10 bg-cream/20 p-4 sm:p-5">
@@ -382,7 +368,7 @@ export default function ModuleView({
           </div>
 
           {/* Documentación y lecturas oficiales del módulo */}
-          {contenido.desglose?.documentos?.length > 0 && (
+          {esAdmin && contenido.desglose?.documentos?.length > 0 && (
             <details className="mb-6"><summary className="cursor-pointer font-bold text-teal">Documentos de consulta</summary>
               <BloqueDocumentos documentos={contenido.desglose.documentos} t={t} />
             </details>

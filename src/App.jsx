@@ -3,7 +3,7 @@ import Login from './components/Login'
 import PendienteAprobacion from './components/PendienteAprobacion'
 import Dashboard from './components/Dashboard'
 import OperativaSIS from './components/OperativaSIS'
-import GuiasFamilias from './components/GuiasFamilias'
+import Manuales from './components/Manuales'
 import OperacionProgramas from './components/OperacionProgramas'
 import CoordinacionSIS from './components/CoordinacionSIS'
 import CatalogoVideos from './components/CatalogoVideos'
@@ -37,7 +37,7 @@ export default function App() {
   const [cargando, setCargando] = useState(true)
   const [sesion, setSesion] = useState(null) // sesión de Supabase
   const [perfil, setPerfil] = useState(null) // { id, nombre, rol, estado }
-  const [vista, setVista] = useState({ nombre: 'dashboard' })
+  const [vista, setVista] = useState({ nombre: new URLSearchParams(location.search).has('manual') ? 'guias-familias' : 'dashboard' })
 
   // Datos de la usuaria que se está viendo (una mentora ve solo los suyos)
   const [progreso, setProgreso] = useState({ modulos: {} })
@@ -393,9 +393,9 @@ export default function App() {
           setProgreso(pr)
         }} />}
         {vista.nombre === 'vistas' && <VistasSistemaView roles={rolesIds} esAdmin={esAdmin} onVolver={() => setVista({ ...vista, nombre: 'dashboard' })} />}
-        {vista.nombre === 'catalogo-videos' && <CatalogoVideos onVolver={() => setVista({ ...vista, nombre: 'dashboard' })} />}
+        {vista.nombre === 'catalogo-videos' && <CatalogoVideos videos={videos} onVolver={() => setVista({ ...vista, nombre: 'dashboard' })} />}
         {vista.nombre === 'operativa-sis' && <OperativaSIS onVolver={() => setVista({ ...vista, nombre: 'dashboard' })} />}
-        {vista.nombre === 'guias-familias' && <GuiasFamilias onVolver={() => setVista({ ...vista, nombre: 'dashboard' })} />}
+        {vista.nombre === 'guias-familias' && <Manuales roles={rolesIds} onVolver={() => {const url=new URL(location.href);url.searchParams.delete('manual');history.replaceState(null,'',url);setVista({ ...vista, nombre: 'dashboard' })}} />}
         {vista.nombre === 'operacion-programas' && <OperacionProgramas inicial={rolesIds.includes('english_teacher') ? 'english' : rolesIds.includes('lifeskills_facilitator') ? 'lifeskills' : 'offcampus'} onVolver={() => setVista({ ...vista, nombre: 'dashboard' })} onVerSIS={() => setVista({ ...vista, nombre: 'coordinacion-sis' })} onVerFamilias={() => setVista({ ...vista, nombre: 'guias-familias' })} onVerEstados={() => setVista({ ...vista, nombre: 'matriz' })} />}
         {vista.nombre === 'coordinacion-sis' && <CoordinacionSIS onVolver={() => setVista({ ...vista, nombre: 'dashboard' })} />}
         {vista.nombre === 'matriz' && <MatrizProgramas onVolver={() => setVista({ ...vista, nombre: 'dashboard' })} />}

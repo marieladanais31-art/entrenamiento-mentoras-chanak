@@ -1,7 +1,7 @@
 {
   "rewrites": [
     {
-      "source": "/:path((?!formacion/|videos/|assets/).*)",
+      "source": "/:path((?!api/|formacion/|videos/|assets/).*)",
       "destination": "/index.html"
     }
   ],

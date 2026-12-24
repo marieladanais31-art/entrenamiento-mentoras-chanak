@@ -105,7 +105,7 @@ export const LECTURAS_B5 = {
         { carpeta: '08_ACADEMIC_POLICIES', documento: 'Chanak_Academic_Certification_Policy.pdf', que: 'Apartados «Elegibilidad institucional» (registros originales con fechas reales) e «Integridad académica».', horas: 0.5 },
         { carpeta: '08_ACADEMIC_POLICIES', documento: 'Chanak_Standardized_Assessment_Policy.pdf', que: 'Principio y apartado «Administración»: el resultado se registra en el SIS como una evidencia más.', horas: 0.5 },
         { carpeta: '09_ACADEMIC_FRAMEWORK', documento: 'Chanak_K12_Scope_and_Sequence_2026-2027.pdf', que: 'Competencias y evidencias del grado o grados de tus estudiantes.', horas: 1 },
-        { carpeta: '01_INSTITUCIONAL', documento: 'Chanak_Dossier_Institucional_Master_2026-2027.pdf', que: 'Diapositiva de respaldo institucional (registro FLDOE, candidatura MSA-CESS, 501(c)(3), Candid) y ciclo «Del diagnóstico al documento académico».', horas: 0.5 },
+        { carpeta: '01_INSTITUCIONAL', documento: 'Chanak_Dossier_Institucional_Master_2026-2027.pdf', que: 'Diapositiva de respaldo institucional (registro FLDOE, acreditación institucional MSA-CESS, 501(c)(3), Candid) y ciclo «Del diagnóstico al documento académico».', horas: 0.5 },
         { carpeta: '06_CONTROL_DOCUMENTAL', documento: 'README_Fuentes_Control_Versiones.pdf', que: 'Cómo identificar la versión vigente de cada documento antes de usarlo.', horas: 0.25 },
       ],
       practica: 4.25,

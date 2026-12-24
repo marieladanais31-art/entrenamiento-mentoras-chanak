@@ -22,11 +22,11 @@ export const MODULOS_EN = {
   'T2.2': 'Dual Diploma: routes, credits and recognition',
   'T2.3': 'Life Skills & Leadership',
   'T2.4': 'Partner Learning Center, Institutional Certification and program differences',
-  'T3.1': 'A.C.E. · Reference / Preferred Curriculum Pathway',
+  'T3.1': 'A.C.E. · PACEs and evidence when assigned in the learning plan',
   'T3.2': 'Early Childhood & Phonics Literacy · Kindergarten & ABCs with Ace and Christi',
   'T3.2b': 'LIFEPAC (Alpha Omega Publications) · Reviewed Alternative Pathway',
   'T3.2c': 'Christian Light Education (CLE) · Reviewed Alternative Pathway',
-  'T3.3': 'Chanak Flex and choosing a curriculum pathway',
+  'T3.3': 'Chanak Flex LMS · Online and printable learning',
   'T3.4': 'Diagnostic and ILP',
   'T4.1': 'K–12 Scope & Sequence: competencies and evidence',
   'T4.2': 'Mastery, 80% and intervention',
@@ -53,7 +53,7 @@ export const MODULOS_EN = {
   'T10.3': 'People & Partnership Models: Volunteer, Contractor and Partner',
   'T10.4': 'Systems: SIS, Portal and Dual Diploma Portal (practice and validation)',
   'T10.5': 'Specialist tracks: English, Life Skills, local language and educational assessment',
-  'T10.6': 'Cost Evaluator & Curriculum Feasibility · A.C.E., LIFEPAC, CLE and Flex Simulator',
+  'T10.6': 'Microschool budget · Cost per student',
 }
 
 export function traducirBloques(bloques, idioma) {
