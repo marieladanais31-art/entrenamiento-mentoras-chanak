@@ -130,13 +130,13 @@ const DEFINICIONES_VIDEO = [
     ],
   },
   // ── Currículos ──
-  // 1. A.C.E. (Reference / Preferred Pathway)
+  // 1. A.C.E. (PACEs)
   {
     id: 'V09', orden: 9, bloque: 'Currículos', modulo: 'T3.1', duracion: '8 min', videoUrl: '',
-    titulo: 'A.C.E. · Curriculum General (Vía de Referencia)',
-    descripcion: 'PACEs, metas, Checkups, Self Tests y PACE Tests: supervisión de la vía preferente. REQUISITO: La elección de A.C.E. exige para coordinadores al menos una formación presencial de una semana.',
+    titulo: 'A.C.E. · PACEs según el PEI',
+    descripcion: 'PACEs, metas, Checkups, Self Tests y PACE Tests: supervisión cuando el PEI incluye A.C.E.. REQUISITO: La elección de A.C.E. exige para coordinadores al menos una formación presencial de una semana.',
     guion: [
-      'A.C.E. es la Reference / Preferred Curriculum Pathway de Chanak.',
+      'A.C.E. es una alternativa para estudiantes cuyo PEI contempla el uso de PACEs. Cada PACE permite organizar metas, repaso y evaluación de dominio.',
       'REQUISITO OBLIGATORIO: La elección de A.C.E. requiere para coordinadores por lo menos una formación presencial de una semana para certificación oficial.',
       'Estructura: Diagnostic Test, PACEs, metas diarias, Checkups, Self Test y PACE Test, con progresión individual.',
       'El mentor supervisa metas, corrección, Self Tests y evidencias, y registra resultados en el SIS.',
@@ -227,9 +227,9 @@ const DEFINICIONES_VIDEO = [
   {
     id: 'V11', orden: 11, bloque: 'Currículos', modulo: 'T3.3', duracion: '7 min', videoUrl: '',
     titulo: 'Chanak Flex y la elección de vía',
-    descripcion: 'La vía individualizada revisada y cómo se decide (o cambia) la vía curricular.',
+    descripcion: 'Flex digital e imprimible y criterios para cambiar de vía curricular.',
     guion: [
-      'Chanak Flex: Individualized Reviewed Curriculum Pathway con materiales aprobados en el PEI y evaluaciones supervisadas por Chanak.',
+      'Chanak Flex LMS es la plataforma curricular principal de Chanak. La familia puede trabajar en línea o imprimir en A4 una unidad o el curso completo. El estudiante realiza la evaluación oficial de la unidad en pantalla bajo supervisión. El PEI indica qué asignaturas y recursos corresponden a cada estudiante.',
       'La vía se elige desde el diagnóstico, el PEI y las necesidades del estudiante; un cambio de vía lo aprueba Chanak, no el mentor ni la familia por su cuenta.',
       'Siempre se documenta la razón del cambio y la equivalencia de lo ya realizado.',
     ],

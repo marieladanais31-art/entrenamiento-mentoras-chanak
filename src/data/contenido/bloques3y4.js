@@ -7,7 +7,7 @@ const AVISO_VIAS =
 export const BLOQUES_3_4 = {
   'T3.1': {
     resumen:
-      'A.C.E. es la vía curricular de referencia y preferente de Chanak (Reference / Preferred Curriculum Pathway). IMPORTANTE: La elección de A.C.E. requiere para coordinadores por lo menos una formación presencial de una semana.',
+      'A.C.E. es una alternativa para estudiantes cuyo PEI contempla el uso de PACEs. Cada PACE permite organizar metas, repaso y evaluación de dominio. IMPORTANTE: La elección de A.C.E. requiere para coordinadores por lo menos una formación presencial de una semana.',
     objetivos: [
       'Describir la estructura de PACEs y sus controles.',
       'Supervisar metas diarias y Self Tests.',
@@ -19,7 +19,7 @@ export const BLOQUES_3_4 = {
         titulo: 'Estructura de la vía A.C.E. y Requisito Presencial',
         guion: [
           'Diagnostic Test para ubicar al estudiante; PACEs por asignatura con progresión individual; metas diarias; Checkups; Self Test y PACE Test al final de cada PACE.',
-          'Es la vía de referencia de Chanak porque su lógica de unidades pequeñas, corrección supervisada y dominio coincide con el marco académico de Chanak.',
+          'Es una alternativa cuando su lógica de unidades pequeñas, corrección supervisada y dominio coincide con el marco académico de Chanak.',
           'REQUISITO OBLIGATORIO DE COORDINACIÓN: La elección de la vía A.C.E. requiere para los coordinadores por lo menos una formación presencial de una semana (Official A.C.E. Training) para asegurar la fidelidad al método pedagógico y de supervisión.',
           AVISO_VIAS,
         ],
@@ -40,7 +40,7 @@ export const BLOQUES_3_4 = {
       criterio: 'Se comprueba que las metas y Self Tests están completos con dominio antes del test; se recalca que para coordinar A.C.E. es obligatorio completar al menos una semana de formación presencial.',
     },
     quiz: [
-      { p: '¿Qué etiqueta tiene A.C.E. en Chanak?', opciones: ['Reviewed Alternative', 'Reference / Preferred Curriculum Pathway', 'Individualized', 'No aprobada'], correcta: 1, explica: 'A.C.E. es la vía de referencia / preferente.' },
+      { p: '¿Cuándo corresponde utilizar PACEs?', opciones: ['Siempre que se quiera imprimir', 'Cuando el PEI contempla A.C.E.', 'En toda matrícula', 'Solo en Dual Diploma'], correcta: 1, explica: 'A.C.E. es una alternativa para estudiantes cuyo PEI contempla el uso de PACEs. Cada PACE permite organizar metas, repaso y evaluación de dominio.' },
       { p: '¿Qué requisito presencial exige la elección de A.C.E. para los coordinadores?', opciones: ['Ninguno, todo es 100 % online', 'Por lo menos una formación presencial de una semana', 'Un máster de 2 años', 'Solo un examen test'], correcta: 1, explica: 'La elección de A.C.E. requiere para coordinadores por lo menos una formación presencial de una semana.' },
       { p: '¿Qué viene al final de cada PACE?', opciones: ['Solo un resumen', 'Self Test y PACE Test', 'Un examen estatal', 'Nada'], correcta: 1, explica: 'Self Test y PACE Test cierran el PACE.' },
       { p: '¿Usar A.C.E. garantiza que se reconozcan todos sus cursos como créditos?', opciones: ['Sí', 'No: la inclusión de una vía no supone reconocimiento automático', 'Solo en High School', 'Solo con apostilla'], correcta: 1, explica: AVISO_VIAS },
@@ -174,13 +174,13 @@ export const BLOQUES_3_4 = {
 
   'T3.3': {
     resumen:
-      'Chanak Flex es la vía individualizada revisada: materiales aprobados en el PEI y evaluaciones supervisadas por Chanak. Aquí aprendes también cómo se elige o se cambia una vía.',
+      'Chanak Flex LMS es la plataforma curricular principal de Chanak. La familia puede trabajar en línea o imprimir en A4 una unidad o el curso completo. El estudiante realiza la evaluación oficial de la unidad en pantalla bajo supervisión. El PEI indica qué asignaturas y recursos corresponden a cada estudiante.',
     objetivos: ['Describir Chanak Flex.', 'Aplicar criterios para elegir vía curricular.', 'Gestionar una solicitud de cambio de currículo.'],
     lecciones: [
       {
         titulo: 'Chanak Flex',
         guion: [
-          'Chanak Flex es una Individualized Reviewed Curriculum Pathway: el estudiante usa materiales propios o alternativos aprobados en su PEI, con evaluaciones supervisadas por Chanak.',
+          'Chanak Flex LMS es la plataforma curricular principal de Chanak. La familia puede trabajar en línea o imprimir en A4 una unidad o el curso completo. El estudiante realiza la evaluación oficial de la unidad en pantalla bajo supervisión. El PEI indica qué asignaturas y recursos corresponden a cada estudiante.',
           'No significa «cualquier material»: cada recurso se aprueba, se vincula a competencias del Scope & Sequence y se evalúa con evidencia.',
         ],
       },
@@ -199,7 +199,7 @@ export const BLOQUES_3_4 = {
       criterio: 'Se documentan motivos, avance y evidencias; se escala a Chanak; no se cambia la vía sin aprobación; se registra la decisión final.',
     },
     quiz: [
-      { p: '¿Qué es Chanak Flex?', opciones: ['Cualquier material sin control', 'Una vía individualizada revisada con materiales aprobados en el PEI y evaluaciones supervisadas', 'Un curso de verano', 'Una plataforma de vídeos'], correcta: 1, explica: 'Flex = Individualized Reviewed Curriculum Pathway.' },
+      { p: '¿Qué es Chanak Flex?', opciones: ['Cualquier material sin control', 'La plataforma curricular principal de Chanak, con unidades digitales e imprimibles', 'Un curso de verano', 'Una plataforma de vídeos'], correcta: 1, explica: 'Chanak Flex LMS es la plataforma curricular principal de Chanak. La familia puede trabajar en línea o imprimir en A4 una unidad o el curso completo. El estudiante realiza la evaluación oficial de la unidad en pantalla bajo supervisión. El PEI indica qué asignaturas y recursos corresponden a cada estudiante.' },
       { p: 'Una familia solicita cambio de currículo. ¿Quién aprueba?', opciones: ['El mentor', 'La familia', 'Chanak, tras revisar la documentación', 'Nadie'], correcta: 2, explica: 'Es una decisión académica de Chanak.' },
       { p: '¿Qué debes documentar ante una solicitud de cambio de vía?', opciones: ['Nada', 'Motivos, avance, evidencias y la decisión final', 'Solo la fecha', 'Solo la opinión del estudiante'], correcta: 1, explica: 'Se documenta todo el proceso.' },
       { p: '¿Con qué se vincula cada material de Chanak Flex?', opciones: ['Con el precio', 'Con competencias del Scope & Sequence y su evaluación', 'Con la editorial', 'Con nada'], correcta: 1, explica: 'Flex se ancla al Scope & Sequence.' },

@@ -36,12 +36,56 @@ function normalizarDesglose(id, d) {
   return desgloseRealista(id, d?.documentos || [])
 }
 
+// Casos de práctica sin alterar las claves de evaluación ni los identificadores de los módulos.
+const CASOS_2027 = {
+  "T2.4": [
+    "Abrir una microschool en Estados Unidos",
+    "Una iglesia de Arizona reúne a seis familias y dispone de dos aulas. Antes de ofrecer plazas, identifica al operador, las edades, los grados, la jornada prevista y quién acompañará a los estudiantes. Pregunta si buscan una alianza institucional o si cada familia necesita orientación individual. Deriva la alianza al responsable de instituciones.",
+    "Prepara tres escenarios de presupuesto con plazas confirmadas, posibles y disponibles. Separa adecuación del local y formación inicial de alquiler, personal, seguros, materiales y tecnología. Calcula el coste mensual por estudiante con las plazas confirmadas. Comprueba la viabilidad sin contar con fondos ESA pendientes.",
+    "Antes de anunciar la apertura, documenta las comprobaciones locales, la revisión de Chanak Central y las condiciones del acuerdo. No prometas financiación ni acreditación automática de la sede. El itinerario de España se consulta por separado.",
+    "Práctica. Entrega una ficha con estado, ciudad, responsable, familias interesadas, presupuesto, permisos por consultar y siguiente reunión. Redacta en inglés una respuesta que invite a conocer el proyecto sin prometer admisión."
+  ],
+  "T3.1": [
+    "Del PACE a la nota",
+    "Para un PACE terminado, prepara una copia legible de la evaluación y comprueba estudiante, curso escolar, trimestre, asignatura, número de PACE y puntuación. En el panel familiar busca Evaluaciones y Evidencias y selecciona Core USA cuando corresponda. Adjunta el archivo admitido y verifica el envío.",
+    "Ejercicio. El examen muestra 86 y la familia anotó 96. Solicita corrección indicando dónde está la diferencia. Revisa el reenvío en el mismo expediente. Antes de aprobar, busca si ya hay una nota para ese PACE en el período. Si existe, deriva la discrepancia. Evita crear una segunda nota manual."
+  ],
+  "T5.1": [
+    "Qué revisar en cada plataforma",
+    "En Flex revisa el objetivo y la práctica. En el SIS comprueba el PEI, las asignaturas y el registro académico. En Dual Diploma contrasta el expediente de origen con el plan aprobado. Una actividad completada en una aplicación no basta para certificar que la nota llegó al expediente."
+  ],
+  "T5.2": [
+    "Seguimiento de Extensión Local y Life Skills",
+    "Comprueba en el PEI qué componentes corresponden al programa. En Extensión Local identifica la guía territorial, el período y la rúbrica de la actividad. En Life Skills, Character & Leadership revisa la tarea y su evidencia. No apliques la rúbrica de una aplicación a la otra. Si falta un registro, conserva la referencia de la entrega y consulta a coordinación antes de introducir una nota."
+  ],
+  "T5.3": [
+    "Cómo pedir una corrección",
+    "Ejemplo para una familia. «Gracias por enviar la evaluación. Falta la página donde aparece la puntuación final. ¿Podéis adjuntarla en la misma entrega y avisarme cuando esté lista? Revisaré el expediente antes de cerrar el trimestre». Documenta el acuerdo y la fecha de seguimiento."
+  ],
+  "T8.1": [
+    "Supervisión del cierre",
+    "Selecciona un expediente de práctica y sigue una calificación desde la evidencia hasta el boletín. Comprueba que coinciden asignatura, período y valor. Registra la incidencia, el responsable y la fecha de revisión si algún dato difiere."
+  ],
+  "T8.2": [
+    "De solicitud a activación",
+    "Localiza el folio, revisa modalidad, documentación y estado del pago o financiación. Devuelve los requisitos incompletos con una indicación concreta. Con la solicitud validada y el permiso adecuado, confirma estudiante, programa, fecha y mentor antes de activar. Verifica después qué ve la familia y si el mentor recibe al estudiante."
+  ],
+  "T8.3": [
+    "Control del boletín",
+    "Revisa las evidencias pendientes, las notas duplicadas y los períodos sin cerrar. Genera un borrador con el perfil autorizado. Contrasta cada materia con el registro del SIS y revisa los comentarios. Solo después de la autorización correspondiente comprueba la vista familiar. El boletín resume el período. El transcript reúne el historial académico oficial y sigue su propio proceso de emisión."
+  ],
+  "T8.4": [
+    "Proyecto de coordinación en entorno de práctica",
+    "Simula una matrícula incompleta, su devolución y la posterior activación. Asigna un mentor, revisa una evidencia corregida y contrasta una calificación con el borrador del boletín. Entrega una bitácora sin datos personales que identifique quién hizo cada acción, qué cambió y qué quedó pendiente."
+  ]
+}
+
 export const CONTENIDO = Object.fromEntries(
   Object.entries(BASE).map(([id, base]) => {
     const l = LECTURAS[id]
     const quiz = [...(base.quiz || []), ...(QUIZ_EXTRA[id] || [])]
     if (!l) return [id, { ...base, quiz }]
-    return [id, { ...base, quiz, lecciones: l.lecciones, guia: l.guia || null, desglose: normalizarDesglose(id, l.desglose, l.lecciones) }]
+    return [id, { ...base, quiz, lecciones: CASOS_2027[id] ? [...l.lecciones, { titulo: CASOS_2027[id][0], guion: CASOS_2027[id].slice(1) }] : l.lecciones, guia: l.guia || null, desglose: normalizarDesglose(id, l.desglose, l.lecciones) }]
   })
 )
 
