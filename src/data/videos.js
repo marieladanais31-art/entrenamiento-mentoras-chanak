@@ -1,3 +1,15 @@
+export const CATEGORIAS_VIDEO = [
+  'Fundamentos',
+  'Programas',
+  'Currículos',
+  'Académico',
+  'Sistemas',
+  'Operación',
+  'Compliance',
+  'Coordinación',
+  'Desarrollo y acompañamiento',
+]
+
 // Solo se muestran tutoriales de YouTube validados en el registro de Dirección.
 const DEFINICIONES_VIDEO = [
   // ── Fundamentos ──
