@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520">
+  <rect width="1200" height="520" fill="#FAF7F2"/>
+  <text x="600" y="50" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="25" font-weight="bold" fill="#0F2B46">Elección de Currículo · Chanak Flex y Unidades Físicas</text>
+  <rect x="60" y="120" width="310" height="310" rx="14" fill="#FFFFFF" stroke="#0F2B46" stroke-width="3"/>
+  <rect x="60" y="120" width="310" height="52" rx="14" fill="#0F2B46"/>
+  <text x="215" y="153" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#FFFFFF">1. Estándar Principal · Chanak Flex</text>
+  <text x="215" y="210" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#334155">✓ Digital interactivo en LMS</text>
+  <text x="215" y="242" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#334155">✓ Imprimible en A4 (unidad o curso)</text>
+  <text x="215" y="274" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#334155">✓ Unit Test supervisado (PIN)</text>
+  <text x="215" y="306" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#334155">✓ Sincroniza a FlexGradeInbox</text>
+  <rect x="445" y="120" width="310" height="310" rx="14" fill="#FFFFFF" stroke="#0F766E" stroke-width="3"/>
+  <rect x="445" y="120" width="310" height="52" rx="14" fill="#0F766E"/>
+  <text x="600" y="153" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#FFFFFF">2. Unidades Físicas Autorizadas</text>
+  <text x="600" y="210" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#334155">✓ Recurso secundario / optativo</text>
+  <text x="600" y="242" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#334155">✓ Incluido en el PEI oficial</text>
+  <text x="600" y="274" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#334155">✓ Familia sube evidencia al SIS</text>
+  <text x="600" y="306" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#334155">✓ Revisión y aprobación humana</text>
+  <rect x="830" y="120" width="310" height="310" rx="14" fill="#FFFFFF" stroke="#B45309" stroke-width="3"/>
+  <rect x="830" y="120" width="310" height="52" rx="14" fill="#B45309"/>
+  <text x="985" y="153" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#FFFFFF">3. Adaptación Local (Bloque B)</text>
+  <text x="985" y="210" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#334155">✓ España (LOMLOE · 108 u)</text>
+  <text x="985" y="242" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#334155">✓ EE. UU. / Panamá (MEDUCA)</text>
+  <text x="985" y="274" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#334155">✓ Rúbrica 30 / 40 / 30 (manuscrito)</text>
+  <text x="985" y="306" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#334155">✓ Dual: transferencia de créditos</text>
+  <text x="600" y="476" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#475569">Nota oficial: en los manuales Chanak 2027 los cuadernillos externos autorizados se denominan «unidades físicas».</text>
+</svg>

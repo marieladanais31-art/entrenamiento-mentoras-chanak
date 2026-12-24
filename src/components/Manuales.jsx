@@ -3,6 +3,12 @@ import {supabase, SUPABASE_ANON_KEY} from '../lib/supabase'
 
 const nombres={mentor:'Mentor',coordinador:'Coordinador y operador',familias:'Familias y estudiantes'}
 const opciones=Object.entries(nombres).map(([id,t])=><option key={id} value={id}>{t}</option>)
+const DIAGRAMAS_MANUALES=[
+  {src:'/diagramas/01_TRIANGULO_FAMILIA_ESCUELA_IGLESIA.svg',titulo:'Triángulo Familia base / Escuela / Iglesia',sub:'Identidad y origen del nombre Chanak (Proverbios 22:6).',roles:['mentor','coordinador','familias']},
+  {src:'/diagramas/02_DIVISION_ESPACIOS_MICROSCHOOL_COORDINADOR.svg',titulo:'División de espacios y normas de seguridad',sub:'Plano orientativo para sedes, Microschools y coordinación.',roles:['coordinador']},
+  {src:'/diagramas/03_MAPA_MENTAL_60_20_20_Y_RETRATO.svg',titulo:'Mapa mental 60 / 20 / 20 y Retrato del Graduado',sub:'Core USA (60 %), Extensión Local (20 %) y Life Skills (20 %).',roles:['mentor','coordinador','familias']},
+  {src:'/diagramas/04_ELECCION_CURRICULO_FLEX_Y_UNIDADES_FISICAS.svg',titulo:'Elección curricular: Chanak Flex y unidades físicas',sub:'Chanak Flex como currículo principal (digital e imprimible) y recursos alternativos.',roles:['mentor','coordinador','familias']},
+]
 const boton='rounded-xl bg-teal px-4 py-3 text-sm font-bold text-white disabled:opacity-50'
 const campo='w-full rounded-xl border border-navy/25 bg-white p-3 text-navy'
 async function pedir(action,manual,alumno){
@@ -85,6 +91,23 @@ export default function Manuales({roles=[],onVolver}){
       <p className="my-3 text-sm">Lectura incluida. Cada PDF cuesta 30 € o se descarga con autorización de Chanak para ese manual.</p>
       <Acceso key={id} manual={id}/>
     </section>
+    <details className="rounded-xl bg-white p-4">
+      <summary className="cursor-pointer font-bold">Esquemas y mapas visuales oficiales</summary>
+      <div className="mt-4 grid gap-4 md:grid-cols-2">
+        {DIAGRAMAS_MANUALES.filter(d=>d.roles.includes(id)).map(d=>(
+          <figure key={d.src} className="rounded-xl border border-navy/10 bg-cream/40 p-3">
+            <a href={d.src} target="_blank" rel="noreferrer" className="block">
+              <img src={d.src} alt={d.titulo} className="w-full rounded-lg bg-white" />
+            </a>
+            <figcaption className="mt-2 space-y-0.5 text-xs">
+              <div className="font-bold text-navy">{d.titulo}</div>
+              <div className="text-navy/65">{d.sub}</div>
+              <a href={d.src} target="_blank" rel="noreferrer" className="inline-block font-semibold text-teal hover:underline">Abrir diagrama completo ↗</a>
+            </figcaption>
+          </figure>
+        ))}
+      </div>
+    </details>
     <details className="rounded-xl bg-white p-4" ><summary className="cursor-pointer font-bold">Índice y búsqueda · {list.length} secciones</summary>
       <input className={campo+' my-3'} type="search" placeholder="Buscar en el manual" aria-label="Buscar en el manual" value={q} onChange={e=>search(e.target.value)}/>
       <div className="max-h-64 overflow-auto">{list.map(([t,b],i)=>[t,...b].join(' ').toLowerCase().includes(q.toLowerCase())&&<button key={i} className="block p-2 text-left text-sm text-teal" onClick={e=>{e.currentTarget.closest('details').open=false;abrir(i)}}>{i+1}. {t}</button>)}</div>
