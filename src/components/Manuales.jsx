@@ -1,13 +1,19 @@
 import {useEffect,useState} from 'react'
 import {supabase, SUPABASE_ANON_KEY} from '../lib/supabase'
 
-const nombres={mentor:'Mentor',coordinador:'Coordinador y operador',familias:'Familias y estudiantes'}
+const nombres={
+  mentor:'Tomo I · Mentor',
+  coordinador:'Tomo II · Coordinador y operador',
+  familias:'Tomo III · Familias y estudiantes',
+  microschools:'Tomo IV · Apertura y operación de Microschools',
+  embajadores:'Tomo V · Embajadores y promotores',
+}
 const opciones=Object.entries(nombres).map(([id,t])=><option key={id} value={id}>{t}</option>)
 const DIAGRAMAS_MANUALES=[
-  {src:'/diagramas/01_TRIANGULO_FAMILIA_ESCUELA_IGLESIA.svg',titulo:'Triángulo Familia base / Escuela / Iglesia',sub:'Identidad y origen del nombre Chanak (Proverbios 22:6).',roles:['mentor','coordinador','familias']},
-  {src:'/diagramas/02_DIVISION_ESPACIOS_MICROSCHOOL_COORDINADOR.svg',titulo:'División de espacios y normas de seguridad',sub:'Plano orientativo para sedes, Microschools y coordinación.',roles:['coordinador']},
-  {src:'/diagramas/03_MAPA_MENTAL_60_20_20_Y_RETRATO.svg',titulo:'Mapa mental 60 / 20 / 20 y Retrato del Graduado',sub:'Core USA (60 %), Extensión Local (20 %) y Life Skills (20 %).',roles:['mentor','coordinador','familias']},
-  {src:'/diagramas/04_ELECCION_CURRICULO_FLEX_Y_UNIDADES_FISICAS.svg',titulo:'Elección curricular: Chanak Flex y unidades físicas',sub:'Chanak Flex como currículo principal (digital e imprimible) y recursos alternativos.',roles:['mentor','coordinador','familias']},
+  {src:'/diagramas/01_TRIANGULO_FAMILIA_ESCUELA_IGLESIA.svg',titulo:'Triángulo Familia base / Escuela / Iglesia',sub:'Identidad y origen del nombre Chanak (Proverbios 22:6).',roles:['mentor','coordinador','familias','microschools','embajadores']},
+  {src:'/diagramas/02_DIVISION_ESPACIOS_MICROSCHOOL_COORDINADOR.svg',titulo:'División de espacios y normas de seguridad',sub:'Plano orientativo para sedes, Microschools y coordinación.',roles:['coordinador','microschools']},
+  {src:'/diagramas/03_MAPA_MENTAL_60_20_20_Y_RETRATO.svg',titulo:'Mapa mental 60 / 20 / 20 y Retrato del Graduado',sub:'Core USA (60 %), Extensión Local (20 %) y Life Skills (20 %).',roles:['mentor','coordinador','familias','microschools','embajadores']},
+  {src:'/diagramas/04_ELECCION_CURRICULO_FLEX_Y_UNIDADES_FISICAS.svg',titulo:'Elección curricular: Chanak Flex y unidades físicas',sub:'Chanak Flex como currículo principal (digital e imprimible) y recursos alternativos.',roles:['mentor','coordinador','familias','microschools','embajadores']},
 ]
 const boton='rounded-xl bg-teal px-4 py-3 text-sm font-bold text-white disabled:opacity-50'
 const campo='w-full rounded-xl border border-navy/25 bg-white p-3 text-navy'

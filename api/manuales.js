@@ -1,6 +1,12 @@
 import { readFile } from 'node:fs/promises'
 import {createClient} from '@supabase/supabase-js'
-const titulos = new Map([['mentor','Mentor'],['coordinador','Coordinador y operador'],['familias','Familias y estudiantes']])
+const titulos = new Map([
+  ['mentor','Mentor'],
+  ['coordinador','Coordinador y operador'],
+  ['familias','Familias y estudiantes'],
+  ['microschools','Apertura y operación de Microschools'],
+  ['embajadores','Embajadores y promotores'],
+])
 const env = process.env
 
 async function stripe(path, fields, key) {
@@ -29,7 +35,7 @@ export default async function handler(req,res) {
   const fail=(code,error)=>res.status(code).json({error})
   if(req.method!=='POST')return fail(405,'Método no admitido')
   const {action,manual,alumno}=req.body||{}
-  if(!titulos.has(manual)||!['read','status','grant','revoke','download','buy'].includes(action))return fail(400,'Petición inválida')
+  if(!titulos.has(manual)||!['read','status','grant','revoke','download'].includes(action))return fail(400, action==='buy' ? 'Las descargas en PDF se gestionan exclusivamente mediante autorización de Administración.' : 'Petición inválida')
   const token=req.headers.authorization?.match(/^Bearer (.+)$/)?.[1]
   if(!token)return fail(401,'Inicia sesión')
   try{
