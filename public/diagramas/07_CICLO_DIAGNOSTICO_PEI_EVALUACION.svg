@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 380" width="1100" height="380">
+  <defs><marker id="arr" markerWidth="10" markerHeight="10" refX="7" refY="3" orient="auto"><path d="M0,0 L0,6 L8,3 z" fill="#D4A437"/></marker></defs>
+  <rect width="1100" height="380" rx="18" fill="#F6F8FA"/>
+  <rect width="1100" height="88" rx="18" fill="#123047"/>
+  <rect y="70" width="1100" height="18" fill="#123047"/>
+  <text x="40" y="40" font-family="Arial,sans-serif" font-size="22" font-weight="bold" fill="#FFFFFF">Ciclo Diagnóstico → PEI → Aprendizaje → Evaluación</text>
+  <text x="40" y="66" font-family="Arial,sans-serif" font-size="13" fill="#F2D27A">Aprendizaje individualizado continuo en cada trimestre</text>
+  
+        <rect x="40.0" y="118" width="186.4" height="175" rx="14" fill="#FFFFFF" stroke="#123047" stroke-width="2.5"/>
+        <circle cx="68.0" cy="146" r="16" fill="#123047"/>
+        <text x="68.0" y="151" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" font-weight="bold" fill="#FFFFFF">1</text>
+        <text x="133.2" y="190" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" font-weight="bold" fill="#123047">Evaluar inicio</text>
+        <text x="133.2" y="220" text-anchor="middle" font-family="Arial,sans-serif" font-size="11.5" fill="#4A6072">Diagnóstico</text>
+        <text x="133.2" y="238" text-anchor="middle" font-family="Arial,sans-serif" font-size="11.5" fill="#4A6072">y detección</text>
+        <text x="133.2" y="256" text-anchor="middle" font-family="Arial,sans-serif" font-size="11.5" fill="#4A6072">de lagunas</text>
+        <line x1="229.4" y1="205.5" x2="244.4" y2="205.5" stroke="#D4A437" stroke-width="3" marker-end="url(#arr)"/>
+        <rect x="248.4" y="118" width="186.4" height="175" rx="14" fill="#FFFFFF" stroke="#1E7A74" stroke-width="2.5"/>
+        <circle cx="276.4" cy="146" r="16" fill="#1E7A74"/>
+        <text x="276.4" y="151" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" font-weight="bold" fill="#FFFFFF">2</text>
+        <text x="341.6" y="190" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" font-weight="bold" fill="#123047">Planificar</text>
+        <text x="341.6" y="220" text-anchor="middle" font-family="Arial,sans-serif" font-size="11.5" fill="#4A6072">PEI con nivel</text>
+        <text x="341.6" y="238" text-anchor="middle" font-family="Arial,sans-serif" font-size="11.5" fill="#4A6072">real y metas</text>
+        <text x="341.6" y="256" text-anchor="middle" font-family="Arial,sans-serif" font-size="11.5" fill="#4A6072">trimestrales</text>
+        <line x1="437.8" y1="205.5" x2="452.8" y2="205.5" stroke="#D4A437" stroke-width="3" marker-end="url(#arr)"/>
+        <rect x="456.8" y="118" width="186.4" height="175" rx="14" fill="#FFFFFF" stroke="#1E7A74" stroke-width="2.5"/>
+        <circle cx="484.8" cy="146" r="16" fill="#1E7A74"/>
+        <text x="484.8" y="151" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" font-weight="bold" fill="#FFFFFF">3</text>
+        <text x="550.0" y="190" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" font-weight="bold" fill="#123047">Aprender</text>
+        <text x="550.0" y="220" text-anchor="middle" font-family="Arial,sans-serif" font-size="11.5" fill="#4A6072">Unidades Flex</text>
+        <text x="550.0" y="238" text-anchor="middle" font-family="Arial,sans-serif" font-size="11.5" fill="#4A6072">o alternativas</text>
+        <text x="550.0" y="256" text-anchor="middle" font-family="Arial,sans-serif" font-size="11.5" fill="#4A6072">autorizadas</text>
+        <line x1="646.2" y1="205.5" x2="661.2" y2="205.5" stroke="#D4A437" stroke-width="3" marker-end="url(#arr)"/>
+        <rect x="665.2" y="118" width="186.4" height="175" rx="14" fill="#FFFFFF" stroke="#D4A437" stroke-width="2.5"/>
+        <circle cx="693.2" cy="146" r="16" fill="#D4A437"/>
+        <text x="693.2" y="151" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" font-weight="bold" fill="#FFFFFF">4</text>
+        <text x="758.4" y="190" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" font-weight="bold" fill="#123047">Demostrar</text>
+        <text x="758.4" y="220" text-anchor="middle" font-family="Arial,sans-serif" font-size="11.5" fill="#4A6072">Evidencias y</text>
+        <text x="758.4" y="238" text-anchor="middle" font-family="Arial,sans-serif" font-size="11.5" fill="#4A6072">evaluación</text>
+        <text x="758.4" y="256" text-anchor="middle" font-family="Arial,sans-serif" font-size="11.5" fill="#4A6072">supervisada</text>
+        <line x1="854.6" y1="205.5" x2="869.6" y2="205.5" stroke="#D4A437" stroke-width="3" marker-end="url(#arr)"/>
+        <rect x="873.6" y="118" width="186.4" height="175" rx="14" fill="#FFFFFF" stroke="#123047" stroke-width="2.5"/>
+        <circle cx="901.6" cy="146" r="16" fill="#123047"/>
+        <text x="901.6" y="151" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" font-weight="bold" fill="#FFFFFF">5</text>
+        <text x="966.8" y="190" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" font-weight="bold" fill="#123047">Ajustar</text>
+        <text x="966.8" y="220" text-anchor="middle" font-family="Arial,sans-serif" font-size="11.5" fill="#4A6072">Refuerzo o</text>
+        <text x="966.8" y="238" text-anchor="middle" font-family="Arial,sans-serif" font-size="11.5" fill="#4A6072">avance al</text>
+        <text x="966.8" y="256" text-anchor="middle" font-family="Arial,sans-serif" font-size="11.5" fill="#4A6072">siguiente nivel</text>
+        
+  <text x="550.0" y="358" text-anchor="middle" font-family="Arial,sans-serif" font-size="11.5" fill="#4A6072">Chanak International Academy · TrainUp 2027 · Diagrama oficial</text>
+</svg>

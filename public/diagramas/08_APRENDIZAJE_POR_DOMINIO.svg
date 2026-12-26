@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 380" width="1100" height="380">
+  <defs><marker id="arr" markerWidth="10" markerHeight="10" refX="7" refY="3" orient="auto"><path d="M0,0 L0,6 L8,3 z" fill="#D4A437"/></marker></defs>
+  <rect width="1100" height="380" rx="18" fill="#F6F8FA"/>
+  <rect width="1100" height="88" rx="18" fill="#123047"/>
+  <rect y="70" width="1100" height="18" fill="#123047"/>
+  <text x="40" y="40" font-family="Arial,sans-serif" font-size="22" font-weight="bold" fill="#FFFFFF">Aprendizaje por Dominio (Mastery Learning)</text>
+  <text x="40" y="66" font-family="Arial,sans-serif" font-size="13" fill="#F2D27A">Reglas oficiales de avance en Chanak Flex LMS</text>
+  
+        <rect x="40.0" y="118" width="186.4" height="175" rx="14" fill="#FFFFFF" stroke="#123047" stroke-width="2.5"/>
+        <circle cx="68.0" cy="146" r="16" fill="#123047"/>
+        <text x="68.0" y="151" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" font-weight="bold" fill="#FFFFFF">1</text>
+        <text x="133.2" y="190" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" font-weight="bold" fill="#123047">Lección</text>
+        <text x="133.2" y="220" text-anchor="middle" font-family="Arial,sans-serif" font-size="11.5" fill="#4A6072">Lectura, práctica</text>
+        <text x="133.2" y="238" text-anchor="middle" font-family="Arial,sans-serif" font-size="11.5" fill="#4A6072">guiada y</text>
+        <text x="133.2" y="256" text-anchor="middle" font-family="Arial,sans-serif" font-size="11.5" fill="#4A6072">Checkups</text>
+        <line x1="229.4" y1="205.5" x2="244.4" y2="205.5" stroke="#D4A437" stroke-width="3" marker-end="url(#arr)"/>
+        <rect x="248.4" y="118" width="186.4" height="175" rx="14" fill="#FFFFFF" stroke="#1E7A74" stroke-width="2.5"/>
+        <circle cx="276.4" cy="146" r="16" fill="#1E7A74"/>
+        <text x="276.4" y="151" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" font-weight="bold" fill="#FFFFFF">2</text>
+        <text x="341.6" y="190" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" font-weight="bold" fill="#123047">Self-Test</text>
+        <text x="341.6" y="220" text-anchor="middle" font-family="Arial,sans-serif" font-size="11.5" fill="#4A6072">Preparación</text>
+        <text x="341.6" y="238" text-anchor="middle" font-family="Arial,sans-serif" font-size="11.5" fill="#4A6072">mínimo ≥ 90%</text>
+        <text x="341.6" y="256" text-anchor="middle" font-family="Arial,sans-serif" font-size="11.5" fill="#4A6072">antes del examen</text>
+        <line x1="437.8" y1="205.5" x2="452.8" y2="205.5" stroke="#D4A437" stroke-width="3" marker-end="url(#arr)"/>
+        <rect x="456.8" y="118" width="186.4" height="175" rx="14" fill="#FFFFFF" stroke="#D4A437" stroke-width="2.5"/>
+        <circle cx="484.8" cy="146" r="16" fill="#D4A437"/>
+        <text x="484.8" y="151" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" font-weight="bold" fill="#FFFFFF">3</text>
+        <text x="550.0" y="190" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" font-weight="bold" fill="#123047">PIN Supervisor</text>
+        <text x="550.0" y="220" text-anchor="middle" font-family="Arial,sans-serif" font-size="11.5" fill="#4A6072">Desbloqueo</text>
+        <text x="550.0" y="238" text-anchor="middle" font-family="Arial,sans-serif" font-size="11.5" fill="#4A6072">temporal seguro</text>
+        <text x="550.0" y="256" text-anchor="middle" font-family="Arial,sans-serif" font-size="11.5" fill="#4A6072">del Unit Test</text>
+        <line x1="646.2" y1="205.5" x2="661.2" y2="205.5" stroke="#D4A437" stroke-width="3" marker-end="url(#arr)"/>
+        <rect x="665.2" y="118" width="186.4" height="175" rx="14" fill="#FFFFFF" stroke="#1E7A74" stroke-width="2.5"/>
+        <circle cx="693.2" cy="146" r="16" fill="#1E7A74"/>
+        <text x="693.2" y="151" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" font-weight="bold" fill="#FFFFFF">4</text>
+        <text x="758.4" y="190" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" font-weight="bold" fill="#123047">Unit Test</text>
+        <text x="758.4" y="220" text-anchor="middle" font-family="Arial,sans-serif" font-size="11.5" fill="#4A6072">Evaluación final</text>
+        <text x="758.4" y="238" text-anchor="middle" font-family="Arial,sans-serif" font-size="11.5" fill="#4A6072">mínimo ≥ 80%</text>
+        <text x="758.4" y="256" text-anchor="middle" font-family="Arial,sans-serif" font-size="11.5" fill="#4A6072">para avanzar</text>
+        <line x1="854.6" y1="205.5" x2="869.6" y2="205.5" stroke="#D4A437" stroke-width="3" marker-end="url(#arr)"/>
+        <rect x="873.6" y="118" width="186.4" height="175" rx="14" fill="#FFFFFF" stroke="#123047" stroke-width="2.5"/>
+        <circle cx="901.6" cy="146" r="16" fill="#123047"/>
+        <text x="901.6" y="151" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" font-weight="bold" fill="#FFFFFF">5</text>
+        <text x="966.8" y="190" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" font-weight="bold" fill="#123047">SIS Oficial</text>
+        <text x="966.8" y="220" text-anchor="middle" font-family="Arial,sans-serif" font-size="11.5" fill="#4A6072">FlexGradeInbox</text>
+        <text x="966.8" y="238" text-anchor="middle" font-family="Arial,sans-serif" font-size="11.5" fill="#4A6072">revisión y nota</text>
+        <text x="966.8" y="256" text-anchor="middle" font-family="Arial,sans-serif" font-size="11.5" fill="#4A6072">aprobada</text>
+        
+  <text x="550.0" y="358" text-anchor="middle" font-family="Arial,sans-serif" font-size="11.5" fill="#4A6072">Chanak International Academy · TrainUp 2027 · Diagrama oficial</text>
+</svg>

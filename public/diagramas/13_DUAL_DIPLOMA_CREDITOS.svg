@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 360" width="1100" height="360">
+  <rect width="1100" height="360" rx="18" fill="#F6F8FA"/>
+  <rect width="1100" height="88" rx="18" fill="#123047"/>
+  <rect y="70" width="1100" height="18" fill="#123047"/>
+  <text x="40" y="40" font-family="Arial,sans-serif" font-size="22" font-weight="bold" fill="#FFFFFF">Dual Diploma — Estructura Standard (24 créditos)</text>
+  <text x="40" y="66" font-family="Arial,sans-serif" font-size="13" fill="#F2D27A">Honors: 26 créditos o 24 + 1 crédito universitario · Itinerarios de 4, 3, 2 y 1 año (test Life Skills en ruta de 1 año)</text>
+  <clipPath id="rbar"><rect x="40" y="122" width="1020" height="62" rx="14"/></clipPath>
+  <g clip-path="url(#rbar)"><rect x="40.0" y="122" width="765.0" height="62" fill="#123047"/><text x="422.5" y="159" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" font-weight="bold" fill="#FFFFFF">75%</text><rect x="805.0" y="122" width="255.0" height="62" fill="#1E7A74"/><text x="932.5" y="159" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" font-weight="bold" fill="#FFFFFF">25%</text></g>
+  
+        <rect x="46.0" y="206" width="753.0" height="100" rx="12" fill="#FFFFFF" stroke="#123047" stroke-width="2"/>
+        <text x="422.5" y="236" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" font-weight="bold" fill="#123047">Máximo Transferible (Escuela Local)</text>
+        <text x="422.5" y="262" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" fill="#4A6072">Hasta 18 créditos</text>
+        <text x="422.5" y="280" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" fill="#4A6072">tras auditoría oficial</text>
+        
+        <rect x="811.0" y="206" width="243.0" height="100" rx="12" fill="#FFFFFF" stroke="#1E7A74" stroke-width="2"/>
+        <text x="932.5" y="236" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" font-weight="bold" fill="#123047">Mínimo Chanak</text>
+        <text x="932.5" y="262" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" fill="#4A6072">6 créditos directos:</text>
+        <text x="932.5" y="280" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" fill="#4A6072">Eng I-II, US Hist, Gov/Econ, LS, Elec.</text>
+        
+  <text x="550.0" y="340" text-anchor="middle" font-family="Arial,sans-serif" font-size="11.5" fill="#4A6072">No existe graduación automática · Todo candidato requiere auditoría, evaluaciones aprobadas y validación escrita</text>
+</svg>
