@@ -243,10 +243,12 @@ export default function ModuleView({
           <Dato etiqueta={t('modulo.modalidad')} valor={modulo.modalidad} />
           <Dato etiqueta={t('modulo.completado')} valor={p?.fechaCompletado ? formatearFecha(p.fechaCompletado) : '—'} />
         </dl>
-        {modulo.fuentes?.length > 0 && (
-          <div className="mt-4">
-            <div className="text-[12px] font-semibold uppercase tracking-wide text-navy/45">{t('modulo.fuentes')}</div>
-            <ul className="mt-1.5 space-y-1">
+        {esAdmin && modulo.fuentes?.length > 0 && (
+          <details className="mt-4 rounded-xl border border-navy/10 bg-cream/60 px-3 py-2">
+            <summary className="cursor-pointer text-[11px] font-semibold uppercase tracking-wide text-navy/55">
+              Referencias internas de archivo (solo Admin · {modulo.fuentes.length})
+            </summary>
+            <ul className="mt-2 space-y-1">
               {modulo.fuentes.map((f) => {
                 const nombre = FUENTES[f] || f
                 return (
@@ -258,9 +260,16 @@ export default function ModuleView({
                 )
               })}
             </ul>
-          </div>
+          </details>
         )}
-        {esAdmin && contenido?.desglose && <Desglose d={contenido.desglose} horas={modulo.horas} t={t} />}
+        {esAdmin && contenido?.desglose && (
+          <details className="mt-2 rounded-xl border border-navy/10 bg-cream/40 px-3 py-2">
+            <summary className="cursor-pointer text-[11px] font-semibold uppercase tracking-wide text-navy/55">
+              Estimación de carga (solo Admin)
+            </summary>
+            <Desglose d={contenido.desglose} horas={modulo.horas} t={t} />
+          </details>
+        )}
       </div>
 
       {/* ── Stepper ── */}
